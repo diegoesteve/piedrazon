@@ -1,76 +1,83 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-28 12:45",
+ "consultado": "2026-11-28 13:00",
  "radares": {
-  "RMA6": "2026-11-28 12:33",
+  "RMA15": "2026-11-28 12:42",
+  "RMA14": "2026-11-28 12:44",
   "AR7": "2026-11-28 12:30",
-  "RMA14": "2026-11-28 12:35",
-  "RMA10": "2026-11-28 12:13",
-  "RMA15": "2026-11-28 12:33",
-  "RMA19": "2026-11-28 12:32"
+  "RMA19": "2026-11-28 12:40",
+  "RMA6": "2026-11-28 12:42"
  },
  "nucleos": [
   {
    "lat": -37.18,
-   "lon": -61.2984,
+   "lon": -61.2642,
+   "max_dbz": 57,
+   "tope_km": 14.7,
+   "radar": "RMA14",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -37.5607,
+   "lon": -59.77,
+   "max_dbz": 55,
+   "tope_km": 11.1,
+   "radar": "RMA14",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.5635,
+   "lon": -68.9945,
    "max_dbz": 54,
-   "tope_km": 13.5,
-   "radar": "RMA14",
+   "tope_km": 15.2,
+   "radar": "RMA19",
    "nivel": null
   },
   {
-   "lat": -37.3485,
-   "lon": -60.6368,
+   "lat": -37.3042,
+   "lon": -61.1045,
    "max_dbz": 53,
-   "tope_km": 11.7,
-   "radar": "RMA14",
-   "nivel": null
-  },
-  {
-   "lat": -37.3131,
-   "lon": -61.1501,
-   "max_dbz": 52,
    "tope_km": 17.0,
    "radar": "RMA14",
    "nivel": null
   },
   {
-   "lat": -32.5726,
-   "lon": -69.0274,
-   "max_dbz": 52,
-   "tope_km": 14.7,
-   "radar": "RMA19",
-   "nivel": null
-  },
-  {
-   "lat": -37.6151,
-   "lon": -59.8922,
-   "max_dbz": 50,
+   "lat": -37.6242,
+   "lon": -59.8688,
+   "max_dbz": 53,
    "tope_km": 11.7,
    "radar": "RMA6",
    "nivel": null
   },
   {
-   "lat": -37.5695,
-   "lon": -59.7928,
-   "max_dbz": 49,
-   "tope_km": 11.1,
+   "lat": -37.3042,
+   "lon": -60.9562,
+   "max_dbz": 52,
+   "tope_km": 13.5,
    "radar": "RMA14",
    "nivel": null
   },
   {
-   "lat": -37.3021,
-   "lon": -61.233,
-   "max_dbz": 48,
-   "tope_km": 12.9,
-   "radar": "RMA10",
+   "lat": -31.9905,
+   "lon": -69.0494,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "radar": "RMA19",
    "nivel": null
   },
   {
-   "lat": -30.1205,
-   "lon": -67.257,
-   "max_dbz": 48,
-   "tope_km": 10.6,
+   "lat": -37.3396,
+   "lon": -60.6254,
+   "max_dbz": 50,
+   "tope_km": 11.7,
+   "radar": "RMA14",
+   "nivel": null
+  },
+  {
+   "lat": -30.587,
+   "lon": -66.6119,
+   "max_dbz": 49,
+   "tope_km": 8.8,
    "radar": "RMA15",
    "nivel": null
   },
@@ -80,14 +87,6 @@
    "max_dbz": 47,
    "tope_km": 15.0,
    "radar": "AR7",
-   "nivel": null
-  },
-  {
-   "lat": -37.3131,
-   "lon": -60.7053,
-   "max_dbz": 47,
-   "tope_km": 11.7,
-   "radar": "RMA14",
    "nivel": null
   },
   {
@@ -107,5 +106,13 @@
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "General La Madrid": {
+   "nivel": "granizo probable",
+   "km": 7.8,
+   "max_dbz": 57,
+   "tope_km": 14.7,
+   "visto": "2026-11-28 12:44"
+  }
+ }
 }
