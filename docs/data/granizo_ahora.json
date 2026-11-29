@@ -1,80 +1,104 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 20:15",
+ "consultado": "2026-11-29 20:30",
  "radares": {
-  "RMA16": "2026-11-29 19:55",
-  "RMA17": "2026-11-29 19:59"
+  "RMA17": "2026-11-29 19:59",
+  "RMA16": "2026-11-29 20:11"
  },
  "nucleos": [
   {
-   "lat": -34.7461,
-   "lon": -65.3313,
+   "lat": -34.7105,
+   "lon": -65.2651,
    "max_dbz": 67,
+   "tope_km": 14.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.4969,
+   "lon": -65.0,
+   "max_dbz": 64,
+   "tope_km": 12.9,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.959,
+   "lon": -65.0221,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.4791,
-   "lon": -65.0663,
-   "max_dbz": 64,
-   "tope_km": 14.1,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.2129,
-   "lon": -65.0773,
+   "lat": -33.2219,
+   "lon": -65.0553,
    "max_dbz": 63,
-   "tope_km": 10.0,
+   "tope_km": 7.6,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.9502,
-   "lon": -65.1657,
+   "lat": -35.1007,
+   "lon": -64.5915,
    "max_dbz": 62,
    "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -35.1626,
-   "lon": -64.6467,
-   "max_dbz": 56,
-   "tope_km": 12.9,
+   "lat": -34.5037,
+   "lon": -65.0666,
+   "max_dbz": 59,
+   "tope_km": 15.8,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.0565,
+   "lon": -64.6577,
+   "max_dbz": 59,
+   "tope_km": 14.1,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.7994,
-   "lon": -64.978,
-   "max_dbz": 56,
+   "lat": -34.8171,
+   "lon": -64.9227,
+   "max_dbz": 59,
    "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -35.1273,
-   "lon": -65.3534,
-   "max_dbz": 52,
-   "tope_km": 14.1,
-   "radar": "RMA16",
-   "nivel": null
+   "lat": -34.7695,
+   "lon": -65.3634,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -35.0299,
-   "lon": -64.7571,
-   "max_dbz": 52,
-   "tope_km": 14.1,
-   "radar": "RMA16",
-   "nivel": null
+   "lat": -34.9638,
+   "lon": -65.1766,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -35.0742,
+   "lat": -35.1361,
+   "lon": -65.1657,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.1361,
    "lon": -64.7019,
-   "max_dbz": 49,
-   "tope_km": 14.1,
+   "max_dbz": 51,
+   "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": null
   },
@@ -85,7 +109,23 @@
    "tope_km": 10.6,
    "radar": "RMA17",
    "nivel": null
+  },
+  {
+   "lat": -34.8314,
+   "lon": -65.0117,
+   "max_dbz": 47,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Achiras": {
+   "nivel": "granizo probable",
+   "km": 9.2,
+   "max_dbz": 63,
+   "tope_km": 7.6,
+   "visto": "2026-11-29 20:11"
+  }
+ }
 }
