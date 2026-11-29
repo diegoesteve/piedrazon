@@ -1,33 +1,43 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 09:45",
+ "consultado": "2026-11-29 10:00",
  "radares": {
-  "RMA11": "2026-11-29 09:18"
+  "RMA15": "2026-11-29 09:45",
+  "AR7": "2026-11-29 09:40"
  },
  "nucleos": [
   {
-   "lat": -28.4003,
-   "lon": -66.0097,
-   "max_dbz": 57,
-   "tope_km": 12.9,
-   "radar": "RMA11",
-   "nivel": "granizo probable"
+   "lat": -30.6138,
+   "lon": -66.6013,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "radar": "RMA15",
+   "nivel": null
+  },
+  {
+   "lat": -29.7068,
+   "lon": -60.9266,
+   "max_dbz": 48,
+   "tope_km": 15.0,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
+   "lat": -29.8725,
+   "lon": -60.9049,
+   "max_dbz": 47,
+   "tope_km": 15.0,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
+   "lat": -29.9736,
+   "lon": -60.9049,
+   "max_dbz": 46,
+   "tope_km": 15.0,
+   "radar": "AR7",
+   "nivel": null
   }
  ],
- "localidades": {
-  "Los Angeles (Catamarca)": {
-   "nivel": "granizo probable",
-   "km": 8.2,
-   "max_dbz": 57,
-   "tope_km": 12.9,
-   "visto": "2026-11-29 09:18"
-  },
-  "Los Ángeles Norte": {
-   "nivel": "granizo probable",
-   "km": 8.9,
-   "max_dbz": 57,
-   "tope_km": 12.9,
-   "visto": "2026-11-29 09:18"
-  }
- }
+ "localidades": {}
 }
