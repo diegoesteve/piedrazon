@@ -1,42 +1,28 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 03:15",
+ "consultado": "2026-11-29 03:30",
  "radares": {
-  "AR7": "2026-11-29 03:00",
+  "RMA17": "2026-11-29 03:14",
+  "AR7": "2026-11-29 03:10",
   "RMA15": "2026-11-29 03:06",
-  "RMA17": "2026-11-29 02:57",
-  "RMA6": "2026-11-29 03:06"
+  "RMA6": "2026-11-29 03:06",
+  "RMA16": "2026-11-29 03:08",
+  "RMA2": "2026-11-29 03:13"
  },
  "nucleos": [
   {
-   "lat": -31.9732,
-   "lon": -63.3628,
-   "max_dbz": 59,
-   "tope_km": 13.5,
+   "lat": -32.0006,
+   "lon": -65.0007,
+   "max_dbz": 60,
+   "tope_km": 15.8,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.4288,
-   "lon": -63.3189,
-   "max_dbz": 55,
-   "tope_km": 13.5,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.0371,
-   "lon": -64.9127,
-   "max_dbz": 55,
+   "lat": -32.0554,
+   "lon": -64.9567,
+   "max_dbz": 52,
    "tope_km": 17.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.6467,
-   "lon": -63.5387,
-   "max_dbz": 53,
-   "tope_km": 10.6,
    "radar": "RMA17",
    "nivel": null
   },
@@ -49,6 +35,22 @@
    "nivel": null
   },
   {
+   "lat": -35.3795,
+   "lon": -59.3624,
+   "max_dbz": 51,
+   "tope_km": 13.5,
+   "radar": "RMA2",
+   "nivel": null
+  },
+  {
+   "lat": -29.7897,
+   "lon": -60.9374,
+   "max_dbz": 50,
+   "tope_km": 15.0,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
    "lat": -30.3809,
    "lon": -66.4956,
    "max_dbz": 49,
@@ -57,50 +59,63 @@
    "nivel": null
   },
   {
-   "lat": -29.8633,
-   "lon": -60.9266,
+   "lat": -35.198,
+   "lon": -65.8393,
    "max_dbz": 48,
-   "tope_km": 15.0,
-   "radar": "AR7",
-   "nivel": null
-  },
-  {
-   "lat": -29.6976,
-   "lon": -60.9482,
-   "max_dbz": 47,
-   "tope_km": 15.0,
-   "radar": "AR7",
+   "tope_km": 11.7,
+   "radar": "RMA16",
    "nivel": null
   }
  ],
  "localidades": {
-  "Colazo": {
+  "Alto Resbaloso - El Barrial": {
    "nivel": "granizo probable",
-   "km": 2.1,
-   "max_dbz": 59,
-   "tope_km": 13.5,
-   "visto": "2026-11-29 02:57"
+   "km": 7.6,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "visto": "2026-11-29 03:14"
   },
-  "Villa María (Córdoba)": {
+  "El Pueblito (dpto. San Javier, Córdoba)": {
    "nivel": "granizo probable",
-   "km": 6.8,
-   "max_dbz": 55,
-   "tope_km": 13.5,
-   "visto": "2026-11-29 02:57"
+   "km": 8.4,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "visto": "2026-11-29 03:14"
   },
-  "Villa Nueva (Córdoba)": {
+  "El Valle": {
    "nivel": "granizo probable",
-   "km": 6.7,
-   "max_dbz": 55,
-   "tope_km": 13.5,
-   "visto": "2026-11-29 02:57"
+   "km": 8.6,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "visto": "2026-11-29 03:14"
   },
-  "Villa Oeste": {
+  "La Población": {
    "nivel": "granizo probable",
-   "km": 3.6,
-   "max_dbz": 55,
-   "tope_km": 13.5,
-   "visto": "2026-11-29 02:57"
+   "km": 7.8,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "visto": "2026-11-29 03:14"
+  },
+  "Las Chacras (Córdoba)": {
+   "nivel": "granizo probable",
+   "km": 6.9,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "visto": "2026-11-29 03:14"
+  },
+  "San Javier y Yacanto": {
+   "nivel": "granizo probable",
+   "km": 4.0,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "visto": "2026-11-29 03:14"
+  },
+  "Villa de las Rosas": {
+   "nivel": "granizo probable",
+   "km": 7.5,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "visto": "2026-11-29 03:14"
   }
  }
 }
