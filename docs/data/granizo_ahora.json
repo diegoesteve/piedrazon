@@ -1,18 +1,91 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 08:00",
+ "consultado": "2026-11-30 08:15",
  "radares": {
-  "RMA1": "2026-11-30 07:45"
+  "RMA1": "2026-11-30 08:04",
+  "RMA16": "2026-11-30 07:39",
+  "RMA17": "2026-11-30 07:59"
  },
  "nucleos": [
   {
-   "lat": -33.4812,
-   "lon": -64.4609,
-   "max_dbz": 53,
+   "lat": -33.2129,
+   "lon": -65.0773,
+   "max_dbz": 64,
    "tope_km": 14.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.5039,
+   "lon": -64.3741,
+   "max_dbz": 61,
+   "tope_km": 14.1,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.7735,
+   "lon": -64.9237,
+   "max_dbz": 61,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.5109,
+   "lon": -64.481,
+   "max_dbz": 59,
+   "tope_km": 14.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.574,
+   "lon": -64.3817,
+   "max_dbz": 57,
+   "tope_km": 15.2,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.5936,
+   "lon": -64.3192,
+   "max_dbz": 54,
+   "tope_km": 14.1,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -32.6013,
+   "lon": -64.8908,
+   "max_dbz": 52,
+   "tope_km": 14.7,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.4636,
+   "lon": -64.3318,
+   "max_dbz": 51,
+   "tope_km": 12.9,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Malena": {
+   "nivel": "granizo probable",
+   "km": 5.1,
+   "max_dbz": 59,
+   "tope_km": 14.7,
+   "visto": "2026-11-30 07:39"
+  },
+  "San Basilio": {
+   "nivel": "granizo probable",
+   "km": 5.5,
+   "max_dbz": 61,
+   "tope_km": 14.1,
+   "visto": "2026-11-30 07:59"
+  }
+ }
 }
