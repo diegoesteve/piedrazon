@@ -1,70 +1,31 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 12:45",
+ "consultado": "2026-11-30 13:00",
  "radares": {
-  "RMA3": "2026-11-30 12:27",
-  "RMA5": "2026-11-30 12:29",
-  "RMA12": "2026-11-30 12:20",
-  "RMA10": "2026-11-30 12:32",
-  "AR7": "2026-11-30 12:30",
-  "RMA11": "2026-11-30 12:32"
+  "RMA10": "2026-11-30 12:41",
+  "RMA3": "2026-11-30 12:45",
+  "RMA5": "2026-11-30 12:47",
+  "AR7": "2026-11-30 12:40",
+  "RMA11": "2026-11-30 12:32",
+  "RMA12": "2026-11-30 12:47",
+  "RMA19": "2026-11-30 12:42"
  },
  "nucleos": [
   {
-   "lat": -27.4493,
-   "lon": -54.2574,
-   "max_dbz": 61,
-   "tope_km": 14.7,
-   "radar": "RMA5",
+   "lat": -23.9348,
+   "lon": -59.7884,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "radar": "RMA3",
    "nivel": "granizo probable"
   },
   {
    "lat": -23.7897,
-   "lon": -59.5274,
-   "max_dbz": 57,
-   "tope_km": 14.1,
+   "lon": -59.6981,
+   "max_dbz": 54,
+   "tope_km": 10.0,
    "radar": "RMA3",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -24.5678,
-   "lon": -60.7723,
-   "max_dbz": 56,
-   "tope_km": 12.3,
-   "radar": "RMA3",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -23.6808,
-   "lon": -59.5274,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "radar": "RMA3",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -24.0979,
-   "lon": -59.437,
-   "max_dbz": 55,
-   "tope_km": 11.7,
-   "radar": "RMA3",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -25.3858,
-   "lon": -53.5127,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "radar": "RMA5",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -39.5884,
-   "lon": -63.082,
-   "max_dbz": 55,
-   "tope_km": 12.3,
-   "radar": "RMA10",
-   "nivel": "granizo probable"
+   "nivel": null
   },
   {
    "lat": -28.3288,
@@ -75,52 +36,85 @@
    "nivel": null
   },
   {
-   "lat": -27.708,
-   "lon": -53.7168,
+   "lat": -27.4404,
+   "lon": -54.2064,
    "max_dbz": 52,
-   "tope_km": 11.7,
+   "tope_km": 12.3,
    "radar": "RMA5",
    "nivel": null
   },
   {
-   "lat": -23.7353,
-   "lon": -59.8888,
-   "max_dbz": 51,
-   "tope_km": 11.1,
+   "lat": -31.8536,
+   "lon": -68.9725,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "radar": "RMA19",
+   "nivel": null
+  },
+  {
+   "lat": -39.5884,
+   "lon": -62.9872,
+   "max_dbz": 50,
+   "tope_km": 10.0,
+   "radar": "RMA10",
+   "nivel": null
+  },
+  {
+   "lat": -24.116,
+   "lon": -59.3668,
+   "max_dbz": 50,
+   "tope_km": 12.3,
    "radar": "RMA3",
    "nivel": null
   },
   {
-   "lat": -30.2489,
-   "lon": -58.8069,
-   "max_dbz": 47,
+   "lat": -24.6489,
+   "lon": -60.7522,
+   "max_dbz": 49,
+   "tope_km": 11.7,
+   "radar": "RMA3",
+   "nivel": null
+  },
+  {
+   "lat": -23.8169,
+   "lon": -59.4973,
+   "max_dbz": 49,
+   "tope_km": 13.5,
+   "radar": "RMA3",
+   "nivel": null
+  },
+  {
+   "lat": -39.7203,
+   "lon": -62.6177,
+   "max_dbz": 49,
+   "tope_km": 11.7,
+   "radar": "RMA12",
+   "nivel": null
+  },
+  {
+   "lat": -25.313,
+   "lon": -55.2468,
+   "max_dbz": 48,
+   "tope_km": 10.6,
+   "radar": "RMA5",
+   "nivel": null
+  },
+  {
+   "lat": -29.716,
+   "lon": -60.959,
+   "max_dbz": 46,
    "tope_km": 15.0,
    "radar": "AR7",
    "nivel": null
   },
   {
-   "lat": -30.3862,
-   "lon": -58.9475,
+   "lat": -30.3222,
+   "lon": -58.8826,
    "max_dbz": 46,
    "tope_km": 15.0,
    "radar": "AR7",
    "nivel": null
   }
  ],
- "localidades": {
-  "Juan G. Bazán": {
-   "nivel": "granizo probable",
-   "km": 6.7,
-   "max_dbz": 56,
-   "tope_km": 12.3,
-   "visto": "2026-11-30 12:27"
-  },
-  "Alicia Baja": {
-   "nivel": "granizo probable",
-   "km": 9.6,
-   "max_dbz": 61,
-   "tope_km": 14.7,
-   "visto": "2026-11-30 12:29"
-  }
- }
+ "localidades": {}
 }
