@@ -1,15 +1,16 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 13:30",
+ "consultado": "2026-11-30 13:45",
  "radares": {
-  "RMA3": "2026-11-30 13:21",
-  "RMA5": "2026-11-30 13:14",
-  "RMA11": "2026-11-30 13:16",
+  "RMA11": "2026-11-30 13:24",
   "RMA19": "2026-11-30 13:07",
-  "AR7": "2026-11-30 13:10",
-  "RMA16": "2026-11-30 13:10",
   "RMA10": "2026-11-30 13:08",
-  "RMA15": "2026-11-30 13:11"
+  "AR7": "2026-11-30 13:30",
+  "RMA16": "2026-11-30 13:10",
+  "RMA15": "2026-11-30 13:11",
+  "RMA3": "2026-11-30 13:30",
+  "RMA5": "2026-11-30 13:32",
+  "RMA7": "2026-11-30 13:25"
  },
  "nucleos": [
   {
@@ -21,20 +22,44 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -25.6945,
-   "lon": -55.8384,
-   "max_dbz": 57,
-   "tope_km": 13.5,
+   "lat": -24.1341,
+   "lon": -59.5174,
+   "max_dbz": 62,
+   "tope_km": 12.9,
+   "radar": "RMA3",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -25.1401,
+   "lon": -55.563,
+   "max_dbz": 56,
+   "tope_km": 17.0,
    "radar": "RMA5",
    "nivel": "granizo probable"
   },
   {
-   "lat": -26.7242,
-   "lon": -64.9883,
+   "lat": -26.8494,
+   "lon": -53.6147,
    "max_dbz": 55,
-   "tope_km": 14.1,
-   "radar": "RMA11",
+   "tope_km": 10.0,
+   "radar": "RMA5",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -26.7605,
+   "lon": -64.9883,
+   "max_dbz": 53,
+   "tope_km": 13.5,
+   "radar": "RMA11",
+   "nivel": null
+  },
+  {
+   "lat": -25.7307,
+   "lon": -55.8282,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "radar": "RMA5",
+   "nivel": null
   },
   {
    "lat": -32.4819,
@@ -53,43 +78,27 @@
    "nivel": null
   },
   {
-   "lat": -24.3331,
-   "lon": -59.3969,
-   "max_dbz": 50,
-   "tope_km": 11.1,
+   "lat": -24.2336,
+   "lon": -59.2162,
+   "max_dbz": 51,
+   "tope_km": 12.9,
    "radar": "RMA3",
    "nivel": null
   },
   {
-   "lat": -27.5653,
-   "lon": -54.1146,
-   "max_dbz": 50,
+   "lat": -27.5832,
+   "lon": -54.0738,
+   "max_dbz": 51,
    "tope_km": 10.6,
    "radar": "RMA5",
    "nivel": null
   },
   {
-   "lat": -25.2948,
-   "lon": -55.2468,
+   "lat": -38.6961,
+   "lon": -67.1595,
    "max_dbz": 50,
-   "tope_km": 12.9,
-   "radar": "RMA5",
-   "nivel": null
-  },
-  {
-   "lat": -26.3695,
-   "lon": -66.2573,
-   "max_dbz": 50,
-   "tope_km": 17.0,
-   "radar": "RMA11",
-   "nivel": null
-  },
-  {
-   "lat": -25.513,
-   "lon": -55.8588,
-   "max_dbz": 49,
-   "tope_km": 14.1,
-   "radar": "RMA5",
+   "tope_km": 9.4,
+   "radar": "RMA7",
    "nivel": null
   },
   {
@@ -101,17 +110,9 @@
    "nivel": null
   },
   {
-   "lat": -25.0672,
-   "lon": -55.563,
+   "lat": -29.716,
+   "lon": -60.9266,
    "max_dbz": 47,
-   "tope_km": 14.1,
-   "radar": "RMA5",
-   "nivel": null
-  },
-  {
-   "lat": -29.7436,
-   "lon": -60.9157,
-   "max_dbz": 46,
    "tope_km": 15.0,
    "radar": "AR7",
    "nivel": null
@@ -131,41 +132,6 @@
    "max_dbz": 65,
    "tope_km": 10.6,
    "visto": "2026-11-30 13:10"
-  },
-  "Barrio San Jorge": {
-   "nivel": "granizo probable",
-   "km": 7.8,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "visto": "2026-11-30 13:16"
-  },
-  "El Chañar": {
-   "nivel": "granizo probable",
-   "km": 8.7,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "visto": "2026-11-30 13:16"
-  },
-  "El Naranjo (Tucumán)": {
-   "nivel": "granizo probable",
-   "km": 9.2,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "visto": "2026-11-30 13:16"
-  },
-  "La Ramada": {
-   "nivel": "granizo probable",
-   "km": 5.8,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "visto": "2026-11-30 13:16"
-  },
-  "Macomitas": {
-   "nivel": "granizo probable",
-   "km": 2.3,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "visto": "2026-11-30 13:16"
   }
  }
 }
