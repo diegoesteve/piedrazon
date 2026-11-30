@@ -1,7 +1,79 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 15:30",
- "radares": {},
- "nucleos": [],
- "localidades": {}
+ "consultado": "2026-11-30 15:45",
+ "radares": {
+  "RMA16": "2026-11-30 15:29",
+  "RMA1": "2026-11-30 15:35"
+ },
+ "nucleos": [
+  {
+   "lat": -31.8725,
+   "lon": -64.8267,
+   "max_dbz": 61,
+   "tope_km": 11.7,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.98,
+   "lon": -65.1924,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.9647,
+   "lon": -65.3092,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -31.8178,
+   "lon": -64.8896,
+   "max_dbz": 49,
+   "tope_km": 17.0,
+   "radar": "RMA16",
+   "nivel": null
+  }
+ ],
+ "localidades": {
+  "La Cumbrecita": {
+   "nivel": "granizo probable",
+   "km": 4.8,
+   "max_dbz": 61,
+   "tope_km": 11.7,
+   "visto": "2026-11-30 15:35"
+  },
+  "Las Tapias": {
+   "nivel": "granizo probable",
+   "km": 8.9,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "visto": "2026-11-30 15:35"
+  },
+  "Sauce Arriba": {
+   "nivel": "granizo probable",
+   "km": 8.2,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "visto": "2026-11-30 15:35"
+  },
+  "Villa Dolores": {
+   "nivel": "granizo probable",
+   "km": 0.9,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "visto": "2026-11-30 15:35"
+  },
+  "Villa Sarmiento (dpto. San Alberto)": {
+   "nivel": "granizo probable",
+   "km": 6.7,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "visto": "2026-11-30 15:35"
+  }
+ }
 }
