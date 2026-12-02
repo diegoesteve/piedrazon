@@ -1,13 +1,22 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 15:15",
+ "consultado": "2026-12-02 15:30",
  "radares": {
-  "RMA3": "2026-12-02 15:03",
-  "RMA11": "2026-12-02 14:57",
   "RMA20": "2026-12-02 14:53",
-  "RMA15": "2026-12-02 15:05"
+  "RMA3": "2026-12-02 15:21",
+  "RMA11": "2026-12-02 15:06",
+  "RMA15": "2026-12-02 15:13",
+  "RMA8": "2026-12-02 15:10"
  },
  "nucleos": [
+  {
+   "lat": -28.9383,
+   "lon": -58.6382,
+   "max_dbz": 61,
+   "tope_km": 8.8,
+   "radar": "RMA8",
+   "nivel": "granizo probable"
+  },
   {
    "lat": -25.4823,
    "lon": -64.2109,
@@ -17,70 +26,69 @@
    "nivel": "posible granizo"
   },
   {
-   "lat": -28.4271,
-   "lon": -65.9993,
+   "lat": -27.1411,
+   "lon": -65.8755,
    "max_dbz": 54,
-   "tope_km": 12.3,
+   "tope_km": 14.1,
    "radar": "RMA11",
    "nivel": null
   },
   {
-   "lat": -26.8875,
-   "lon": -65.566,
+   "lat": -30.3899,
+   "lon": -66.5273,
    "max_dbz": 53,
-   "tope_km": 15.2,
-   "radar": "RMA11",
-   "nivel": null
-  },
-  {
-   "lat": -26.5151,
-   "lon": -65.1327,
-   "max_dbz": 52,
-   "tope_km": 5.9,
-   "radar": "RMA11",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -23.3989,
-   "lon": -60.6518,
-   "max_dbz": 51,
-   "tope_km": 12.3,
-   "radar": "RMA3",
-   "nivel": null
-  },
-  {
-   "lat": -23.7716,
-   "lon": -59.7181,
-   "max_dbz": 51,
-   "tope_km": 12.3,
-   "radar": "RMA3",
-   "nivel": null
-  },
-  {
-   "lat": -24.0255,
-   "lon": -59.5174,
-   "max_dbz": 50,
-   "tope_km": 10.6,
-   "radar": "RMA3",
-   "nivel": null
-  },
-  {
-   "lat": -22.9156,
-   "lon": -59.8085,
-   "max_dbz": 48,
-   "tope_km": 17.0,
-   "radar": "RMA3",
-   "nivel": null
-  },
-  {
-   "lat": -30.3988,
-   "lon": -66.485,
-   "max_dbz": 47,
-   "tope_km": 7.6,
+   "tope_km": 8.2,
    "radar": "RMA15",
+   "nivel": null
+  },
+  {
+   "lat": -23.4171,
+   "lon": -60.5614,
+   "max_dbz": 52,
+   "tope_km": 12.3,
+   "radar": "RMA3",
+   "nivel": null
+  },
+  {
+   "lat": -28.445,
+   "lon": -66.0097,
+   "max_dbz": 51,
+   "tope_km": 16.4,
+   "radar": "RMA11",
+   "nivel": null
+  },
+  {
+   "lat": -23.1073,
+   "lon": -59.6278,
+   "max_dbz": 50,
+   "tope_km": 12.3,
+   "radar": "RMA3",
+   "nivel": null
+  },
+  {
+   "lat": -28.3109,
+   "lon": -65.9993,
+   "max_dbz": 49,
+   "tope_km": 12.3,
+   "radar": "RMA11",
+   "nivel": null
+  },
+  {
+   "lat": -23.3716,
+   "lon": -60.5112,
+   "max_dbz": 48,
+   "tope_km": 12.3,
+   "radar": "RMA3",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Chavarría": {
+   "nivel": "granizo probable",
+   "km": 6.7,
+   "max_dbz": 61,
+   "tope_km": 8.8,
+   "visto": "2026-12-02 15:10"
+  }
+ }
 }
