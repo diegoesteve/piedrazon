@@ -1,7 +1,42 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 12:15",
- "radares": {},
- "nucleos": [],
- "localidades": {}
+ "consultado": "2026-12-02 12:30",
+ "radares": {
+  "RMA1": "2026-12-02 12:20"
+ },
+ "nucleos": [
+  {
+   "lat": -31.1975,
+   "lon": -65.0311,
+   "max_dbz": 59,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -31.1884,
+   "lon": -64.9557,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -31.1975,
+   "lon": -65.1602,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "radar": "RMA1",
+   "nivel": null
+  }
+ ],
+ "localidades": {
+  "San Carlos Minas": {
+   "nivel": "posible granizo",
+   "km": 6.2,
+   "max_dbz": 59,
+   "tope_km": 8.8,
+   "visto": "2026-12-02 12:20"
+  }
+ }
 }
