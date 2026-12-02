@@ -1,54 +1,38 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 09:15",
+ "consultado": "2026-12-02 09:30",
  "radares": {
-  "RMA5": "2026-12-02 08:55",
-  "RMA3": "2026-12-02 09:00",
-  "RMA11": "2026-12-02 08:48",
   "RMA20": "2026-12-02 09:07",
-  "RMA15": "2026-12-02 09:00",
-  "RMA10": "2026-12-02 08:57"
+  "RMA15": "2026-12-02 09:16",
+  "RMA3": "2026-12-02 09:19",
+  "RMA5": "2026-12-02 09:13",
+  "RMA10": "2026-12-02 08:57",
+  "RMA11": "2026-12-02 09:14"
  },
  "nucleos": [
   {
-   "lat": -29.9585,
-   "lon": -67.2888,
-   "max_dbz": 64,
-   "tope_km": 9.4,
-   "radar": "RMA15",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.1564,
-   "lon": -67.257,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "radar": "RMA15",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -24.5046,
-   "lon": -61.2943,
+   "lat": -24.4866,
+   "lon": -61.1939,
    "max_dbz": 58,
    "tope_km": 13.5,
    "radar": "RMA3",
    "nivel": "granizo probable"
   },
   {
-   "lat": -24.2788,
-   "lon": -61.2441,
+   "lat": -24.2698,
+   "lon": -61.3144,
    "max_dbz": 56,
-   "tope_km": 14.7,
+   "tope_km": 12.9,
    "radar": "RMA3",
    "nivel": "granizo probable"
   },
   {
-   "lat": -24.306,
-   "lon": -61.5453,
-   "max_dbz": 54,
-   "tope_km": 17.0,
-   "radar": "RMA3",
-   "nivel": null
+   "lat": -30.1295,
+   "lon": -67.257,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "radar": "RMA15",
+   "nivel": "posible granizo"
   },
   {
    "lat": -25.3211,
@@ -59,26 +43,10 @@
    "nivel": null
   },
   {
-   "lat": -30.3988,
-   "lon": -66.485,
-   "max_dbz": 54,
-   "tope_km": 7.6,
-   "radar": "RMA15",
-   "nivel": null
-  },
-  {
-   "lat": -26.415,
-   "lon": -65.0502,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "radar": "RMA11",
-   "nivel": null
-  },
-  {
-   "lat": -24.4685,
-   "lon": -61.5453,
+   "lat": -24.2788,
+   "lon": -61.1638,
    "max_dbz": 52,
-   "tope_km": 17.0,
+   "tope_km": 13.5,
    "radar": "RMA3",
    "nivel": null
   },
@@ -88,14 +56,6 @@
    "max_dbz": 52,
    "tope_km": 6.4,
    "radar": "RMA10",
-   "nivel": null
-  },
-  {
-   "lat": -24.8939,
-   "lon": -53.5943,
-   "max_dbz": 51,
-   "tope_km": 13.5,
-   "radar": "RMA5",
    "nivel": null
   },
   {
@@ -115,37 +75,45 @@
    "nivel": null
   },
   {
-   "lat": -24.6929,
-   "lon": -53.7168,
-   "max_dbz": 49,
-   "tope_km": 17.0,
-   "radar": "RMA5",
-   "nivel": null
-  },
-  {
-   "lat": -28.2967,
-   "lon": -66.5061,
-   "max_dbz": 48,
-   "tope_km": 13.5,
+   "lat": -30.3988,
+   "lon": -66.485,
+   "max_dbz": 51,
+   "tope_km": 8.8,
    "radar": "RMA15",
    "nivel": null
   },
   {
-   "lat": -24.976,
-   "lon": -53.676,
+   "lat": -28.5344,
+   "lon": -66.411,
+   "max_dbz": 50,
+   "tope_km": 12.3,
+   "radar": "RMA15",
+   "nivel": null
+  },
+  {
+   "lat": -24.4685,
+   "lon": -60.0193,
+   "max_dbz": 48,
+   "tope_km": 10.6,
+   "radar": "RMA3",
+   "nivel": null
+  },
+  {
+   "lat": -28.4003,
+   "lon": -66.0097,
    "max_dbz": 47,
-   "tope_km": 12.9,
-   "radar": "RMA5",
+   "tope_km": 15.2,
+   "radar": "RMA11",
    "nivel": null
   }
  ],
  "localidades": {
   "Laguna Yema": {
    "nivel": "granizo probable",
-   "km": 2.6,
+   "km": 7.5,
    "max_dbz": 56,
-   "tope_km": 14.7,
-   "visto": "2026-12-02 09:00"
+   "tope_km": 12.9,
+   "visto": "2026-12-02 09:19"
   }
  }
 }
