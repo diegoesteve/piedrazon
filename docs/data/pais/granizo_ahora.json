@@ -1,133 +1,93 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-03 07:15",
+ "consultado": "2026-12-03 07:30",
  "radares": {
-  "RMA11": "2026-12-03 07:02",
-  "RMA17": "2026-12-03 07:05",
-  "RMA15": "2026-12-03 06:59",
-  "RMA16": "2026-12-03 06:47"
+  "RMA15": "2026-12-03 07:16",
+  "RMA11": "2026-12-03 07:11",
+  "RMA17": "2026-12-03 07:13",
+  "RMA10": "2026-12-03 07:18",
+  "RMA20": "2026-12-03 07:11"
  },
  "nucleos": [
   {
-   "lat": -33.1259,
-   "lon": -62.0767,
-   "max_dbz": 59,
-   "tope_km": 17.0,
-   "radar": "RMA17",
+   "lat": -24.4663,
+   "lon": -64.4118,
+   "max_dbz": 64,
+   "tope_km": 13.5,
+   "radar": "RMA20",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.459,
-   "lon": -61.4392,
-   "max_dbz": 57,
-   "tope_km": 14.7,
-   "radar": "RMA17",
+   "lat": -30.1025,
+   "lon": -67.257,
+   "max_dbz": 62,
+   "tope_km": 10.6,
+   "radar": "RMA15",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.2129,
-   "lon": -65.0773,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -28.4271,
-   "lon": -65.9993,
-   "max_dbz": 56,
-   "tope_km": 16.4,
-   "radar": "RMA11",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.0935,
-   "lon": -67.2253,
-   "max_dbz": 56,
+   "lat": -30.4257,
+   "lon": -66.4533,
+   "max_dbz": 61,
    "tope_km": 8.8,
    "radar": "RMA15",
-   "nivel": "posible granizo"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -28.2482,
-   "lon": -65.989,
-   "max_dbz": 51,
-   "tope_km": 12.9,
-   "radar": "RMA11",
+   "lat": -33.2611,
+   "lon": -62.3735,
+   "max_dbz": 61,
+   "tope_km": 10.6,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.2553,
+   "lon": -66.5379,
+   "max_dbz": 54,
+   "tope_km": 5.9,
+   "radar": "RMA15",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -38.1781,
+   "lon": -61.9678,
+   "max_dbz": 53,
+   "tope_km": 7.6,
+   "radar": "RMA10",
    "nivel": null
   },
   {
-   "lat": -28.3288,
-   "lon": -66.02,
-   "max_dbz": 50,
-   "tope_km": 15.2,
+   "lat": -28.4361,
+   "lon": -66.0097,
+   "max_dbz": 47,
+   "tope_km": 12.3,
    "radar": "RMA11",
    "nivel": null
   }
  ],
  "localidades": {
-  "Los Angeles (Catamarca)": {
+  "Capitán General Bernardo O'Higgins": {
    "nivel": "granizo probable",
-   "km": 5.5,
-   "max_dbz": 56,
-   "tope_km": 16.4,
-   "visto": "2026-12-03 07:02"
+   "km": 9.8,
+   "max_dbz": 61,
+   "tope_km": 10.6,
+   "visto": "2026-12-03 07:13"
   },
-  "Los Ángeles Norte": {
+  "Isla Verde": {
    "nivel": "granizo probable",
-   "km": 6.1,
-   "max_dbz": 56,
-   "tope_km": 16.4,
-   "visto": "2026-12-03 07:02"
+   "km": 3.5,
+   "max_dbz": 61,
+   "tope_km": 10.6,
+   "visto": "2026-12-03 07:13"
   },
-  "Los Ángeles Sur": {
+  "Polco": {
    "nivel": "granizo probable",
-   "km": 7.8,
-   "max_dbz": 56,
-   "tope_km": 16.4,
-   "visto": "2026-12-03 07:02"
-  },
-  "Achiras": {
-   "nivel": "posible granizo",
-   "km": 9.0,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "visto": "2026-12-03 06:47"
-  },
-  "Camilo Aldao": {
-   "nivel": "granizo probable",
-   "km": 1.7,
-   "max_dbz": 59,
-   "tope_km": 17.0,
-   "visto": "2026-12-03 07:05"
-  },
-  "La Punilla": {
-   "nivel": "posible granizo",
-   "km": 7.8,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "visto": "2026-12-03 06:47"
-  },
-  "Firmat (dpto. Constitución, Santa Fe)": {
-   "nivel": "granizo probable",
-   "km": 4.6,
-   "max_dbz": 57,
-   "tope_km": 14.7,
-   "visto": "2026-12-03 07:05"
-  },
-  "Firmat (dpto. General López, Santa Fe)": {
-   "nivel": "granizo probable",
-   "km": 4.4,
-   "max_dbz": 57,
-   "tope_km": 14.7,
-   "visto": "2026-12-03 07:05"
-  },
-  "Miguel Torres": {
-   "nivel": "granizo probable",
-   "km": 7.9,
-   "max_dbz": 57,
-   "tope_km": 14.7,
-   "visto": "2026-12-03 07:05"
+   "km": 8.5,
+   "max_dbz": 61,
+   "tope_km": 8.8,
+   "visto": "2026-12-03 07:16"
   }
  }
 }
