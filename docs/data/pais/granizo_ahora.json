@@ -1,52 +1,35 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-03 15:45",
+ "consultado": "2026-12-03 16:00",
  "radares": {
-  "RMA15": "2026-12-03 15:30",
-  "RMA16": "2026-12-03 15:23",
-  "RMA10": "2026-12-03 15:17"
+  "RMA15": "2026-12-03 15:47",
+  "RMA16": "2026-12-03 15:48"
  },
  "nucleos": [
   {
-   "lat": -33.2219,
-   "lon": -65.0663,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
    "lat": -30.1475,
    "lon": -67.257,
-   "max_dbz": 56,
-   "tope_km": 11.7,
+   "max_dbz": 62,
+   "tope_km": 10.0,
    "radar": "RMA15",
    "nivel": "granizo probable"
   },
   {
-   "lat": -38.1872,
-   "lon": -61.9323,
+   "lat": -33.2129,
+   "lon": -65.0994,
    "max_dbz": 56,
-   "tope_km": 5.9,
-   "radar": "RMA10",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
   }
  ],
  "localidades": {
-  "Achiras": {
-   "nivel": "granizo probable",
-   "km": 8.7,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "visto": "2026-12-03 15:23"
-  },
   "La Punilla": {
-   "nivel": "granizo probable",
-   "km": 9.0,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "visto": "2026-12-03 15:23"
+   "nivel": "posible granizo",
+   "km": 7.7,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-03 15:48"
   }
  }
 }
