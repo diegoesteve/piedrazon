@@ -1,33 +1,27 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-03 07:45",
+ "consultado": "2026-12-03 08:00",
  "radares": {
-  "RMA17": "2026-12-03 07:13"
+  "RMA17": "2026-12-03 07:38",
+  "RMA16": "2026-12-03 07:45"
  },
  "nucleos": [
   {
-   "lat": -33.2611,
-   "lon": -62.3735,
-   "max_dbz": 61,
-   "tope_km": 10.6,
+   "lat": -33.2129,
+   "lon": -65.0773,
+   "max_dbz": 50,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -32.1284,
+   "lon": -64.9897,
+   "max_dbz": 49,
+   "tope_km": 17.0,
    "radar": "RMA17",
-   "nivel": "granizo probable"
+   "nivel": null
   }
  ],
- "localidades": {
-  "Capitán General Bernardo O'Higgins": {
-   "nivel": "granizo probable",
-   "km": 9.8,
-   "max_dbz": 61,
-   "tope_km": 10.6,
-   "visto": "2026-12-03 07:13"
-  },
-  "Isla Verde": {
-   "nivel": "granizo probable",
-   "km": 3.7,
-   "max_dbz": 61,
-   "tope_km": 10.6,
-   "visto": "2026-12-03 07:13"
-  }
- }
+ "localidades": {}
 }
