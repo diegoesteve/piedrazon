@@ -1,12 +1,12 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-03 07:30",
+ "consultado": "2026-12-03 07:45",
  "radares": {
-  "RMA15": "2026-12-03 07:16",
-  "RMA11": "2026-12-03 07:11",
-  "RMA17": "2026-12-03 07:13",
-  "RMA10": "2026-12-03 07:18",
-  "RMA20": "2026-12-03 07:11"
+  "RMA15": "2026-12-03 07:32",
+  "RMA10": "2026-12-03 07:36",
+  "RMA20": "2026-12-03 07:11",
+  "RMA11": "2026-12-03 07:28",
+  "RMA17": "2026-12-03 07:13"
  },
  "nucleos": [
   {
@@ -18,22 +18,6 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.1025,
-   "lon": -67.257,
-   "max_dbz": 62,
-   "tope_km": 10.6,
-   "radar": "RMA15",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.4257,
-   "lon": -66.4533,
-   "max_dbz": 61,
-   "tope_km": 8.8,
-   "radar": "RMA15",
-   "nivel": "granizo probable"
-  },
-  {
    "lat": -33.2611,
    "lon": -62.3735,
    "max_dbz": 61,
@@ -42,27 +26,43 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.2553,
-   "lon": -66.5379,
-   "max_dbz": 54,
-   "tope_km": 5.9,
+   "lat": -30.4257,
+   "lon": -66.4533,
+   "max_dbz": 60,
+   "tope_km": 9.4,
    "radar": "RMA15",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.1025,
+   "lon": -67.257,
+   "max_dbz": 60,
+   "tope_km": 10.6,
+   "radar": "RMA15",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -27.2315,
+   "lon": -66.0716,
+   "max_dbz": 53,
+   "tope_km": 16.4,
+   "radar": "RMA11",
+   "nivel": null
+  },
+  {
+   "lat": -38.1963,
+   "lon": -61.9323,
+   "max_dbz": 51,
+   "tope_km": 5.9,
+   "radar": "RMA10",
    "nivel": null,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -38.1781,
-   "lon": -61.9678,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "radar": "RMA10",
-   "nivel": null
-  },
-  {
-   "lat": -28.4361,
-   "lon": -66.0097,
-   "max_dbz": 47,
-   "tope_km": 12.3,
+   "lat": -27.1411,
+   "lon": -65.8549,
+   "max_dbz": 51,
+   "tope_km": 12.9,
    "radar": "RMA11",
    "nivel": null
   }
@@ -85,9 +85,9 @@
   "Polco": {
    "nivel": "granizo probable",
    "km": 8.5,
-   "max_dbz": 61,
-   "tope_km": 8.8,
-   "visto": "2026-12-03 07:16"
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "visto": "2026-12-03 07:32"
   }
  }
 }
