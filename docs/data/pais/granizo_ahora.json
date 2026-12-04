@@ -1,51 +1,84 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 20:30",
+ "consultado": "2026-12-04 20:45",
  "radares": {
-  "RMA7": "2026-12-04 20:12",
-  "RMA16": "2026-12-04 20:11",
-  "RMA15": "2026-12-04 20:07"
+  "RMA15": "2026-12-04 20:32",
+  "RMA16": "2026-12-04 20:36",
+  "RMA7": "2026-12-04 20:30",
+  "RMA5": "2026-12-04 20:24"
  },
  "nucleos": [
   {
-   "lat": -33.2129,
-   "lon": -65.0994,
-   "max_dbz": 61,
-   "tope_km": 7.6,
+   "lat": -30.1475,
+   "lon": -67.257,
+   "max_dbz": 59,
+   "tope_km": 10.0,
+   "radar": "RMA15",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -38.28,
+   "lon": -69.5815,
+   "max_dbz": 59,
+   "tope_km": 15.2,
+   "radar": "RMA7",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.2219,
+   "lon": -65.0773,
+   "max_dbz": 57,
+   "tope_km": 10.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.1385,
-   "lon": -67.257,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "radar": "RMA15",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -38.3344,
+   "lat": -38.4974,
    "lon": -69.7477,
-   "max_dbz": 57,
-   "tope_km": 13.5,
+   "max_dbz": 55,
+   "tope_km": 12.9,
    "radar": "RMA7",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.3988,
+   "lon": -66.485,
+   "max_dbz": 51,
+   "tope_km": 8.2,
+   "radar": "RMA15",
+   "nivel": null
+  },
+  {
+   "lat": -24.6655,
+   "lon": -54.4308,
+   "max_dbz": 49,
+   "tope_km": 9.4,
+   "radar": "RMA5",
+   "nivel": null
+  },
+  {
+   "lat": -38.6329,
+   "lon": -69.902,
+   "max_dbz": 48,
+   "tope_km": 13.5,
+   "radar": "RMA7",
+   "nivel": null
   }
  ],
  "localidades": {
-  "Quili Malal": {
+  "Achiras": {
    "nivel": "granizo probable",
-   "km": 5.8,
+   "km": 9.5,
    "max_dbz": 57,
-   "tope_km": 13.5,
-   "visto": "2026-12-04 20:12"
+   "tope_km": 10.0,
+   "visto": "2026-12-04 20:36"
   },
   "La Punilla": {
    "nivel": "granizo probable",
-   "km": 7.7,
-   "max_dbz": 61,
-   "tope_km": 7.6,
-   "visto": "2026-12-04 20:11"
+   "km": 8.8,
+   "max_dbz": 57,
+   "tope_km": 10.0,
+   "visto": "2026-12-04 20:36"
   }
  }
 }
