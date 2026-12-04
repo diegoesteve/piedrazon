@@ -1,73 +1,81 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 06:00",
+ "consultado": "2026-12-04 06:15",
  "radares": {
-  "RMA11": "2026-12-04 05:34",
-  "RMA17": "2026-12-04 05:42",
-  "RMA15": "2026-12-04 05:44"
+  "RMA15": "2026-12-04 06:01",
+  "RMA17": "2026-12-04 05:58",
+  "RMA11": "2026-12-04 05:56"
  },
  "nucleos": [
   {
-   "lat": -27.3128,
-   "lon": -65.9684,
-   "max_dbz": 60,
-   "tope_km": 14.1,
-   "radar": "RMA11",
+   "lat": -30.3988,
+   "lon": -66.485,
+   "max_dbz": 64,
+   "tope_km": 7.6,
+   "radar": "RMA15",
    "nivel": "granizo probable"
   },
   {
    "lat": -30.1564,
    "lon": -67.257,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "radar": "RMA15",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.2013,
+   "lon": -64.9787,
    "max_dbz": 58,
-   "tope_km": 9.4,
-   "radar": "RMA15",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -32.4924,
-   "lon": -64.8248,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.2104,
-   "lon": -64.9457,
-   "max_dbz": 56,
    "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.0485,
+   "lat": -30.0665,
    "lon": -67.2359,
-   "max_dbz": 56,
+   "max_dbz": 57,
    "tope_km": 9.4,
    "radar": "RMA15",
    "nivel": "posible granizo"
   },
   {
-   "lat": -32.0006,
+   "lat": -32.0554,
    "lon": -64.9127,
-   "max_dbz": 55,
+   "max_dbz": 57,
    "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.8818,
-   "lon": -64.8248,
-   "max_dbz": 52,
+   "lat": -32.6648,
+   "lon": -64.8908,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.1375,
+   "lon": -64.9567,
+   "max_dbz": 53,
    "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -27.0143,
-   "lon": -65.8962,
-   "max_dbz": 50,
+   "lat": -31.891,
+   "lon": -64.8578,
+   "max_dbz": 49,
    "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -28.4271,
+   "lon": -65.9993,
+   "max_dbz": 49,
+   "tope_km": 14.7,
    "radar": "RMA11",
    "nivel": null
   }
@@ -75,10 +83,24 @@
  "localidades": {
   "La Paz (Córdoba)": {
    "nivel": "granizo probable",
-   "km": 9.7,
-   "max_dbz": 56,
+   "km": 6.8,
+   "max_dbz": 58,
    "tope_km": 17.0,
-   "visto": "2026-12-04 05:42"
+   "visto": "2026-12-04 05:58"
+  },
+  "Luyaba": {
+   "nivel": "granizo probable",
+   "km": 9.5,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "visto": "2026-12-04 05:58"
+  },
+  "Papagayos": {
+   "nivel": "granizo probable",
+   "km": 9.3,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "visto": "2026-12-04 05:58"
   }
  }
 }
