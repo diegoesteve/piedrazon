@@ -1,66 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 03:15",
+ "consultado": "2026-12-04 03:30",
  "radares": {
-  "RMA15": "2026-12-04 02:58",
-  "RMA17": "2026-12-04 02:42",
-  "RMA11": "2026-12-04 02:56"
+  "RMA11": "2026-12-04 03:05",
+  "RMA15": "2026-12-04 03:14",
+  "AR7": "2026-12-04 03:00"
  },
  "nucleos": [
   {
-   "lat": -30.1385,
+   "lat": -30.1205,
    "lon": -67.257,
-   "max_dbz": 63,
-   "tope_km": 8.8,
+   "max_dbz": 64,
+   "tope_km": 10.6,
    "radar": "RMA15",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.0189,
-   "lon": -64.9787,
-   "max_dbz": 59,
-   "tope_km": 17.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
+   "lat": -30.7211,
+   "lon": -66.6225,
+   "max_dbz": 51,
+   "tope_km": 10.6,
+   "radar": "RMA15",
+   "nivel": null
   },
   {
-   "lat": -30.4078,
+   "lat": -30.0485,
+   "lon": -67.2676,
+   "max_dbz": 49,
+   "tope_km": 10.6,
+   "radar": "RMA15",
+   "nivel": null
+  },
+  {
+   "lat": -30.3988,
    "lon": -66.5167,
-   "max_dbz": 58,
-   "tope_km": 7.6,
+   "max_dbz": 49,
+   "tope_km": 8.2,
    "radar": "RMA15",
-   "nivel": "posible granizo"
+   "nivel": null
   },
   {
-   "lat": -28.0958,
-   "lon": -66.0303,
-   "max_dbz": 54,
-   "tope_km": 11.1,
+   "lat": -26.5242,
+   "lon": -65.0811,
+   "max_dbz": 48,
+   "tope_km": 10.6,
    "radar": "RMA11",
+   "nivel": null
+  },
+  {
+   "lat": -29.9001,
+   "lon": -59.5531,
+   "max_dbz": 47,
+   "tope_km": 15.0,
+   "radar": "AR7",
    "nivel": null
   }
  ],
- "localidades": {
-  "La Población": {
-   "nivel": "granizo probable",
-   "km": 7.1,
-   "max_dbz": 59,
-   "tope_km": 17.0,
-   "visto": "2026-12-04 02:42"
-  },
-  "Las Chacras (Córdoba)": {
-   "nivel": "granizo probable",
-   "km": 9.6,
-   "max_dbz": 59,
-   "tope_km": 17.0,
-   "visto": "2026-12-04 02:42"
-  },
-  "San Javier y Yacanto": {
-   "nivel": "granizo probable",
-   "km": 4.9,
-   "max_dbz": 59,
-   "tope_km": 17.0,
-   "visto": "2026-12-04 02:42"
-  }
- }
+ "localidades": {}
 }
