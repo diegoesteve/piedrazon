@@ -1,75 +1,82 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 09:45",
+ "consultado": "2026-12-04 10:00",
  "radares": {
-  "RMA17": "2026-12-04 09:24",
-  "RMA15": "2026-12-04 09:28",
-  "RMA11": "2026-12-04 09:26",
-  "RMA16": "2026-12-04 09:24"
+  "RMA17": "2026-12-04 09:32",
+  "RMA16": "2026-12-04 09:41",
+  "RMA11": "2026-12-04 09:37",
+  "RMA15": "2026-12-04 09:44"
  },
  "nucleos": [
   {
-   "lat": -32.1284,
+   "lat": -33.1314,
+   "lon": -66.2368,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -28.3198,
+   "lon": -66.02,
+   "max_dbz": 58,
+   "tope_km": 9.4,
+   "radar": "RMA11",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.1295,
+   "lon": -67.2359,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "radar": "RMA15",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.1557,
    "lon": -64.9677,
-   "max_dbz": 64,
+   "max_dbz": 55,
    "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.0485,
+   "lat": -30.0665,
    "lon": -67.2359,
-   "max_dbz": 53,
-   "tope_km": 8.8,
-   "radar": "RMA15",
-   "nivel": null
-  },
-  {
-   "lat": -32.5378,
-   "lon": -64.9018,
-   "max_dbz": 51,
-   "tope_km": 15.8,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -33.077,
-   "lon": -66.2258,
-   "max_dbz": 50,
-   "tope_km": 14.1,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -28.4361,
-   "lon": -65.9993,
    "max_dbz": 49,
-   "tope_km": 9.4,
-   "radar": "RMA11",
+   "tope_km": 11.1,
+   "radar": "RMA15",
    "nivel": null
   }
  ],
  "localidades": {
-  "La Población": {
-   "nivel": "granizo probable",
-   "km": 9.1,
-   "max_dbz": 64,
-   "tope_km": 17.0,
-   "visto": "2026-12-04 09:24"
-  },
   "La Travesía": {
    "nivel": "granizo probable",
-   "km": 7.3,
-   "max_dbz": 64,
+   "km": 8.5,
+   "max_dbz": 55,
    "tope_km": 17.0,
-   "visto": "2026-12-04 09:24"
+   "visto": "2026-12-04 09:32"
   },
   "Luyaba": {
    "nivel": "granizo probable",
-   "km": 8.9,
-   "max_dbz": 64,
+   "km": 8.6,
+   "max_dbz": 55,
    "tope_km": 17.0,
-   "visto": "2026-12-04 09:24"
+   "visto": "2026-12-04 09:32"
+  },
+  "La Punta": {
+   "nivel": "granizo probable",
+   "km": 9.1,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "visto": "2026-12-04 09:41"
+  },
+  "Potrero de los Funes": {
+   "nivel": "granizo probable",
+   "km": 9.6,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "visto": "2026-12-04 09:41"
   }
  }
 }
