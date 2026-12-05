@@ -1,110 +1,141 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 12:15",
+ "consultado": "2026-12-05 12:30",
  "radares": {
-  "RMA7": "2026-12-05 12:02",
-  "RMA18": "2026-12-05 12:01",
-  "RMA15": "2026-12-05 12:00",
-  "RMA5": "2026-12-05 11:52",
-  "RMA14": "2026-12-05 12:00"
+  "RMA15": "2026-12-05 12:16",
+  "RMA5": "2026-12-05 12:19",
+  "RMA7": "2026-12-05 12:21",
+  "RMA14": "2026-12-05 12:08",
+  "RMA18": "2026-12-05 12:18"
  },
  "nucleos": [
   {
-   "lat": -35.9166,
-   "lon": -68.34,
+   "lat": -38.9482,
+   "lon": -68.2161,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "radar": "RMA7",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.1475,
+   "lon": -67.257,
+   "max_dbz": 59,
+   "tope_km": 10.6,
+   "radar": "RMA15",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -36.5279,
+   "lon": -68.8535,
    "max_dbz": 58,
    "tope_km": 17.0,
    "radar": "RMA18",
    "nivel": "granizo probable"
   },
   {
-   "lat": -38.0528,
-   "lon": -68.1449,
+   "lat": -35.9978,
+   "lon": -68.3058,
    "max_dbz": 57,
-   "tope_km": 11.1,
-   "radar": "RMA7",
+   "tope_km": 13.5,
+   "radar": "RMA18",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.1295,
-   "lon": -67.257,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "radar": "RMA15",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -39.2979,
-   "lon": -68.2874,
-   "max_dbz": 56,
-   "tope_km": 15.2,
-   "radar": "RMA7",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -38.5607,
-   "lon": -68.228,
-   "max_dbz": 56,
+   "lat": -39.047,
+   "lon": -68.8335,
+   "max_dbz": 55,
    "tope_km": 12.3,
    "radar": "RMA7",
    "nivel": "granizo probable"
   },
   {
-   "lat": -37.6696,
-   "lon": -68.4061,
-   "max_dbz": 53,
+   "lat": -38.9841,
+   "lon": -68.786,
+   "max_dbz": 55,
    "tope_km": 11.7,
+   "radar": "RMA7",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -29.8774,
+   "lon": -67.458,
+   "max_dbz": 54,
+   "tope_km": 13.5,
+   "radar": "RMA15",
+   "nivel": null
+  },
+  {
+   "lat": -38.7772,
+   "lon": -68.1449,
+   "max_dbz": 54,
+   "tope_km": 9.4,
    "radar": "RMA7",
    "nivel": null
   },
   {
-   "lat": -36.4921,
-   "lon": -68.9106,
-   "max_dbz": 53,
-   "tope_km": 17.0,
-   "radar": "RMA18",
+   "lat": -39.3783,
+   "lon": -68.2874,
+   "max_dbz": 54,
+   "tope_km": 15.8,
+   "radar": "RMA7",
    "nivel": null
   },
   {
-   "lat": -34.5446,
-   "lon": -61.6064,
+   "lat": -39.2442,
+   "lon": -68.9522,
    "max_dbz": 53,
-   "tope_km": 13.5,
+   "tope_km": 11.1,
+   "radar": "RMA7",
+   "nivel": null
+  },
+  {
+   "lat": -38.8042,
+   "lon": -68.2755,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "radar": "RMA7",
+   "nivel": null
+  },
+  {
+   "lat": -27.1184,
+   "lon": -53.9004,
+   "max_dbz": 51,
+   "tope_km": 12.3,
+   "radar": "RMA5",
+   "nivel": null
+  },
+  {
+   "lat": -34.5813,
+   "lon": -61.5836,
+   "max_dbz": 51,
+   "tope_km": 12.9,
    "radar": "RMA14",
    "nivel": null
   },
   {
-   "lat": -30.4437,
-   "lon": -66.4638,
-   "max_dbz": 51,
-   "tope_km": 7.6,
+   "lat": -30.0845,
+   "lon": -67.2253,
+   "max_dbz": 49,
+   "tope_km": 10.6,
    "radar": "RMA15",
-   "nivel": null
-  },
-  {
-   "lat": -37.9162,
-   "lon": -70.4126,
-   "max_dbz": 50,
-   "tope_km": 12.9,
-   "radar": "RMA7",
-   "nivel": null
-  },
-  {
-   "lat": -26.7416,
-   "lon": -55.155,
-   "max_dbz": 48,
-   "tope_km": 8.2,
-   "radar": "RMA5",
    "nivel": null
   }
  ],
  "localidades": {
-  "San Patricio del Chañar": {
+  "Plottier": {
    "nivel": "granizo probable",
-   "km": 9.6,
-   "max_dbz": 56,
-   "tope_km": 12.3,
-   "visto": "2026-12-05 12:02"
+   "km": 1.1,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "visto": "2026-12-05 12:21"
+  },
+  "Las Perlas": {
+   "nivel": "granizo probable",
+   "km": 6.9,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "visto": "2026-12-05 12:21"
   }
  }
 }
