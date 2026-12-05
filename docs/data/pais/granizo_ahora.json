@@ -1,44 +1,51 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 07:45",
+ "consultado": "2026-12-05 08:00",
  "radares": {
-  "RMA17": "2026-12-05 07:31",
-  "RMA16": "2026-12-05 07:06",
-  "RMA15": "2026-12-05 07:20",
-  "RMA2": "2026-12-05 07:23",
-  "RMA7": "2026-12-05 07:31"
+  "RMA15": "2026-12-05 07:45",
+  "RMA7": "2026-12-05 07:49",
+  "RMA17": "2026-12-05 07:39",
+  "RMA2": "2026-12-05 07:23"
  },
  "nucleos": [
   {
-   "lat": -32.1922,
-   "lon": -64.9347,
-   "max_dbz": 60,
-   "tope_km": 17.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.1385,
+   "lat": -30.1295,
    "lon": -67.257,
-   "max_dbz": 59,
-   "tope_km": 10.0,
-   "radar": "RMA15",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -29.8594,
-   "lon": -67.5003,
-   "max_dbz": 58,
+   "max_dbz": 62,
    "tope_km": 10.6,
    "radar": "RMA15",
    "nivel": "granizo probable"
   },
   {
-   "lat": -37.7976,
-   "lon": -69.629,
-   "max_dbz": 56,
+   "lat": -32.028,
+   "lon": -64.9018,
+   "max_dbz": 61,
    "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.2013,
+   "lon": -64.9347,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -37.9344,
+   "lon": -69.8071,
+   "max_dbz": 55,
+   "tope_km": 15.2,
    "radar": "RMA7",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.3288,
+   "lon": -64.9127,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
@@ -50,27 +57,11 @@
    "nivel": "posible granizo"
   },
   {
-   "lat": -37.7976,
-   "lon": -69.8902,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "radar": "RMA7",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.0463,
-   "lon": -64.9457,
-   "max_dbz": 54,
-   "tope_km": 17.0,
+   "lat": -32.4561,
+   "lon": -64.8468,
+   "max_dbz": 53,
+   "tope_km": 15.8,
    "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -33.1405,
-   "lon": -66.2478,
-   "max_dbz": 54,
-   "tope_km": 14.1,
-   "radar": "RMA16",
    "nivel": null
   },
   {
@@ -91,5 +82,13 @@
    "descartado": "tope bajo (2.9 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Merlo (San Luis)": {
+   "nivel": "granizo probable",
+   "km": 9.6,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "visto": "2026-12-05 07:39"
+  }
+ }
 }
