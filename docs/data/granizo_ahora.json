@@ -1,20 +1,37 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 16:00",
+ "consultado": "2026-12-05 16:15",
  "radares": {
-  "RMA17": "2026-12-05 15:49"
+  "RMA17": "2026-12-05 15:57",
+  "RMA1": "2026-12-05 16:02"
  },
  "nucleos": [
   {
-   "lat": -32.1375,
-   "lon": -63.077,
-   "max_dbz": 51,
-   "tope_km": 17.0,
+   "lat": -31.98,
+   "lon": -63.1376,
+   "max_dbz": 56,
+   "tope_km": 12.9,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.8994,
+   "lon": -63.1053,
+   "max_dbz": 54,
+   "tope_km": 12.3,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.9915,
+   "lon": -63.0331,
+   "max_dbz": 52,
+   "tope_km": 14.7,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -32.7554,
+   "lat": -32.7282,
    "lon": -62.2526,
    "max_dbz": 48,
    "tope_km": 12.9,
@@ -22,5 +39,13 @@
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Los Zorros": {
+   "nivel": "granizo probable",
+   "km": 9.7,
+   "max_dbz": 56,
+   "tope_km": 12.9,
+   "visto": "2026-12-05 16:02"
+  }
+ }
 }
