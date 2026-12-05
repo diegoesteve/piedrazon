@@ -1,94 +1,119 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 08:00",
+ "consultado": "2026-12-05 08:15",
  "radares": {
-  "RMA15": "2026-12-05 07:45",
-  "RMA7": "2026-12-05 07:49",
-  "RMA17": "2026-12-05 07:39",
-  "RMA2": "2026-12-05 07:23"
+  "RMA15": "2026-12-05 08:02",
+  "RMA17": "2026-12-05 08:03",
+  "RMA7": "2026-12-05 07:58"
  },
  "nucleos": [
   {
+   "lat": -32.4197,
+   "lon": -64.8908,
+   "max_dbz": 62,
+   "tope_km": 14.7,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.1466,
+   "lon": -64.9897,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -30.1295,
    "lon": -67.257,
-   "max_dbz": 62,
-   "tope_km": 10.6,
+   "max_dbz": 59,
+   "tope_km": 8.8,
    "radar": "RMA15",
-   "nivel": "granizo probable"
+   "nivel": "posible granizo"
   },
   {
-   "lat": -32.028,
-   "lon": -64.9018,
-   "max_dbz": 61,
-   "tope_km": 17.0,
+   "lat": -32.3106,
+   "lon": -64.9457,
+   "max_dbz": 59,
+   "tope_km": 14.7,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.2013,
-   "lon": -64.9347,
+   "lat": -38.0528,
+   "lon": -69.5696,
    "max_dbz": 58,
-   "tope_km": 17.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -37.9344,
-   "lon": -69.8071,
-   "max_dbz": 55,
-   "tope_km": 15.2,
+   "tope_km": 14.1,
    "radar": "RMA7",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.3288,
-   "lon": -64.9127,
-   "max_dbz": 55,
-   "tope_km": 14.1,
+   "lat": -32.028,
+   "lon": -64.9787,
+   "max_dbz": 56,
+   "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -35.0748,
-   "lon": -55.9077,
-   "max_dbz": 55,
-   "tope_km": 9.4,
-   "radar": "RMA2",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -32.4561,
-   "lon": -64.8468,
-   "max_dbz": 53,
-   "tope_km": 15.8,
+   "lat": -32.6376,
+   "lon": -64.9127,
+   "max_dbz": 54,
+   "tope_km": 15.2,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -35.1556,
-   "lon": -56.1433,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "radar": "RMA2",
+   "lat": -31.9458,
+   "lon": -64.9677,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "radar": "RMA17",
    "nivel": null
-  },
-  {
-   "lat": -35.6028,
-   "lon": -59.3288,
-   "max_dbz": 52,
-   "tope_km": 2.9,
-   "radar": "RMA2",
-   "nivel": null,
-   "descartado": "tope bajo (2.9 km)"
   }
  ],
  "localidades": {
-  "Merlo (San Luis)": {
+  "La Paz (Córdoba)": {
    "nivel": "granizo probable",
    "km": 9.6,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "visto": "2026-12-05 07:39"
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "visto": "2026-12-05 08:03"
+  },
+  "La Población": {
+   "nivel": "granizo probable",
+   "km": 6.4,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "visto": "2026-12-05 08:03"
+  },
+  "La Travesía": {
+   "nivel": "granizo probable",
+   "km": 6.2,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "visto": "2026-12-05 08:03"
+  },
+  "Luyaba": {
+   "nivel": "granizo probable",
+   "km": 6.5,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "visto": "2026-12-05 08:03"
+  },
+  "San Javier y Yacanto": {
+   "nivel": "granizo probable",
+   "km": 4.9,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "visto": "2026-12-05 08:03"
+  },
+  "Merlo (San Luis)": {
+   "nivel": "granizo probable",
+   "km": 7.3,
+   "max_dbz": 59,
+   "tope_km": 14.7,
+   "visto": "2026-12-05 08:03"
   }
  }
 }
