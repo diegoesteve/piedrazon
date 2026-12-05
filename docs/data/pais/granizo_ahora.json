@@ -1,90 +1,59 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 21:15",
+ "consultado": "2026-12-04 21:30",
  "radares": {
-  "RMA16": "2026-12-04 20:52",
-  "RMA7": "2026-12-04 20:57",
-  "RMA15": "2026-12-04 21:05"
+  "RMA16": "2026-12-04 21:09",
+  "RMA7": "2026-12-04 21:15",
+  "RMA15": "2026-12-04 21:22"
  },
  "nucleos": [
   {
-   "lat": -38.8583,
-   "lon": -69.8308,
-   "max_dbz": 56,
+   "lat": -33.2219,
+   "lon": -65.0773,
+   "max_dbz": 58,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -39.056,
+   "lon": -69.7477,
+   "max_dbz": 58,
    "tope_km": 12.3,
    "radar": "RMA7",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.1295,
-   "lon": -67.2465,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "radar": "RMA15",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.2219,
-   "lon": -65.0553,
-   "max_dbz": 55,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.0215,
-   "lon": -67.2676,
-   "max_dbz": 54,
-   "tope_km": 8.8,
-   "radar": "RMA15",
-   "nivel": null
-  },
-  {
-   "lat": -38.669,
-   "lon": -69.629,
-   "max_dbz": 53,
-   "tope_km": 13.5,
-   "radar": "RMA7",
-   "nivel": null
-  },
-  {
-   "lat": -38.4612,
-   "lon": -69.5221,
-   "max_dbz": 52,
+   "lat": -38.678,
+   "lon": -69.4628,
+   "max_dbz": 49,
    "tope_km": 12.9,
    "radar": "RMA7",
    "nivel": null
   },
   {
-   "lat": -38.7322,
-   "lon": -69.724,
-   "max_dbz": 51,
-   "tope_km": 12.3,
-   "radar": "RMA7",
+   "lat": -30.0485,
+   "lon": -67.2359,
+   "max_dbz": 48,
+   "tope_km": 11.1,
+   "radar": "RMA15",
    "nivel": null
   }
  ],
  "localidades": {
   "Achiras": {
-   "nivel": "posible granizo",
-   "km": 7.9,
-   "max_dbz": 55,
-   "tope_km": 7.6,
-   "visto": "2026-12-04 20:52"
-  },
-  "Ramón M. Castro": {
    "nivel": "granizo probable",
-   "km": 7.5,
-   "max_dbz": 56,
-   "tope_km": 12.3,
-   "visto": "2026-12-04 20:57"
+   "km": 9.5,
+   "max_dbz": 58,
+   "tope_km": 10.6,
+   "visto": "2026-12-04 21:09"
   },
   "La Punilla": {
-   "nivel": "posible granizo",
-   "km": 9.3,
-   "max_dbz": 55,
-   "tope_km": 7.6,
-   "visto": "2026-12-04 20:52"
+   "nivel": "granizo probable",
+   "km": 8.8,
+   "max_dbz": 58,
+   "tope_km": 10.6,
+   "visto": "2026-12-04 21:09"
   }
  }
 }
