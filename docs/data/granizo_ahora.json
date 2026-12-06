@@ -1,18 +1,64 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 15:15",
+ "consultado": "2026-12-06 15:30",
  "radares": {
-  "RMA16": "2026-12-06 14:45"
+  "RMA17": "2026-12-06 15:14",
+  "RMA16": "2026-12-06 15:18",
+  "RMA1": "2026-12-06 15:11"
  },
  "nucleos": [
   {
-   "lat": -33.2219,
-   "lon": -65.0553,
-   "max_dbz": 51,
-   "tope_km": 7.6,
+   "lat": -31.7558,
+   "lon": -64.9665,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.7167,
+   "lon": -65.0111,
+   "max_dbz": 58,
+   "tope_km": 17.0,
    "radar": "RMA16",
-   "nivel": null
+   "nivel": "granizo probable"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Arroyo de los Patos": {
+   "nivel": "granizo probable",
+   "km": 3.4,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "visto": "2026-12-06 15:11"
+  },
+  "Las Calles": {
+   "nivel": "granizo probable",
+   "km": 9.6,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "visto": "2026-12-06 15:11"
+  },
+  "Nono": {
+   "nivel": "granizo probable",
+   "km": 6.8,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "visto": "2026-12-06 15:11"
+  },
+  "San Lorenzo": {
+   "nivel": "granizo probable",
+   "km": 6.5,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 15:18"
+  },
+  "Villa Cura Brochero": {
+   "nivel": "granizo probable",
+   "km": 0.9,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 15:18"
+  }
+ }
 }

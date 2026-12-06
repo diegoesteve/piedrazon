@@ -1,36 +1,80 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 15:15",
+ "consultado": "2026-12-06 15:30",
  "radares": {
-  "RMA15": "2026-12-06 14:40",
-  "RMA5": "2026-12-06 14:44",
-  "RMA16": "2026-12-06 14:45"
+  "RMA17": "2026-12-06 15:14",
+  "RMA16": "2026-12-06 15:18",
+  "RMA1": "2026-12-06 15:11",
+  "RMA10": "2026-12-06 15:16"
  },
  "nucleos": [
   {
-   "lat": -30.4974,
-   "lon": -66.4956,
-   "max_dbz": 51,
-   "tope_km": 9.4,
-   "radar": "RMA15",
-   "nivel": null
+   "lat": -31.7558,
+   "lon": -64.9665,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -33.2219,
-   "lon": -65.0553,
-   "max_dbz": 51,
-   "tope_km": 7.6,
+   "lat": -31.7167,
+   "lon": -65.0111,
+   "max_dbz": 58,
+   "tope_km": 17.0,
    "radar": "RMA16",
-   "nivel": null
+   "nivel": "granizo probable"
   },
   {
-   "lat": -26.147,
-   "lon": -53.88,
-   "max_dbz": 49,
-   "tope_km": 10.0,
-   "radar": "RMA5",
+   "lat": -38.2053,
+   "lon": -59.941,
+   "max_dbz": 48,
+   "tope_km": 14.1,
+   "radar": "RMA10",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Arroyo Los Patos": {
+   "nivel": "granizo probable",
+   "km": 3.7,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "visto": "2026-12-06 15:11"
+  },
+  "Las Calles": {
+   "nivel": "granizo probable",
+   "km": 7.6,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "visto": "2026-12-06 15:11"
+  },
+  "Mina Clavero": {
+   "nivel": "granizo probable",
+   "km": 1.5,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 15:18"
+  },
+  "Nono": {
+   "nivel": "granizo probable",
+   "km": 5.7,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "visto": "2026-12-06 15:11"
+  },
+  "San Lorenzo (Córdoba)": {
+   "nivel": "granizo probable",
+   "km": 5.1,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 15:18"
+  },
+  "Villa Cura Brochero": {
+   "nivel": "granizo probable",
+   "km": 1.3,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 15:18"
+  }
+ }
 }
