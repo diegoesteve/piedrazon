@@ -1,64 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 16:30",
+ "consultado": "2026-12-06 16:45",
  "radares": {
-  "RMA1": "2026-12-06 16:14",
-  "RMA17": "2026-12-06 16:11",
-  "RMA16": "2026-12-06 16:15"
+  "RMA17": "2026-12-06 16:27",
+  "RMA1": "2026-12-06 16:32",
+  "RMA16": "2026-12-06 16:31"
  },
  "nucleos": [
   {
-   "lat": -31.7199,
-   "lon": -64.945,
-   "max_dbz": 63,
-   "tope_km": 14.7,
+   "lat": -31.423,
+   "lon": -64.7406,
+   "max_dbz": 58,
+   "tope_km": 11.1,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.7171,
-   "lon": -65.0117,
+   "lat": -31.7109,
+   "lon": -64.8912,
    "max_dbz": 56,
+   "tope_km": 12.9,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.7079,
+   "lon": -64.9457,
+   "max_dbz": 55,
    "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.6615,
+   "lon": -64.9007,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "radar": "RMA16",
+   "nivel": null
   }
  ],
  "localidades": {
   "Arroyo de los Patos": {
    "nivel": "granizo probable",
-   "km": 5.3,
-   "max_dbz": 56,
+   "km": 8.2,
+   "max_dbz": 55,
    "tope_km": 17.0,
-   "visto": "2026-12-06 16:11"
+   "visto": "2026-12-06 16:27"
   },
   "Mina Clavero": {
    "nivel": "granizo probable",
-   "km": 5.7,
-   "max_dbz": 63,
-   "tope_km": 14.7,
-   "visto": "2026-12-06 16:14"
-  },
-  "Nono": {
-   "nivel": "granizo probable",
-   "km": 9.8,
+   "km": 4.5,
    "max_dbz": 56,
-   "tope_km": 17.0,
-   "visto": "2026-12-06 16:11"
+   "tope_km": 12.9,
+   "visto": "2026-12-06 16:32"
   },
   "San Lorenzo": {
    "nivel": "granizo probable",
-   "km": 6.5,
-   "max_dbz": 56,
+   "km": 7.9,
+   "max_dbz": 55,
    "tope_km": 17.0,
-   "visto": "2026-12-06 16:11"
+   "visto": "2026-12-06 16:27"
   },
   "Villa Cura Brochero": {
    "nivel": "granizo probable",
-   "km": 0.9,
-   "max_dbz": 56,
+   "km": 6.6,
+   "max_dbz": 55,
    "tope_km": 17.0,
-   "visto": "2026-12-06 16:11"
+   "visto": "2026-12-06 16:27"
   }
  }
 }
