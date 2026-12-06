@@ -1,53 +1,29 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 16:45",
+ "consultado": "2026-12-06 17:00",
  "radares": {
-  "RMA18": "2026-12-06 16:31",
-  "RMA10": "2026-12-06 16:28",
-  "RMA17": "2026-12-06 16:27",
-  "RMA1": "2026-12-06 16:32",
+  "RMA14": "2026-12-06 16:29",
+  "RMA18": "2026-12-06 16:47",
+  "RMA1": "2026-12-06 16:50",
   "RMA5": "2026-12-06 16:32",
-  "RMA16": "2026-12-06 16:31",
-  "RMA14": "2026-12-06 16:29"
+  "RMA16": "2026-12-06 16:40",
+  "RMA17": "2026-12-06 16:27",
+  "RMA10": "2026-12-06 16:46"
  },
  "nucleos": [
   {
-   "lat": -39.1423,
-   "lon": -62.596,
-   "max_dbz": 58,
+   "lat": -31.3779,
+   "lon": -64.676,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -39.2675,
+   "lon": -62.5605,
+   "max_dbz": 60,
    "tope_km": 10.6,
-   "radar": "RMA10",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -31.423,
-   "lon": -64.7406,
-   "max_dbz": 58,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -31.7109,
-   "lon": -64.8912,
-   "max_dbz": 56,
-   "tope_km": 12.9,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -36.6442,
-   "lon": -68.3971,
-   "max_dbz": 55,
-   "tope_km": 11.7,
-   "radar": "RMA18",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -39.2318,
-   "lon": -62.7857,
-   "max_dbz": 55,
-   "tope_km": 10.0,
    "radar": "RMA10",
    "nivel": "granizo probable"
   },
@@ -68,37 +44,69 @@
    "nivel": null
   },
   {
-   "lat": -31.6615,
-   "lon": -64.9007,
-   "max_dbz": 52,
-   "tope_km": 17.0,
-   "radar": "RMA16",
+   "lat": -36.5995,
+   "lon": -68.3172,
+   "max_dbz": 54,
+   "tope_km": 11.1,
+   "radar": "RMA18",
    "nivel": null
   },
   {
-   "lat": -38.2507,
-   "lon": -61.4226,
-   "max_dbz": 49,
-   "tope_km": 12.9,
+   "lat": -38.8553,
+   "lon": -62.8331,
+   "max_dbz": 54,
+   "tope_km": 9.4,
    "radar": "RMA10",
    "nivel": null
   },
   {
-   "lat": -38.0874,
-   "lon": -59.7751,
-   "max_dbz": 48,
-   "tope_km": 12.9,
+   "lat": -38.999,
+   "lon": -62.4894,
+   "max_dbz": 52,
+   "tope_km": 10.6,
+   "radar": "RMA10",
+   "nivel": null
+  },
+  {
+   "lat": -31.675,
+   "lon": -64.7944,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.6615,
+   "lon": -64.9117,
+   "max_dbz": 49,
+   "tope_km": 14.1,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -38.9451,
+   "lon": -62.3471,
+   "max_dbz": 49,
+   "tope_km": 9.4,
+   "radar": "RMA10",
+   "nivel": null
+  },
+  {
+   "lat": -38.051,
+   "lon": -59.6447,
+   "max_dbz": 49,
+   "tope_km": 13.5,
    "radar": "RMA10",
    "nivel": null
   }
  ],
  "localidades": {
-  "Teniente Origone": {
+  "Mayor Buratovich": {
    "nivel": "granizo probable",
-   "km": 9.7,
-   "max_dbz": 58,
+   "km": 4.8,
+   "max_dbz": 60,
    "tope_km": 10.6,
-   "visto": "2026-12-06 16:28"
+   "visto": "2026-12-06 16:46"
   },
   "Arroyo Los Patos": {
    "nivel": "granizo probable",
@@ -121,12 +129,26 @@
    "tope_km": 17.0,
    "visto": "2026-12-06 16:27"
   },
+  "Tanti": {
+   "nivel": "granizo probable",
+   "km": 8.4,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "visto": "2026-12-06 16:50"
+  },
   "Villa Cura Brochero": {
    "nivel": "granizo probable",
    "km": 6.9,
    "max_dbz": 55,
    "tope_km": 17.0,
    "visto": "2026-12-06 16:27"
+  },
+  "Villa Flor Serrana": {
+   "nivel": "granizo probable",
+   "km": 7.8,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "visto": "2026-12-06 16:50"
   }
  }
 }
