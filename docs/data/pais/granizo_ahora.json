@@ -1,18 +1,37 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 18:15",
+ "consultado": "2026-12-06 18:30",
  "radares": {
+  "RMA10": "2026-12-06 18:16",
   "RMA18": "2026-12-06 18:01",
-  "RMA10": "2026-12-06 17:58"
+  "RMA1": "2026-12-06 18:20",
+  "RMA5": "2026-12-06 18:11",
+  "RMA19": "2026-12-06 18:14"
  },
  "nucleos": [
   {
-   "lat": -38.8823,
-   "lon": -61.6478,
-   "max_dbz": 59,
-   "tope_km": 10.0,
+   "lat": -38.7564,
+   "lon": -61.5293,
+   "max_dbz": 57,
+   "tope_km": 11.7,
    "radar": "RMA10",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -38.8733,
+   "lon": -61.5411,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "radar": "RMA10",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.4681,
+   "lon": -64.9988,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "radar": "RMA1",
+   "nivel": null
   },
   {
    "lat": -35.2368,
@@ -23,13 +42,53 @@
    "nivel": null
   },
   {
+   "lat": -25.1127,
+   "lon": -55.6344,
+   "max_dbz": 51,
+   "tope_km": 14.1,
+   "radar": "RMA5",
+   "nivel": null
+  },
+  {
    "lat": -36.7425,
    "lon": -67.37,
    "max_dbz": 50,
    "tope_km": 6.4,
    "radar": "RMA18",
    "nivel": null
+  },
+  {
+   "lat": -25.1765,
+   "lon": -55.4508,
+   "max_dbz": 49,
+   "tope_km": 12.9,
+   "radar": "RMA5",
+   "nivel": null
+  },
+  {
+   "lat": -35.136,
+   "lon": -68.0283,
+   "max_dbz": 48,
+   "tope_km": 17.0,
+   "radar": "RMA19",
+   "nivel": null
+  },
+  {
+   "lat": -25.1401,
+   "lon": -55.5324,
+   "max_dbz": 47,
+   "tope_km": 13.5,
+   "radar": "RMA5",
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "San Román": {
+   "nivel": "granizo probable",
+   "km": 1.8,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "visto": "2026-12-06 18:16"
+  }
+ }
 }
