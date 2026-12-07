@@ -1,49 +1,105 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 13:45",
+ "consultado": "2026-12-07 14:00",
  "radares": {
-  "RMA16": "2026-12-07 13:32",
-  "RMA17": "2026-12-07 13:32",
-  "RMA1": "2026-12-07 13:12"
+  "RMA16": "2026-12-07 13:40",
+  "RMA17": "2026-12-07 13:41",
+  "RMA1": "2026-12-07 13:39"
  },
  "nucleos": [
   {
-   "lat": -34.4702,
-   "lon": -64.2712,
-   "max_dbz": 58,
+   "lat": -34.7727,
+   "lon": -65.2099,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.565,
+   "lon": -64.0663,
+   "max_dbz": 57,
+   "tope_km": 10.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.4167,
+   "lon": -64.216,
+   "max_dbz": 56,
+   "tope_km": 14.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.5504,
+   "lon": -64.1939,
+   "max_dbz": 56,
    "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.5337,
-   "lon": -64.0951,
-   "max_dbz": 58,
-   "tope_km": 10.6,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
+   "lat": -34.5924,
+   "lon": -64.2312,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": null
   },
   {
-   "lat": -34.0681,
-   "lon": -64.216,
+   "lat": -34.6216,
+   "lon": -64.1829,
    "max_dbz": 52,
-   "tope_km": 10.0,
+   "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -34.4238,
-   "lon": -64.3082,
-   "max_dbz": 48,
+   "lat": -34.4504,
+   "lon": -64.2752,
+   "max_dbz": 52,
    "tope_km": 14.7,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.5658,
-   "lon": -64.2752,
-   "max_dbz": 48,
+   "lat": -34.5593,
+   "lon": -63.962,
+   "max_dbz": 51,
+   "tope_km": 14.7,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -34.6012,
+   "lon": -64.0444,
+   "max_dbz": 50,
    "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.5037,
+   "lon": -64.1983,
+   "max_dbz": 49,
+   "tope_km": 14.7,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.077,
+   "lon": -64.1277,
+   "max_dbz": 48,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -34.5125,
+   "lon": -64.2972,
+   "max_dbz": 47,
+   "tope_km": 14.7,
    "radar": "RMA17",
    "nivel": null
   }
@@ -51,24 +107,17 @@
  "localidades": {
   "Las Peñas Sud": {
    "nivel": "granizo probable",
-   "km": 1.2,
-   "max_dbz": 58,
-   "tope_km": 10.6,
-   "visto": "2026-12-07 13:12"
+   "km": 5.3,
+   "max_dbz": 57,
+   "tope_km": 10.0,
+   "visto": "2026-12-07 13:41"
   },
   "Mattaldi": {
    "nivel": "granizo probable",
-   "km": 8.7,
-   "max_dbz": 58,
+   "km": 7.4,
+   "max_dbz": 56,
    "tope_km": 17.0,
-   "visto": "2026-12-07 13:32"
-  },
-  "Nicolás Bruzzone": {
-   "nivel": "granizo probable",
-   "km": 6.9,
-   "max_dbz": 58,
-   "tope_km": 17.0,
-   "visto": "2026-12-07 13:32"
+   "visto": "2026-12-07 13:40"
   }
  }
 }
