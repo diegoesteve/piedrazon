@@ -1,27 +1,66 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 06:15",
+ "consultado": "2026-12-07 06:30",
  "radares": {
-  "RMA16": "2026-12-07 06:02",
-  "RMA1": "2026-12-07 06:06"
+  "RMA16": "2026-12-07 06:18",
+  "RMA17": "2026-12-07 06:21",
+  "RMA1": "2026-12-07 06:15"
  },
  "nucleos": [
   {
-   "lat": -32.2662,
-   "lon": -65.3108,
+   "lat": -31.9458,
+   "lon": -64.9567,
    "max_dbz": 55,
-   "tope_km": 12.3,
-   "radar": "RMA1",
+   "tope_km": 14.7,
+   "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.2395,
-   "lon": -65.3865,
-   "max_dbz": 51,
-   "tope_km": 15.2,
+   "lat": -32.2761,
+   "lon": -65.2651,
+   "max_dbz": 54,
+   "tope_km": 14.1,
    "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -32.1284,
+   "lon": -65.0007,
+   "max_dbz": 54,
+   "tope_km": 14.7,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -32.0645,
+   "lon": -64.9787,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "radar": "RMA17",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Las Rabonas": {
+   "nivel": "granizo probable",
+   "km": 8.4,
+   "max_dbz": 55,
+   "tope_km": 14.7,
+   "visto": "2026-12-07 06:21"
+  },
+  "Los Hornillos": {
+   "nivel": "granizo probable",
+   "km": 6.0,
+   "max_dbz": 55,
+   "tope_km": 14.7,
+   "visto": "2026-12-07 06:21"
+  },
+  "Villa de las Rosas": {
+   "nivel": "granizo probable",
+   "km": 7.6,
+   "max_dbz": 55,
+   "tope_km": 14.7,
+   "visto": "2026-12-07 06:21"
+  }
+ }
 }
