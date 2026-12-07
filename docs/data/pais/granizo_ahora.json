@@ -1,46 +1,63 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 23:45",
+ "consultado": "2026-12-07 00:00",
  "radares": {
-  "RMA19": "2026-12-06 23:30",
-  "RMA16": "2026-12-06 23:29",
-  "RMA18": "2026-12-06 23:29",
-  "RMA14": "2026-12-06 23:35",
+  "RMA16": "2026-12-06 23:45",
+  "RMA18": "2026-12-06 23:46",
+  "RMA19": "2026-12-06 23:47",
   "RMA10": "2026-12-06 23:23",
-  "RMA2": "2026-12-06 23:35",
-  "RMA17": "2026-12-06 23:32"
+  "RMA2": "2026-12-06 23:44",
+  "RMA14": "2026-12-06 23:35",
+  "RMA17": "2026-12-06 23:40",
+  "RMA15": "2026-12-06 23:39"
  },
  "nucleos": [
   {
-   "lat": -32.2274,
-   "lon": -67.6001,
+   "lat": -32.0908,
+   "lon": -68.2479,
+   "max_dbz": 66,
+   "tope_km": 17.0,
+   "radar": "RMA19",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.282,
+   "lon": -67.5342,
    "max_dbz": 64,
    "tope_km": 17.0,
    "radar": "RMA19",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.027,
-   "lon": -68.2918,
-   "max_dbz": 64,
+   "lat": -31.8993,
+   "lon": -68.3577,
+   "max_dbz": 62,
    "tope_km": 17.0,
    "radar": "RMA19",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.6928,
-   "lon": -65.8061,
-   "max_dbz": 59,
-   "tope_km": 12.3,
+   "lat": -34.1039,
+   "lon": -65.7509,
+   "max_dbz": 61,
+   "tope_km": 14.7,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.9358,
-   "lon": -68.3796,
+   "lat": -34.6483,
+   "lon": -65.6516,
    "max_dbz": 58,
-   "tope_km": 12.9,
-   "radar": "RMA19",
+   "tope_km": 14.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.1479,
+   "lon": -65.7811,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
@@ -52,19 +69,19 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.1192,
-   "lon": -64.9787,
+   "lat": -36.5692,
+   "lon": -58.1959,
    "max_dbz": 54,
-   "tope_km": 12.9,
-   "radar": "RMA17",
+   "tope_km": 11.7,
+   "radar": "RMA2",
    "nivel": null
   },
   {
-   "lat": -34.1486,
-   "lon": -65.8061,
-   "max_dbz": 53,
-   "tope_km": 11.7,
-   "radar": "RMA16",
+   "lat": -34.6898,
+   "lon": -65.7042,
+   "max_dbz": 50,
+   "tope_km": 14.7,
+   "radar": "RMA17",
    "nivel": null
   },
   {
@@ -76,19 +93,27 @@
    "nivel": null
   },
   {
-   "lat": -36.7012,
-   "lon": -57.4107,
+   "lat": -36.6924,
+   "lon": -57.3771,
    "max_dbz": 49,
-   "tope_km": 14.1,
+   "tope_km": 14.7,
    "radar": "RMA2",
    "nivel": null
   },
   {
-   "lat": -36.6044,
-   "lon": -58.2632,
-   "max_dbz": 47,
-   "tope_km": 12.3,
+   "lat": -36.6572,
+   "lon": -57.478,
+   "max_dbz": 49,
+   "tope_km": 11.1,
    "radar": "RMA2",
+   "nivel": null
+  },
+  {
+   "lat": -30.4347,
+   "lon": -67.7435,
+   "max_dbz": 48,
+   "tope_km": 12.9,
+   "radar": "RMA15",
    "nivel": null
   }
  ],
@@ -100,33 +125,33 @@
    "tope_km": 10.6,
    "visto": "2026-12-06 23:35"
   },
-  "Colonia Fiscal": {
-   "nivel": "granizo probable",
-   "km": 9.4,
-   "max_dbz": 58,
-   "tope_km": 12.9,
-   "visto": "2026-12-06 23:30"
-  },
-  "Las Lagunas (San Juan)": {
-   "nivel": "granizo probable",
-   "km": 7.4,
-   "max_dbz": 64,
-   "tope_km": 17.0,
-   "visto": "2026-12-06 23:30"
-  },
   "Punta del Médano": {
    "nivel": "granizo probable",
-   "km": 5.9,
-   "max_dbz": 58,
-   "tope_km": 12.9,
-   "visto": "2026-12-06 23:30"
+   "km": 5.8,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 23:47"
   },
-  "Villa Media Agua": {
+  "Tupelí": {
    "nivel": "granizo probable",
-   "km": 6.7,
+   "km": 7.0,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 23:47"
+  },
+  "Villa Borjas": {
+   "nivel": "granizo probable",
+   "km": 9.9,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "visto": "2026-12-06 23:47"
+  },
+  "Nación Ranquel": {
+   "nivel": "granizo probable",
+   "km": 7.5,
    "max_dbz": 58,
-   "tope_km": 12.9,
-   "visto": "2026-12-06 23:30"
+   "tope_km": 14.1,
+   "visto": "2026-12-06 23:45"
   }
  }
 }
