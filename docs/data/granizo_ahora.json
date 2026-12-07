@@ -1,44 +1,83 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 10:30",
+ "consultado": "2026-12-07 10:45",
  "radares": {
-  "RMA16": "2026-12-07 10:15",
-  "RMA17": "2026-12-07 10:16",
-  "RMA1": "2026-12-07 09:54"
+  "RMA16": "2026-12-07 10:32",
+  "RMA17": "2026-12-07 10:33",
+  "RMA1": "2026-12-07 10:30"
  },
  "nucleos": [
   {
-   "lat": -33.9964,
-   "lon": -65.4638,
+   "lat": -32.7554,
+   "lon": -64.7589,
+   "max_dbz": 65,
+   "tope_km": 12.9,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.0233,
+   "lon": -65.4086,
    "max_dbz": 61,
-   "tope_km": 12.3,
+   "tope_km": 11.7,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.3185,
-   "lon": -65.8834,
-   "max_dbz": 60,
-   "tope_km": 10.0,
+   "lat": -34.4167,
+   "lon": -65.7289,
+   "max_dbz": 58,
+   "tope_km": 12.9,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.7372,
-   "lon": -65.3424,
-   "max_dbz": 54,
-   "tope_km": 12.3,
-   "radar": "RMA16",
+   "lat": -32.3379,
+   "lon": -64.7808,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.0463,
+   "lon": -64.9018,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.8438,
-   "lon": -65.2651,
-   "max_dbz": 50,
+   "lat": -32.1101,
+   "lon": -64.8908,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.8887,
+   "lon": -64.978,
+   "max_dbz": 49,
    "tope_km": 12.9,
    "radar": "RMA16",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Alpa Corral": {
+   "nivel": "granizo probable",
+   "km": 8.6,
+   "max_dbz": 65,
+   "tope_km": 12.9,
+   "visto": "2026-12-07 10:33"
+  },
+  "Lutti": {
+   "nivel": "granizo probable",
+   "km": 5.3,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "visto": "2026-12-07 10:33"
+  }
+ }
 }
