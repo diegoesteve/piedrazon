@@ -1,47 +1,48 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 13:00",
+ "consultado": "2026-12-07 13:15",
  "radares": {
-  "RMA16": "2026-12-07 12:43",
-  "RMA17": "2026-12-07 12:43"
+  "RMA17": "2026-12-07 13:00",
+  "RMA16": "2026-12-07 13:07",
+  "RMA1": "2026-12-07 13:03"
  },
  "nucleos": [
   {
-   "lat": -34.3364,
-   "lon": -64.6136,
+   "lat": -34.381,
+   "lon": -64.4369,
+   "max_dbz": 59,
+   "tope_km": 17.0,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.2828,
+   "lon": -64.2933,
    "max_dbz": 58,
    "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.5504,
-   "lon": -65.6736,
-   "max_dbz": 58,
-   "tope_km": 13.5,
-   "radar": "RMA16",
+   "lat": -32.5248,
+   "lon": -64.1059,
+   "max_dbz": 56,
+   "tope_km": 14.7,
+   "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.2993,
-   "lon": -64.561,
-   "max_dbz": 54,
+   "lat": -34.3793,
+   "lon": -64.594,
+   "max_dbz": 53,
    "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.2828,
-   "lon": -64.3265,
-   "max_dbz": 52,
-   "tope_km": 15.2,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.9067,
-   "lon": -64.3706,
-   "max_dbz": 52,
+   "lat": -33.9605,
+   "lon": -64.205,
+   "max_dbz": 53,
    "tope_km": 10.0,
    "radar": "RMA16",
    "nivel": null
@@ -50,10 +51,17 @@
  "localidades": {
   "Del Campillo": {
    "nivel": "granizo probable",
-   "km": 8.6,
-   "max_dbz": 58,
+   "km": 8.8,
+   "max_dbz": 59,
    "tope_km": 17.0,
-   "visto": "2026-12-07 12:43"
+   "visto": "2026-12-07 13:07"
+  },
+  "Las Peñas Sud": {
+   "nivel": "granizo probable",
+   "km": 1.0,
+   "max_dbz": 56,
+   "tope_km": 14.7,
+   "visto": "2026-12-07 13:03"
   }
  }
 }
