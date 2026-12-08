@@ -1,19 +1,48 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-08 08:15",
+ "consultado": "2026-12-08 08:30",
  "radares": {
-  "RMA17": "2026-12-08 08:04",
-  "RMA16": "2026-12-08 07:50"
+  "RMA17": "2026-12-08 08:12"
  },
  "nucleos": [
   {
-   "lat": -32.1192,
-   "lon": -64.9677,
+   "lat": -31.9915,
+   "lon": -65.0117,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.2924,
+   "lon": -65.0007,
    "max_dbz": 52,
-   "tope_km": 10.6,
+   "tope_km": 13.5,
    "radar": "RMA17",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "La Población": {
+   "nivel": "granizo probable",
+   "km": 9.7,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "visto": "2026-12-08 08:12"
+  },
+  "San Javier y Yacanto": {
+   "nivel": "granizo probable",
+   "km": 3.8,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "visto": "2026-12-08 08:12"
+  },
+  "Villa de las Rosas": {
+   "nivel": "granizo probable",
+   "km": 6.3,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "visto": "2026-12-08 08:12"
+  }
+ }
 }
