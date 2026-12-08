@@ -1,36 +1,44 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-08 12:30",
+ "consultado": "2026-12-08 12:45",
  "radares": {
-  "RMA4": "2026-12-08 12:20",
   "RMA15": "2026-12-08 12:17",
-  "RMA8": "2026-12-08 12:20",
-  "RMA19": "2026-12-08 12:18",
-  "RMA5": "2026-12-08 12:13",
-  "RMA20": "2026-12-08 12:21"
+  "RMA19": "2026-12-08 12:26",
+  "RMA4": "2026-12-08 12:29",
+  "RMA8": "2026-12-08 12:29",
+  "RMA20": "2026-12-08 12:21",
+  "RMA5": "2026-12-08 12:31"
  },
  "nucleos": [
   {
-   "lat": -25.4869,
-   "lon": -59.5973,
-   "max_dbz": 62,
-   "tope_km": 17.0,
-   "radar": "RMA4",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -35.0216,
-   "lon": -69.2799,
-   "max_dbz": 62,
+   "lat": -35.0128,
+   "lon": -69.269,
+   "max_dbz": 64,
    "tope_km": 17.0,
    "radar": "RMA19",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.085,
-   "lon": -58.6277,
+   "lat": -30.9345,
+   "lon": -58.5647,
    "max_dbz": 61,
-   "tope_km": 12.9,
+   "tope_km": 12.3,
+   "radar": "RMA8",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -25.5327,
+   "lon": -59.6386,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "radar": "RMA4",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.9434,
+   "lon": -58.7432,
+   "max_dbz": 57,
+   "tope_km": 10.0,
    "radar": "RMA8",
    "nivel": "granizo probable"
   },
@@ -51,6 +59,14 @@
    "nivel": "posible granizo"
   },
   {
+   "lat": -30.7838,
+   "lon": -58.8377,
+   "max_dbz": 56,
+   "tope_km": 11.1,
+   "radar": "RMA8",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -23.9235,
    "lon": -62.2731,
    "max_dbz": 56,
@@ -64,14 +80,6 @@
    "max_dbz": 56,
    "tope_km": 17.0,
    "radar": "RMA20",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -25.5236,
-   "lon": -59.2158,
-   "max_dbz": 55,
-   "tope_km": 17.0,
-   "radar": "RMA4",
    "nivel": "granizo probable"
   },
   {
@@ -99,19 +107,19 @@
    "nivel": null
   },
   {
+   "lat": -33.9219,
+   "lon": -68.3357,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "radar": "RMA19",
+   "nivel": null
+  },
+  {
    "lat": -23.1231,
    "lon": -63.247,
    "max_dbz": 54,
    "tope_km": 17.0,
    "radar": "RMA20",
-   "nivel": null
-  },
-  {
-   "lat": -30.766,
-   "lon": -58.9742,
-   "max_dbz": 53,
-   "tope_km": 11.1,
-   "radar": "RMA8",
    "nivel": null
   },
   {
@@ -128,6 +136,22 @@
    "max_dbz": 53,
    "tope_km": 17.0,
    "radar": "RMA20",
+   "nivel": null
+  },
+  {
+   "lat": -25.5236,
+   "lon": -59.2364,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "radar": "RMA4",
+   "nivel": null
+  },
+  {
+   "lat": -30.7838,
+   "lon": -58.9217,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "radar": "RMA8",
    "nivel": null
   },
   {
@@ -187,10 +211,10 @@
    "nivel": null
   },
   {
-   "lat": -25.4685,
-   "lon": -59.288,
+   "lat": -26.3823,
+   "lon": -60.6285,
    "max_dbz": 48,
-   "tope_km": 13.5,
+   "tope_km": 14.7,
    "radar": "RMA4",
    "nivel": null
   },
@@ -209,15 +233,30 @@
    "tope_km": 17.0,
    "radar": "RMA20",
    "nivel": null
+  },
+  {
+   "lat": -31.1116,
+   "lon": -58.6697,
+   "max_dbz": 46,
+   "tope_km": 13.5,
+   "radar": "RMA8",
+   "nivel": null
   }
  ],
  "localidades": {
-  "Bartolomé de las Casas": {
+  "Federal": {
    "nivel": "granizo probable",
-   "km": 9.0,
-   "max_dbz": 62,
-   "tope_km": 17.0,
-   "visto": "2026-12-08 12:20"
+   "km": 3.8,
+   "max_dbz": 57,
+   "tope_km": 10.0,
+   "visto": "2026-12-08 12:29"
+  },
+  "Nueva Vizcaya": {
+   "nivel": "granizo probable",
+   "km": 5.9,
+   "max_dbz": 61,
+   "tope_km": 12.3,
+   "visto": "2026-12-08 12:29"
   },
   "Polco": {
    "nivel": "posible granizo",
