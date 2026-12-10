@@ -1,9 +1,79 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 05:15",
+ "consultado": "2026-12-10 05:30",
  "radares": {
-  "RMA16": "2026-12-10 04:51"
+  "RMA16": "2026-12-10 05:08",
+  "RMA17": "2026-12-10 05:17"
  },
- "nucleos": [],
- "localidades": {}
+ "nucleos": [
+  {
+   "lat": -32.7826,
+   "lon": -63.8355,
+   "max_dbz": 76,
+   "tope_km": 2.3,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -31.7262,
+   "lon": -62.9781,
+   "max_dbz": 70,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.637,
+   "lon": -65.8503,
+   "max_dbz": 64,
+   "tope_km": 1.2,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (1.2 km)"
+  },
+  {
+   "lat": -32.5378,
+   "lon": -63.4838,
+   "max_dbz": 59,
+   "tope_km": 3.5,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (3.5 km)"
+  },
+  {
+   "lat": -32.7645,
+   "lon": -63.7366,
+   "max_dbz": 52,
+   "tope_km": 2.3,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -32.6195,
+   "lon": -63.5057,
+   "max_dbz": 52,
+   "tope_km": 3.5,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (3.5 km)"
+  }
+ ],
+ "localidades": {
+  "El Arañado": {
+   "nivel": "granizo probable",
+   "km": 8.1,
+   "max_dbz": 70,
+   "tope_km": 8.8,
+   "visto": "2026-12-10 05:17"
+  },
+  "Sacanta": {
+   "nivel": "granizo probable",
+   "km": 9.5,
+   "max_dbz": 70,
+   "tope_km": 8.8,
+   "visto": "2026-12-10 05:17"
+  }
+ }
 }
