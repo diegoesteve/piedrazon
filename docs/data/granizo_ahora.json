@@ -1,28 +1,51 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 14:15",
+ "consultado": "2026-12-10 14:30",
  "radares": {
-  "RMA16": "2026-12-10 14:00",
-  "RMA1": "2026-12-10 14:01",
-  "RMA17": "2026-12-10 13:57"
+  "RMA16": "2026-12-10 14:16",
+  "RMA1": "2026-12-10 14:19",
+  "RMA17": "2026-12-10 14:13"
  },
  "nucleos": [
   {
-   "lat": -31.7995,
-   "lon": -65.4307,
-   "max_dbz": 60,
+   "lat": -31.8994,
+   "lon": -65.3538,
+   "max_dbz": 63,
    "tope_km": 12.3,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.8546,
+   "lon": -65.3865,
+   "max_dbz": 58,
+   "tope_km": 15.2,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.8187,
-   "lon": -65.3753,
-   "max_dbz": 59,
-   "tope_km": 11.7,
+   "lat": -31.8635,
+   "lon": -65.2677,
+   "max_dbz": 53,
+   "tope_km": 9.4,
    "radar": "RMA1",
-   "nivel": "granizo probable"
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Los Cerrillos": {
+   "nivel": "granizo probable",
+   "km": 7.3,
+   "max_dbz": 63,
+   "tope_km": 12.3,
+   "visto": "2026-12-10 14:19"
+  },
+  "San José": {
+   "nivel": "granizo probable",
+   "km": 9.8,
+   "max_dbz": 63,
+   "tope_km": 12.3,
+   "visto": "2026-12-10 14:19"
+  }
+ }
 }
