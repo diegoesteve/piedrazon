@@ -1,41 +1,23 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 19:00",
+ "consultado": "2026-12-10 19:15",
  "radares": {
-  "RMA16": "2026-12-10 18:46",
-  "RMA1": "2026-12-10 18:49",
-  "RMA17": "2026-12-10 18:35"
+  "RMA16": "2026-12-10 18:55",
+  "RMA1": "2026-12-10 18:58",
+  "RMA17": "2026-12-10 18:51"
  },
  "nucleos": [
   {
-   "lat": -32.6411,
-   "lon": -65.8503,
+   "lat": -32.6775,
+   "lon": -65.8834,
    "max_dbz": 59,
-   "tope_km": 12.9,
+   "tope_km": 10.6,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.2219,
-   "lon": -65.0553,
-   "max_dbz": 59,
-   "tope_km": 5.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.8994,
-   "lon": -64.8374,
-   "max_dbz": 59,
-   "tope_km": 5.9,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.9621,
-   "lon": -64.9557,
+   "lat": -31.98,
+   "lon": -64.8804,
    "max_dbz": 53,
    "tope_km": 5.9,
    "radar": "RMA1",
@@ -43,21 +25,30 @@
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -31.9641,
-   "lon": -65.0776,
-   "max_dbz": 50,
-   "tope_km": 11.1,
-   "radar": "RMA17",
-   "nivel": null
+   "lat": -31.9263,
+   "lon": -64.7944,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -33.0499,
-   "lon": -64.8344,
-   "max_dbz": 49,
-   "tope_km": 4.7,
+   "lat": -33.9874,
+   "lon": -65.6405,
+   "max_dbz": 51,
+   "tope_km": 5.3,
    "radar": "RMA16",
    "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -32.3583,
+   "lon": -65.2982,
+   "max_dbz": 47,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": null
   }
  ],
  "localidades": {}
