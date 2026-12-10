@@ -1,55 +1,84 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 19:15",
+ "consultado": "2026-12-10 19:30",
  "radares": {
-  "RMA16": "2026-12-10 18:55",
-  "RMA1": "2026-12-10 18:58",
-  "RMA17": "2026-12-10 18:51"
+  "RMA17": "2026-12-10 19:16",
+  "RMA16": "2026-12-10 19:19",
+  "RMA1": "2026-12-10 19:16"
  },
  "nucleos": [
   {
-   "lat": -32.6775,
-   "lon": -65.8834,
-   "max_dbz": 59,
-   "tope_km": 10.6,
+   "lat": -33.8169,
+   "lon": -65.6184,
+   "max_dbz": 61,
+   "tope_km": 6.4,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.98,
-   "lon": -64.8804,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.9263,
-   "lon": -64.7944,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -33.9874,
-   "lon": -65.6405,
-   "max_dbz": 51,
-   "tope_km": 5.3,
+   "lat": -33.8079,
+   "lon": -65.4417,
+   "max_dbz": 57,
+   "tope_km": 7.0,
    "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
+   "nivel": "posible granizo"
   },
   {
-   "lat": -32.3583,
-   "lon": -65.2982,
-   "max_dbz": 47,
+   "lat": -32.6775,
+   "lon": -65.6847,
+   "max_dbz": 55,
+   "tope_km": 12.3,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.2215,
+   "lon": -65.1602,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.6137,
+   "lon": -65.3865,
+   "max_dbz": 54,
    "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -32.0338,
+   "lon": -65.0633,
+   "max_dbz": 53,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -32.2377,
+   "lon": -65.2205,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.3665,
+   "lon": -64.6577,
+   "max_dbz": 50,
+   "tope_km": 6.4,
    "radar": "RMA16",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "La Paz": {
+   "nivel": "posible granizo",
+   "km": 7.4,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-10 19:16"
+  }
+ }
 }
