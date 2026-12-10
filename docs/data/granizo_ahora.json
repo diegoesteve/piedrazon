@@ -1,72 +1,85 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 18:15",
+ "consultado": "2026-12-10 18:30",
  "radares": {
-  "RMA16": "2026-12-10 17:57",
-  "RMA1": "2026-12-10 18:04"
+  "RMA16": "2026-12-10 18:22",
+  "RMA1": "2026-12-10 18:13",
+  "RMA17": "2026-12-10 18:18"
  },
  "nucleos": [
   {
-   "lat": -31.9711,
-   "lon": -65.0848,
-   "max_dbz": 55,
+   "lat": -33.2129,
+   "lon": -65.0773,
+   "max_dbz": 65,
+   "tope_km": 5.9,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.8684,
+   "lon": -65.6957,
+   "max_dbz": 56,
    "tope_km": 6.4,
-   "radar": "RMA1",
+   "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -32.3401,
-   "lon": -65.2651,
-   "max_dbz": 53,
+   "lat": -32.6684,
+   "lon": -65.3865,
+   "max_dbz": 51,
    "tope_km": 8.2,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -32.8321,
-   "lon": -65.8172,
-   "max_dbz": 53,
-   "tope_km": 11.1,
+   "lat": -31.989,
+   "lon": -65.0418,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.8994,
+   "lon": -65.1494,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.8086,
+   "lon": -65.0556,
+   "max_dbz": 51,
+   "tope_km": 12.3,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -32.8684,
+   "lon": -65.5522,
+   "max_dbz": 48,
+   "tope_km": 6.4,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -32.3733,
-   "lon": -65.1602,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "radar": "RMA1",
+   "lat": -32.9683,
+   "lon": -65.773,
+   "max_dbz": 48,
+   "tope_km": 8.8,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -32.1663,
+   "lon": -65.254,
+   "max_dbz": 47,
+   "tope_km": 9.4,
+   "radar": "RMA16",
    "nivel": null
   }
  ],
- "localidades": {
-  "Las Tapias": {
-   "nivel": "posible granizo",
-   "km": 3.8,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "visto": "2026-12-10 18:04"
-  },
-  "San Javier y Yacanto": {
-   "nivel": "posible granizo",
-   "km": 7.1,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "visto": "2026-12-10 18:04"
-  },
-  "Sauce Arriba": {
-   "nivel": "posible granizo",
-   "km": 9.9,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "visto": "2026-12-10 18:04"
-  },
-  "Villa de las Rosas": {
-   "nivel": "posible granizo",
-   "km": 5.8,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "visto": "2026-12-10 18:04"
-  }
- }
+ "localidades": {}
 }
