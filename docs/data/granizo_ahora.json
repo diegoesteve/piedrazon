@@ -1,85 +1,120 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 15:30",
+ "consultado": "2026-12-10 15:45",
  "radares": {
-  "RMA17": "2026-12-10 15:11",
-  "RMA1": "2026-12-10 15:04",
-  "RMA16": "2026-12-10 15:22"
+  "RMA16": "2026-12-10 15:30",
+  "RMA17": "2026-12-10 15:27",
+  "RMA1": "2026-12-10 15:31"
  },
  "nucleos": [
   {
-   "lat": -32.0517,
-   "lon": -65.3968,
-   "max_dbz": 58,
-   "tope_km": null,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -32.1846,
-   "lon": -65.3865,
+   "lat": -31.9831,
+   "lon": -65.2761,
    "max_dbz": 58,
    "tope_km": 12.3,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.1022,
-   "lon": -65.4197,
-   "max_dbz": 57,
-   "tope_km": 12.9,
-   "radar": "RMA16",
+   "lat": -31.8635,
+   "lon": -65.1817,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.7903,
-   "lon": -65.2651,
+   "lat": -32.0158,
+   "lon": -65.2139,
    "max_dbz": 55,
-   "tope_km": 12.9,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
+   "tope_km": 9.4,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
   },
   {
-   "lat": -31.8456,
-   "lon": -64.902,
+   "lat": -32.0656,
+   "lon": -65.3865,
    "max_dbz": 54,
+   "tope_km": 12.3,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -31.8366,
+   "lon": -64.9773,
+   "max_dbz": 52,
    "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -31.9831,
+   "lat": -32.2121,
    "lon": -65.3534,
-   "max_dbz": 54,
-   "tope_km": 11.1,
+   "max_dbz": 50,
+   "tope_km": 11.7,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -33.2219,
-   "lon": -65.0663,
-   "max_dbz": 52,
-   "tope_km": 1.8,
-   "radar": "RMA16",
+   "lat": -32.1284,
+   "lon": -65.3634,
+   "max_dbz": 50,
+   "tope_km": 11.7,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -31.8187,
+   "lon": -64.8697,
+   "max_dbz": 50,
+   "tope_km": 4.7,
+   "radar": "RMA1",
    "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
-  },
-  {
-   "lat": -31.9097,
-   "lon": -65.2209,
-   "max_dbz": 49,
-   "tope_km": 9.4,
-   "radar": "RMA16",
-   "nivel": null
+   "descartado": "tope bajo (4.7 km)"
   }
  ],
  "localidades": {
+  "Conlara": {
+   "nivel": "posible granizo",
+   "km": 9.3,
+   "max_dbz": 55,
+   "tope_km": 9.4,
+   "visto": "2026-12-10 15:31"
+  },
+  "San José": {
+   "nivel": "granizo probable",
+   "km": 3.9,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "visto": "2026-12-10 15:30"
+  },
   "San Pedro": {
    "nivel": "granizo probable",
-   "km": 9.5,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "visto": "2026-12-10 15:22"
+   "km": 6.1,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "visto": "2026-12-10 15:31"
+  },
+  "Sauce Arriba": {
+   "nivel": "granizo probable",
+   "km": 5.6,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "visto": "2026-12-10 15:31"
+  },
+  "Villa Dolores": {
+   "nivel": "granizo probable",
+   "km": 7.1,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "visto": "2026-12-10 15:30"
+  },
+  "Villa Sarmiento (dpto. San Alberto)": {
+   "nivel": "granizo probable",
+   "km": 6.4,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "visto": "2026-12-10 15:31"
   }
  }
 }
