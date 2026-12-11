@@ -1,69 +1,114 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 06:15",
+ "consultado": "2026-12-11 06:30",
  "radares": {
-  "RMA17": "2026-12-11 06:04",
-  "RMA16": "2026-12-11 05:58",
-  "RMA1": "2026-12-11 06:03"
+  "RMA1": "2026-12-11 06:21",
+  "RMA17": "2026-12-11 06:20",
+  "RMA16": "2026-12-11 06:22"
  },
  "nucleos": [
   {
-   "lat": -30.1439,
-   "lon": -64.6976,
-   "max_dbz": 58,
-   "tope_km": 10.6,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.2013,
-   "lon": -64.9787,
-   "max_dbz": 56,
+   "lat": -32.1192,
+   "lon": -64.9677,
+   "max_dbz": 61,
    "tope_km": 7.6,
    "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -29.8604,
-   "lon": -64.5362,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.1531,
-   "lon": -64.1166,
-   "max_dbz": 56,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.7372,
-   "lon": -63.1007,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": null
+   "nivel": "granizo probable"
   },
   {
    "lat": -31.9732,
    "lon": -64.9787,
-   "max_dbz": 49,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -29.9337,
+   "lon": -64.4071,
+   "max_dbz": 56,
    "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.2352,
+   "lon": -64.3748,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.1922,
+   "lon": -64.9787,
+   "max_dbz": 54,
+   "tope_km": 6.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -32.6195,
-   "lon": -64.9237,
+   "lat": -30.2443,
+   "lon": -63.9768,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.0708,
+   "lon": -64.5685,
+   "max_dbz": 51,
+   "tope_km": 9.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.9533,
+   "lon": -64.0736,
    "max_dbz": 48,
-   "tope_km": 5.9,
-   "radar": "RMA17",
+   "tope_km": 5.3,
+   "radar": "RMA1",
    "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -30.1257,
+   "lon": -64.0843,
+   "max_dbz": 47,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "La Población": {
+   "nivel": "granizo probable",
+   "km": 5.4,
+   "max_dbz": 61,
+   "tope_km": 7.6,
+   "visto": "2026-12-11 06:20"
+  },
+  "Los Hornillos": {
+   "nivel": "granizo probable",
+   "km": 8.4,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "visto": "2026-12-11 06:20"
+  },
+  "San Javier y Yacanto": {
+   "nivel": "granizo probable",
+   "km": 7.4,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "visto": "2026-12-11 06:20"
+  },
+  "Villa de las Rosas": {
+   "nivel": "granizo probable",
+   "km": 6.6,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "visto": "2026-12-11 06:20"
+  }
+ }
 }
