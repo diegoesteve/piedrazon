@@ -1,115 +1,39 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 04:45",
+ "consultado": "2026-12-11 05:00",
  "radares": {
-  "RMA16": "2026-12-11 04:36",
-  "RMA1": "2026-12-11 04:31",
-  "RMA17": "2026-12-11 04:26"
+  "RMA1": "2026-12-11 04:50",
+  "RMA17": "2026-12-11 04:26",
+  "RMA16": "2026-12-11 04:44"
  },
  "nucleos": [
   {
-   "lat": -30.8899,
-   "lon": -64.3533,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -31.1884,
-   "lon": -64.9342,
-   "max_dbz": 59,
-   "tope_km": 7.0,
+   "lat": -31.1071,
+   "lon": -64.2565,
+   "max_dbz": 56,
+   "tope_km": 7.6,
    "radar": "RMA1",
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.4994,
-   "lon": -64.321,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.7901,
-   "lon": -64.3533,
-   "max_dbz": 57,
-   "tope_km": 10.6,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.2219,
-   "lon": -65.0773,
-   "max_dbz": 55,
-   "tope_km": 4.7,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -30.5085,
-   "lon": -64.5362,
-   "max_dbz": 55,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.8083,
-   "lon": -64.6438,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.6903,
-   "lon": -64.0413,
-   "max_dbz": 53,
-   "tope_km": 7.0,
+   "lat": -30.5904,
+   "lon": -64.1596,
+   "max_dbz": 54,
+   "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -31.0528,
-   "lon": -64.4716,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.7027,
-   "lon": -63.7616,
-   "max_dbz": 52,
-   "tope_km": 4.1,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (4.1 km)"
-  },
-  {
-   "lat": -29.7046,
+   "lat": -30.554,
    "lon": -64.3856,
-   "max_dbz": 51,
-   "tope_km": 7.0,
+   "max_dbz": 52,
+   "tope_km": 10.6,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -32.409,
-   "lon": -64.3103,
-   "max_dbz": 51,
-   "tope_km": 3.5,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
-  },
-  {
-   "lat": -30.9261,
-   "lon": -64.633,
+   "lat": -31.2697,
+   "lon": -64.7944,
    "max_dbz": 51,
    "tope_km": 7.0,
    "radar": "RMA1",
@@ -125,17 +49,26 @@
    "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -31.3509,
-   "lon": -64.633,
+   "lat": -33.2038,
+   "lon": -65.1105,
+   "max_dbz": 51,
+   "tope_km": 4.1,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
+  },
+  {
+   "lat": -31.2968,
+   "lon": -65.1494,
    "max_dbz": 50,
-   "tope_km": 7.6,
+   "tope_km": 9.4,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -31.387,
-   "lon": -64.7729,
-   "max_dbz": 48,
+   "lat": -30.4721,
+   "lon": -64.278,
+   "max_dbz": 49,
    "tope_km": 5.3,
    "radar": "RMA1",
    "nivel": null,
@@ -143,33 +76,40 @@
   }
  ],
  "localidades": {
-  "Charbonier": {
+  "Agua de Oro": {
    "nivel": "posible granizo",
-   "km": 9.3,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "visto": "2026-12-11 04:31"
+   "km": 9.2,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-11 04:50"
   },
-  "Deán Funes": {
-   "nivel": "granizo probable",
-   "km": 9.1,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "visto": "2026-12-11 04:31"
+  "El Manzano": {
+   "nivel": "posible granizo",
+   "km": 8.3,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-11 04:50"
   },
-  "Los Pozos": {
-   "nivel": "granizo probable",
-   "km": 5.8,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "visto": "2026-12-11 04:31"
+  "Río Ceballos": {
+   "nivel": "posible granizo",
+   "km": 9.4,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-11 04:50"
   },
-  "San Marcos Sierra": {
+  "Salsipuedes": {
    "nivel": "posible granizo",
    "km": 4.6,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "visto": "2026-12-11 04:31"
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-11 04:50"
+  },
+  "Villa Cerro Azul": {
+   "nivel": "posible granizo",
+   "km": 8.0,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-11 04:50"
   }
  }
 }
