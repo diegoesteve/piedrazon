@@ -1,77 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 18:15",
+ "consultado": "2026-12-11 18:30",
  "radares": {
-  "RMA1": "2026-12-11 18:03",
-  "RMA17": "2026-12-11 17:37",
-  "RMA16": "2026-12-11 18:04"
+  "RMA16": "2026-12-11 18:12",
+  "RMA1": "2026-12-11 18:12"
  },
  "nucleos": [
   {
-   "lat": -30.3537,
-   "lon": -63.5034,
+   "lat": -33.2219,
+   "lon": -65.0663,
+   "max_dbz": 59,
+   "tope_km": 1.8,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (1.8 km)"
+  },
+  {
+   "lat": -30.3811,
+   "lon": -63.9983,
    "max_dbz": 56,
-   "tope_km": 9.4,
+   "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": "posible granizo"
   },
   {
-   "lat": -33.6922,
-   "lon": -65.1766,
+   "lat": -30.3628,
+   "lon": -63.4173,
+   "max_dbz": 54,
+   "tope_km": 7.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.2443,
+   "lon": -63.3205,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -32.9773,
+   "lon": -65.8172,
    "max_dbz": 51,
    "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -30.6267,
-   "lon": -64.2995,
-   "max_dbz": 50,
-   "tope_km": 5.9,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -30.3537,
-   "lon": -64.0628,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -32.9501,
-   "lon": -65.8945,
-   "max_dbz": 50,
-   "tope_km": 9.4,
    "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -30.299,
-   "lon": -63.3958,
-   "max_dbz": 48,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -34.7341,
-   "lon": -63.8465,
-   "max_dbz": 48,
-   "tope_km": 6.4,
-   "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
-  "Las Arrias": {
+  "San José de la Dormida": {
    "nivel": "posible granizo",
-   "km": 8.8,
+   "km": 5.6,
    "max_dbz": 56,
-   "tope_km": 9.4,
-   "visto": "2026-12-11 18:03"
+   "tope_km": 8.2,
+   "visto": "2026-12-11 18:12"
   }
  }
 }
