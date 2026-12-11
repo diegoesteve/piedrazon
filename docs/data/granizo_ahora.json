@@ -1,74 +1,65 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 12:00",
+ "consultado": "2026-12-11 12:15",
  "radares": {
-  "RMA1": "2026-12-11 11:51"
+  "RMA1": "2026-12-11 12:00"
  },
  "nucleos": [
   {
    "lat": -30.9804,
-   "lon": -63.5572,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -29.8879,
-   "lon": -65.0633,
-   "max_dbz": 55,
-   "tope_km": 10.6,
+   "lon": -63.4711,
+   "max_dbz": 61,
+   "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.8355,
-   "lon": -64.1596,
+   "lat": -30.9623,
+   "lon": -63.8692,
+   "max_dbz": 57,
+   "tope_km": 8.2,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.217,
+   "lon": -64.4071,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.1622,
+   "lon": -64.6545,
    "max_dbz": 52,
-   "tope_km": 5.3,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -30.2352,
-   "lon": -64.3963,
-   "max_dbz": 50,
-   "tope_km": 7.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.1439,
-   "lon": -64.7298,
-   "max_dbz": 50,
    "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.9261,
-   "lon": -63.923,
-   "max_dbz": 49,
-   "tope_km": 6.4,
+   "lat": -29.9062,
+   "lon": -65.0095,
+   "max_dbz": 51,
+   "tope_km": 10.6,
    "radar": "RMA1",
    "nivel": null
   }
  ],
  "localidades": {
-  "El Crispín": {
-   "nivel": "posible granizo",
-   "km": 6.4,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "visto": "2026-12-11 11:51"
-  },
   "Maquinista Gallini": {
+   "nivel": "granizo probable",
+   "km": 9.2,
+   "max_dbz": 61,
+   "tope_km": 7.0,
+   "visto": "2026-12-11 12:00"
+  },
+  "Quilino": {
    "nivel": "posible granizo",
-   "km": 7.3,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "visto": "2026-12-11 11:51"
+   "km": 6.8,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "visto": "2026-12-11 12:00"
   }
  }
 }
