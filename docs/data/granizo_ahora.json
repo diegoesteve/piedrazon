@@ -1,49 +1,77 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 23:00",
+ "consultado": "2026-12-10 23:15",
  "radares": {
-  "RMA1": "2026-12-10 22:45",
-  "RMA16": "2026-12-10 22:44",
+  "RMA16": "2026-12-10 23:00",
+  "RMA1": "2026-12-10 23:03",
   "RMA17": "2026-12-10 22:50"
  },
  "nucleos": [
   {
-   "lat": -29.7413,
-   "lon": -64.5577,
-   "max_dbz": 55,
+   "lat": -33.2129,
+   "lon": -65.0994,
+   "max_dbz": 62,
+   "tope_km": 4.1,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
+  },
+  {
+   "lat": -30.1987,
+   "lon": -64.0951,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -29.4015,
+   "lon": -64.59,
+   "max_dbz": 56,
    "tope_km": 11.1,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -29.6955,
-   "lon": -64.6115,
-   "max_dbz": 55,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -31.414,
-   "lon": -64.8159,
-   "max_dbz": 55,
-   "tope_km": 7.0,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
+   "lat": -33.4838,
+   "lon": -65.2761,
+   "max_dbz": 52,
+   "tope_km": 4.7,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
   },
   {
    "lat": -34.2738,
-   "lon": -65.1105,
-   "max_dbz": 54,
-   "tope_km": 7.0,
+   "lon": -65.0221,
+   "max_dbz": 51,
+   "tope_km": 5.3,
    "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.3779,
+   "lon": -64.945,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.08,
-   "lon": -64.2995,
+   "lat": -34.3096,
+   "lon": -65.1326,
    "max_dbz": 50,
-   "tope_km": 7.6,
+   "tope_km": 5.3,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -29.7413,
+   "lon": -64.4824,
+   "max_dbz": 50,
+   "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": null
   },
