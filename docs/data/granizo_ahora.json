@@ -1,79 +1,45 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 23:15",
+ "consultado": "2026-12-10 23:30",
  "radares": {
-  "RMA16": "2026-12-10 23:00",
-  "RMA1": "2026-12-10 23:03",
-  "RMA17": "2026-12-10 22:50"
+  "RMA17": "2026-12-10 22:50",
+  "RMA16": "2026-12-10 23:09",
+  "RMA1": "2026-12-10 23:12"
  },
  "nucleos": [
   {
-   "lat": -33.2129,
-   "lon": -65.0994,
-   "max_dbz": 62,
+   "lat": -30.2261,
+   "lon": -64.0198,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.2219,
+   "lon": -65.0773,
+   "max_dbz": 56,
    "tope_km": 4.1,
    "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (4.1 km)"
   },
   {
-   "lat": -30.1987,
-   "lon": -64.0951,
-   "max_dbz": 60,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -29.4015,
-   "lon": -64.59,
+   "lat": -29.7505,
+   "lon": -64.3963,
    "max_dbz": 56,
-   "tope_km": 11.1,
+   "tope_km": 8.2,
    "radar": "RMA1",
-   "nivel": "granizo probable"
+   "nivel": "posible granizo"
   },
   {
    "lat": -33.4838,
-   "lon": -65.2761,
-   "max_dbz": 52,
+   "lon": -65.2651,
+   "max_dbz": 51,
    "tope_km": 4.7,
    "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -34.2738,
-   "lon": -65.0221,
-   "max_dbz": 51,
-   "tope_km": 5.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.3779,
-   "lon": -64.945,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -34.3096,
-   "lon": -65.1326,
-   "max_dbz": 50,
-   "tope_km": 5.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -29.7413,
-   "lon": -64.4824,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
   },
   {
    "lat": -32.9183,
@@ -82,7 +48,48 @@
    "tope_km": 6.4,
    "radar": "RMA17",
    "nivel": null
+  },
+  {
+   "lat": -29.4199,
+   "lon": -64.5039,
+   "max_dbz": 50,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.432,
+   "lon": -64.8697,
+   "max_dbz": 49,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.1348,
+   "lon": -64.0951,
+   "max_dbz": 48,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -32.6493,
+   "lon": -64.3533,
+   "max_dbz": 46,
+   "tope_km": 3.5,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (3.5 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Churqui Cañada": {
+   "nivel": "posible granizo",
+   "km": 7.9,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "visto": "2026-12-10 23:12"
+  }
+ }
 }
