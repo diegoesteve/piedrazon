@@ -1,51 +1,51 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 16:00",
+ "consultado": "2026-12-11 16:15",
  "radares": {
-  "RMA16": "2026-12-11 15:53",
-  "RMA17": "2026-12-11 15:43",
-  "RMA1": "2026-12-11 15:47"
+  "RMA16": "2026-12-11 16:01",
+  "RMA1": "2026-12-11 16:05",
+  "RMA17": "2026-12-11 15:43"
  },
  "nucleos": [
   {
+   "lat": -33.673,
+   "lon": -65.4749,
+   "max_dbz": 63,
+   "tope_km": null,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -33.601,
    "lon": -65.6957,
-   "max_dbz": 61,
-   "tope_km": 7.0,
+   "max_dbz": 62,
+   "tope_km": 10.6,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.592,
-   "lon": -65.5853,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.574,
-   "lon": -65.4638,
-   "max_dbz": 61,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.1074,
-   "lon": -64.1704,
-   "max_dbz": 60,
-   "tope_km": 10.0,
+   "lat": -30.1531,
+   "lon": -64.009,
+   "max_dbz": 62,
+   "tope_km": 12.3,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.7629,
-   "lon": -63.4066,
-   "max_dbz": 57,
-   "tope_km": 7.0,
+   "lat": -29.7138,
+   "lon": -63.3958,
+   "max_dbz": 49,
+   "tope_km": 7.6,
    "radar": "RMA1",
-   "nivel": "posible granizo"
+   "nivel": null
+  },
+  {
+   "lat": -30.4084,
+   "lon": -64.1166,
+   "max_dbz": 48,
+   "tope_km": 7.6,
+   "radar": "RMA1",
+   "nivel": null
   },
   {
    "lat": -33.6205,
@@ -54,23 +54,29 @@
    "tope_km": 9.4,
    "radar": "RMA17",
    "nivel": null
-  },
-  {
-   "lat": -30.1987,
-   "lon": -64.0736,
-   "max_dbz": 48,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": null
   }
  ],
  "localidades": {
-  "Obispo Trejo": {
-   "nivel": "posible granizo",
-   "km": 1.8,
-   "max_dbz": 57,
-   "tope_km": 7.0,
-   "visto": "2026-12-11 15:47"
+  "Caminiaga": {
+   "nivel": "granizo probable",
+   "km": 10.0,
+   "max_dbz": 62,
+   "tope_km": 12.3,
+   "visto": "2026-12-11 16:05"
+  },
+  "Cerro Colorado": {
+   "nivel": "granizo probable",
+   "km": 9.4,
+   "max_dbz": 62,
+   "tope_km": 12.3,
+   "visto": "2026-12-11 16:05"
+  },
+  "Churqui Cañada": {
+   "nivel": "granizo probable",
+   "km": 9.7,
+   "max_dbz": 62,
+   "tope_km": 12.3,
+   "visto": "2026-12-11 16:05"
   }
  }
 }
