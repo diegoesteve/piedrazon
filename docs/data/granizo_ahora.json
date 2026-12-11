@@ -1,59 +1,52 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 16:30",
+ "consultado": "2026-12-11 16:45",
  "radares": {
-  "RMA16": "2026-12-11 16:18",
-  "RMA1": "2026-12-11 16:14",
-  "RMA17": "2026-12-11 16:15"
+  "RMA1": "2026-12-11 16:33",
+  "RMA17": "2026-12-11 16:32",
+  "RMA16": "2026-12-11 16:34"
  },
  "nucleos": [
   {
-   "lat": -33.718,
-   "lon": -65.4638,
-   "max_dbz": 63,
-   "tope_km": 8.8,
+   "lat": -33.7899,
+   "lon": -65.3755,
+   "max_dbz": 64,
+   "tope_km": 6.4,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.1713,
-   "lon": -63.9768,
-   "max_dbz": 60,
-   "tope_km": 12.3,
+   "lat": -30.1622,
+   "lon": -63.8046,
+   "max_dbz": 58,
+   "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.4448,
-   "lon": -64.0305,
-   "max_dbz": 54,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.2352,
-   "lon": -63.9983,
-   "max_dbz": 50,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": null
+   "lat": -33.637,
+   "lon": -65.3976,
+   "max_dbz": 55,
+   "tope_km": 5.9,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "localidades": {
-  "Cerro Colorado": {
+  "El Rodeo": {
    "nivel": "granizo probable",
-   "km": 8.9,
-   "max_dbz": 60,
-   "tope_km": 12.3,
-   "visto": "2026-12-11 16:14"
+   "km": 5.1,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "visto": "2026-12-11 16:33"
   },
-  "Churqui Cañada": {
+  "Santa Elena": {
    "nivel": "granizo probable",
-   "km": 6.1,
-   "max_dbz": 60,
-   "tope_km": 12.3,
-   "visto": "2026-12-11 16:14"
+   "km": 7.4,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "visto": "2026-12-11 16:33"
   }
  }
 }
