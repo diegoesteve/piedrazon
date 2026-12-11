@@ -1,43 +1,82 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 15:00",
+ "consultado": "2026-12-11 15:15",
  "radares": {
-  "RMA1": "2026-12-11 14:44",
-  "RMA16": "2026-12-11 14:39"
+  "RMA16": "2026-12-11 15:04",
+  "RMA1": "2026-12-11 15:02",
+  "RMA17": "2026-12-11 15:02"
  },
  "nucleos": [
   {
-   "lat": -30.0617,
-   "lon": -64.5792,
+   "lat": -33.5019,
+   "lon": -65.6736,
+   "max_dbz": 60,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.1531,
+   "lon": -64.009,
+   "max_dbz": 56,
+   "tope_km": 11.7,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.0891,
+   "lon": -64.4501,
    "max_dbz": 54,
    "tope_km": 10.6,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.1439,
-   "lon": -64.0951,
+   "lat": -30.2717,
+   "lon": -63.7939,
    "max_dbz": 53,
-   "tope_km": 10.0,
+   "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.2626,
-   "lon": -63.966,
+   "lat": -30.1257,
+   "lon": -64.3318,
    "max_dbz": 49,
-   "tope_km": 9.4,
+   "tope_km": 10.6,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.0983,
-   "lon": -64.321,
-   "max_dbz": 48,
-   "tope_km": 8.2,
-   "radar": "RMA1",
+   "lat": -33.5128,
+   "lon": -65.5613,
+   "max_dbz": 49,
+   "tope_km": 11.7,
+   "radar": "RMA17",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Caminiaga": {
+   "nivel": "granizo probable",
+   "km": 10.0,
+   "max_dbz": 56,
+   "tope_km": 11.7,
+   "visto": "2026-12-11 15:02"
+  },
+  "Cerro Colorado": {
+   "nivel": "granizo probable",
+   "km": 9.4,
+   "max_dbz": 56,
+   "tope_km": 11.7,
+   "visto": "2026-12-11 15:02"
+  },
+  "Churqui Cañada": {
+   "nivel": "granizo probable",
+   "km": 9.7,
+   "max_dbz": 56,
+   "tope_km": 11.7,
+   "visto": "2026-12-11 15:02"
+  }
+ }
 }
