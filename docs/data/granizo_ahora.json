@@ -1,8 +1,8 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 09:30",
+ "consultado": "2026-12-11 09:45",
  "radares": {
-  "RMA1": "2026-12-11 09:15",
+  "RMA1": "2026-12-11 09:34",
   "RMA16": "2026-12-11 09:12"
  },
  "nucleos": [
@@ -16,45 +16,55 @@
    "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -30.3082,
-   "lon": -64.5039,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.1622,
-   "lon": -64.0843,
-   "max_dbz": 56,
-   "tope_km": 10.0,
+   "lat": -30.217,
+   "lon": -63.9983,
+   "max_dbz": 61,
+   "tope_km": 9.4,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.6267,
-   "lon": -64.3103,
-   "max_dbz": 53,
-   "tope_km": 7.0,
+   "lat": -30.3446,
+   "lon": -64.3533,
+   "max_dbz": 51,
+   "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.0251,
-   "lon": -64.0628,
-   "max_dbz": 52,
-   "tope_km": 7.0,
+   "lat": -30.7085,
+   "lon": -64.1489,
+   "max_dbz": 50,
+   "tope_km": 6.4,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.299,
-   "lon": -64.4071,
-   "max_dbz": 48,
-   "tope_km": 8.8,
+   "lat": -30.4539,
+   "lon": -64.4609,
+   "max_dbz": 49,
+   "tope_km": 5.9,
    "radar": "RMA1",
-   "nivel": null
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -30.3902,
+   "lon": -64.4824,
+   "max_dbz": 49,
+   "tope_km": 5.9,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Churqui Cañada": {
+   "nivel": "granizo probable",
+   "km": 5.7,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "visto": "2026-12-11 09:34"
+  }
+ }
 }
