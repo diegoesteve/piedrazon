@@ -1,67 +1,45 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 17:30",
+ "consultado": "2026-12-11 17:45",
  "radares": {
-  "RMA16": "2026-12-11 17:15",
-  "RMA1": "2026-12-11 17:09",
-  "RMA17": "2026-12-11 17:13"
+  "RMA16": "2026-12-11 17:31",
+  "RMA1": "2026-12-11 17:36",
+  "RMA17": "2026-12-11 17:29"
  },
  "nucleos": [
   {
-   "lat": -33.691,
-   "lon": -65.2319,
-   "max_dbz": 60,
-   "tope_km": 10.0,
+   "lat": -33.2129,
+   "lon": -65.0773,
+   "max_dbz": 64,
+   "tope_km": 2.3,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -33.673,
+   "lon": -65.1767,
+   "max_dbz": 63,
+   "tope_km": 8.2,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.4721,
-   "lon": -63.966,
-   "max_dbz": 58,
-   "tope_km": 7.0,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.2534,
-   "lon": -63.4926,
-   "max_dbz": 54,
-   "tope_km": 10.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -34.6305,
-   "lon": -63.7191,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
    "lat": -30.2899,
-   "lon": -63.9768,
-   "max_dbz": 50,
+   "lon": -63.2344,
+   "max_dbz": 62,
    "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.299,
+   "lon": -63.7293,
+   "max_dbz": 54,
+   "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {
-  "Las Peñas": {
-   "nivel": "posible granizo",
-   "km": 9.9,
-   "max_dbz": 58,
-   "tope_km": 7.0,
-   "visto": "2026-12-11 17:09"
-  },
-  "Simbolar": {
-   "nivel": "posible granizo",
-   "km": 1.9,
-   "max_dbz": 58,
-   "tope_km": 7.0,
-   "visto": "2026-12-11 17:09"
-  }
- }
+ "localidades": {}
 }
