@@ -1,26 +1,74 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 11:45",
+ "consultado": "2026-12-11 12:00",
  "radares": {
-  "RMA1": "2026-12-11 11:33"
+  "RMA1": "2026-12-11 11:51"
  },
  "nucleos": [
   {
-   "lat": -30.0069,
-   "lon": -64.8912,
-   "max_dbz": 54,
-   "tope_km": 7.6,
+   "lat": -30.9804,
+   "lon": -63.5572,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -29.8879,
+   "lon": -65.0633,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.8355,
+   "lon": -64.1596,
+   "max_dbz": 52,
+   "tope_km": 5.3,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -30.2352,
+   "lon": -64.3963,
+   "max_dbz": 50,
+   "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.2717,
-   "lon": -64.1059,
+   "lat": -30.1439,
+   "lon": -64.7298,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.9261,
+   "lon": -63.923,
    "max_dbz": 49,
    "tope_km": 6.4,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "El Crispín": {
+   "nivel": "posible granizo",
+   "km": 6.4,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "visto": "2026-12-11 11:51"
+  },
+  "Maquinista Gallini": {
+   "nivel": "posible granizo",
+   "km": 7.3,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "visto": "2026-12-11 11:51"
+  }
+ }
 }
