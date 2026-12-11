@@ -1,38 +1,29 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 03:30",
+ "consultado": "2026-12-11 03:45",
  "radares": {
-  "RMA1": "2026-12-11 03:09",
-  "RMA17": "2026-12-11 03:12",
-  "RMA16": "2026-12-11 03:22"
+  "RMA16": "2026-12-11 03:22",
+  "RMA1": "2026-12-11 03:37",
+  "RMA17": "2026-12-11 03:20"
  },
  "nucleos": [
   {
-   "lat": -33.405,
-   "lon": -64.1873,
-   "max_dbz": 52,
+   "lat": -33.4679,
+   "lon": -64.0334,
+   "max_dbz": 54,
    "tope_km": 4.7,
    "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (4.7 km)"
   },
   {
-   "lat": -33.3781,
-   "lon": -64.0773,
-   "max_dbz": 52,
-   "tope_km": 5.3,
+   "lat": -33.405,
+   "lon": -64.0334,
+   "max_dbz": 51,
+   "tope_km": 4.7,
    "radar": "RMA17",
    "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -33.2791,
-   "lon": -64.0004,
-   "max_dbz": 50,
-   "tope_km": 5.3,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
+   "descartado": "tope bajo (4.7 km)"
   },
   {
    "lat": -33.1314,
@@ -40,15 +31,6 @@
    "max_dbz": 50,
    "tope_km": 4.7,
    "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -33.5128,
-   "lon": -64.2862,
-   "max_dbz": 49,
-   "tope_km": 4.7,
-   "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (4.7 km)"
   },
@@ -62,12 +44,30 @@
    "descartado": "tope bajo (3.5 km)"
   },
   {
-   "lat": -30.08,
-   "lon": -64.1704,
-   "max_dbz": 47,
-   "tope_km": 8.2,
+   "lat": -30.4175,
+   "lon": -64.8912,
+   "max_dbz": 49,
+   "tope_km": 8.8,
    "radar": "RMA1",
    "nivel": null
+  },
+  {
+   "lat": -32.8459,
+   "lon": -63.7036,
+   "max_dbz": 49,
+   "tope_km": 4.7,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -33.5128,
+   "lon": -64.1323,
+   "max_dbz": 47,
+   "tope_km": 4.1,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
   }
  ],
  "localidades": {}
