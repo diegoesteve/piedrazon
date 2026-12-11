@@ -1,60 +1,59 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 13:00",
+ "consultado": "2026-12-11 13:15",
  "radares": {
-  "RMA16": "2026-12-11 12:45",
-  "RMA1": "2026-12-11 12:45"
+  "RMA1": "2026-12-11 12:54",
+  "RMA16": "2026-12-11 13:01"
  },
  "nucleos": [
   {
-   "lat": -31.0438,
-   "lon": -63.4496,
-   "max_dbz": 62,
+   "lat": -31.0528,
+   "lon": -63.3851,
+   "max_dbz": 59,
    "tope_km": 7.0,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -29.9703,
-   "lon": -64.8267,
-   "max_dbz": 56,
-   "tope_km": 9.4,
    "radar": "RMA1",
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.2534,
-   "lon": -64.2027,
+   "lat": -33.1676,
+   "lon": -65.8393,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.2899,
+   "lon": -64.0521,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.299,
+   "lon": -64.4394,
+   "max_dbz": 54,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -29.9703,
+   "lon": -64.7944,
    "max_dbz": 53,
-   "tope_km": null,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.5994,
-   "lon": -64.3533,
-   "max_dbz": 52,
-   "tope_km": 4.7,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -30.2626,
-   "lon": -64.59,
-   "max_dbz": 48,
-   "tope_km": 7.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.5449,
-   "lon": -64.2887,
-   "max_dbz": 48,
-   "tope_km": 6.4,
+   "tope_km": 9.4,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Diego de Rojas": {
+   "nivel": "posible granizo",
+   "km": 5.0,
+   "max_dbz": 59,
+   "tope_km": 7.0,
+   "visto": "2026-12-11 12:54"
+  }
+ }
 }
