@@ -1,45 +1,69 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 05:15",
+ "consultado": "2026-12-12 05:30",
  "radares": {
-  "RMA16": "2026-12-12 04:59",
-  "RMA17": "2026-12-12 04:59"
+  "RMA16": "2026-12-12 05:15",
+  "RMA17": "2026-12-12 05:15"
  },
  "nucleos": [
   {
-   "lat": -33.8618,
-   "lon": -64.8786,
-   "max_dbz": 69,
-   "tope_km": 12.9,
+   "lat": -35.1803,
+   "lon": -65.8614,
+   "max_dbz": 59,
+   "tope_km": 12.3,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.2104,
-   "lon": -64.9567,
-   "max_dbz": 63,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.0412,
+   "lat": -33.8977,
    "lon": -64.7902,
-   "max_dbz": 55,
-   "tope_km": 7.6,
+   "max_dbz": 58,
+   "tope_km": 12.3,
    "radar": "RMA16",
-   "nivel": "posible granizo"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -33.8887,
-   "lon": -65.3424,
-   "max_dbz": 49,
-   "tope_km": 8.2,
+   "lat": -34.0053,
+   "lon": -64.989,
+   "max_dbz": 57,
+   "tope_km": 11.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.9874,
+   "lon": -65.2651,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.347,
+   "lon": -64.9347,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.077,
+   "lon": -65.0111,
+   "max_dbz": 53,
+   "tope_km": 11.1,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -32.1192,
+   "lat": -32.0828,
+   "lon": -64.9237,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -32.2104,
    "lon": -64.9457,
    "max_dbz": 49,
    "tope_km": 7.6,
@@ -47,5 +71,13 @@
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Washington": {
+   "nivel": "granizo probable",
+   "km": 9.5,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "visto": "2026-12-12 05:15"
+  }
+ }
 }
