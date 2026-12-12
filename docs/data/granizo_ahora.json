@@ -1,52 +1,90 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 06:45",
+ "consultado": "2026-12-12 07:00",
  "radares": {
-  "RMA16": "2026-12-12 06:29",
-  "RMA17": "2026-12-12 06:29"
+  "RMA17": "2026-12-12 06:45",
+  "RMA16": "2026-12-12 06:37",
+  "RMA1": "2026-12-12 06:36"
  },
  "nucleos": [
   {
-   "lat": -34.5415,
-   "lon": -64.47,
-   "max_dbz": 64,
-   "tope_km": 8.8,
+   "lat": -34.5949,
+   "lon": -64.4258,
+   "max_dbz": 60,
+   "tope_km": 7.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.1648,
-   "lon": -64.9018,
-   "max_dbz": 54,
-   "tope_km": 5.9,
+   "lat": -32.2195,
+   "lon": -65.0007,
+   "max_dbz": 58,
+   "tope_km": 7.6,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "nivel": "posible granizo"
   },
   {
-   "lat": -34.2738,
-   "lon": -64.5694,
-   "max_dbz": 53,
-   "tope_km": 10.6,
+   "lat": -32.4833,
+   "lon": -64.8798,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.0371,
+   "lon": -64.9567,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -31.0166,
+   "lon": -65.1386,
+   "max_dbz": 51,
+   "tope_km": 8.2,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -34.4524,
+   "lon": -64.7019,
+   "max_dbz": 50,
+   "tope_km": 8.2,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -32.101,
-   "lon": -64.9567,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -34.3899,
-   "lon": -64.6798,
-   "max_dbz": 48,
-   "tope_km": 10.0,
+   "lat": -34.3274,
+   "lon": -64.4921,
+   "max_dbz": 50,
+   "tope_km": 9.4,
    "radar": "RMA16",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "La Paz": {
+   "nivel": "posible granizo",
+   "km": 9.7,
+   "max_dbz": 58,
+   "tope_km": 7.6,
+   "visto": "2026-12-12 06:45"
+  },
+  "La Población": {
+   "nivel": "posible granizo",
+   "km": 5.9,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "visto": "2026-12-12 06:45"
+  },
+  "San Javier y Yacanto": {
+   "nivel": "posible granizo",
+   "km": 7.7,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "visto": "2026-12-12 06:45"
+  }
+ }
 }
