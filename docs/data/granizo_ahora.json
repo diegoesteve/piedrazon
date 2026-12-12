@@ -1,9 +1,10 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 10:30",
+ "consultado": "2026-12-12 10:45",
  "radares": {
   "RMA16": "2026-12-12 10:18",
-  "RMA17": "2026-12-12 10:18"
+  "RMA17": "2026-12-12 10:34",
+  "RMA1": "2026-12-12 10:26"
  },
  "nucleos": [
   {
@@ -23,28 +24,68 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.2815,
-   "lon": -62.6483,
+   "lat": -31.2065,
+   "lon": -64.2134,
+   "max_dbz": 61,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.1704,
+   "lon": -63.2775,
    "max_dbz": 59,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.9338,
+   "lon": -63.4068,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.1342,
+   "lon": -64.4824,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.2336,
+   "lon": -64.009,
+   "max_dbz": 57,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.2904,
+   "lon": -63.2309,
+   "max_dbz": 56,
    "tope_km": 12.3,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.7252,
-   "lon": -63.8795,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "radar": "RMA17",
+   "lat": -31.2787,
+   "lon": -63.7078,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.9874,
-   "lon": -62.4725,
+   "lat": -32.0554,
+   "lon": -64.6489,
    "max_dbz": 55,
-   "tope_km": 7.0,
+   "tope_km": 11.7,
    "radar": "RMA17",
-   "nivel": "posible granizo"
+   "nivel": "granizo probable"
   },
   {
    "lat": -35.0122,
@@ -55,11 +96,11 @@
    "nivel": null
   },
   {
-   "lat": -32.4742,
-   "lon": -64.2092,
+   "lat": -32.4713,
+   "lon": -64.1489,
    "max_dbz": 54,
-   "tope_km": 14.1,
-   "radar": "RMA17",
+   "tope_km": 10.0,
+   "radar": "RMA1",
    "nivel": null
   },
   {
@@ -79,11 +120,27 @@
    "nivel": null
   },
   {
-   "lat": -31.2303,
-   "lon": -63.7696,
+   "lat": -34.2192,
+   "lon": -62.6154,
    "max_dbz": 53,
-   "tope_km": 14.1,
+   "tope_km": 9.4,
    "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.9109,
+   "lon": -63.6816,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -31.45,
+   "lon": -62.9547,
+   "max_dbz": 53,
+   "tope_km": 10.0,
+   "radar": "RMA1",
    "nivel": null
   },
   {
@@ -95,11 +152,36 @@
    "nivel": null
   },
   {
-   "lat": -31.4694,
-   "lon": -62.9781,
+   "lat": -34.1836,
+   "lon": -63.3518,
    "max_dbz": 52,
-   "tope_km": 12.9,
+   "tope_km": 8.2,
    "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -31.1252,
+   "lon": -63.7616,
+   "max_dbz": 52,
+   "tope_km": 5.3,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.1252,
+   "lon": -64.3641,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.3419,
+   "lon": -63.3528,
+   "max_dbz": 52,
+   "tope_km": 10.6,
+   "radar": "RMA1",
    "nivel": null
   },
   {
@@ -111,26 +193,18 @@
    "nivel": null
   },
   {
-   "lat": -34.1925,
-   "lon": -63.3518,
+   "lat": -31.4419,
+   "lon": -62.8462,
    "max_dbz": 51,
-   "tope_km": 10.6,
+   "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.5303,
-   "lon": -62.9012,
-   "max_dbz": 51,
-   "tope_km": 10.6,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -31.3683,
-   "lon": -62.9671,
+   "lat": -31.6346,
+   "lon": -62.8462,
    "max_dbz": 50,
-   "tope_km": 12.9,
+   "tope_km": 11.7,
    "radar": "RMA17",
    "nivel": null
   },
@@ -151,23 +225,50 @@
    "nivel": null
   },
   {
-   "lat": -34.3793,
-   "lon": -62.7583,
-   "max_dbz": 48,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -31.4235,
-   "lon": -63.099,
+   "lat": -34.4326,
+   "lon": -62.5934,
    "max_dbz": 47,
-   "tope_km": 12.9,
+   "tope_km": 8.8,
    "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
+  "Casa Grande": {
+   "nivel": "granizo probable",
+   "km": 2.7,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Colonia Las Cuatro Esquinas": {
+   "nivel": "granizo probable",
+   "km": 6.3,
+   "max_dbz": 59,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Colonia Tirolesa": {
+   "nivel": "granizo probable",
+   "km": 2.6,
+   "max_dbz": 57,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Estación Juárez Celman": {
+   "nivel": "granizo probable",
+   "km": 5.3,
+   "max_dbz": 61,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Huerta Grande": {
+   "nivel": "granizo probable",
+   "km": 7.1,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
   "Italó": {
    "nivel": "granizo probable",
    "km": 2.4,
@@ -175,12 +276,75 @@
    "tope_km": 13.5,
    "visto": "2026-12-12 10:18"
   },
+  "La Falda": {
+   "nivel": "granizo probable",
+   "km": 5.3,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Las Gramillas": {
+   "nivel": "granizo probable",
+   "km": 6.3,
+   "max_dbz": 59,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Mendiolaza": {
+   "nivel": "granizo probable",
+   "km": 8.9,
+   "max_dbz": 61,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Piquillín": {
+   "nivel": "granizo probable",
+   "km": 5.5,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "visto": "2026-12-12 10:26"
+  },
   "Ranqueles": {
    "nivel": "granizo probable",
    "km": 7.7,
    "max_dbz": 62,
    "tope_km": 12.9,
    "visto": "2026-12-12 10:18"
+  },
+  "Río Primero": {
+   "nivel": "granizo probable",
+   "km": 9.8,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "visto": "2026-12-12 10:26"
+  },
+  "Santa Rosa de Calamuchita": {
+   "nivel": "granizo probable",
+   "km": 9.9,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "visto": "2026-12-12 10:34"
+  },
+  "Valle Hermoso": {
+   "nivel": "granizo probable",
+   "km": 0.9,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 10:26"
+  },
+  "Villa General Belgrano": {
+   "nivel": "granizo probable",
+   "km": 9.9,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "visto": "2026-12-12 10:34"
+  },
+  "Villa Rossi": {
+   "nivel": "granizo probable",
+   "km": 3.7,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "visto": "2026-12-12 10:34"
   }
  }
 }
