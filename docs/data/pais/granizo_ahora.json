@@ -1,322 +1,467 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 07:17",
+ "consultado": "2026-12-12 07:30",
  "radares": {
-  "RMA16": "2026-12-12 07:01",
-  "RMA17": "2026-12-12 07:02",
-  "RMA18": "2026-12-12 06:54",
-  "RMA15": "2026-12-12 07:03",
+  "RMA3": "2026-12-12 07:10",
+  "RMA16": "2026-12-12 07:18",
+  "RMA17": "2026-12-12 07:18",
+  "RMA18": "2026-12-12 07:11",
+  "RMA15": "2026-12-12 07:20",
+  "RMA19": "2026-12-12 07:13",
+  "RMA7": "2026-12-12 07:18",
   "AR7": "2026-12-12 07:00",
-  "RMA19": "2026-12-12 07:05",
-  "RMA7": "2026-12-12 06:59",
-  "RMA3": "2026-12-12 07:01",
-  "RMA6": "2026-12-12 07:02",
-  "RMA1": "2026-12-12 07:04"
+  "RMA6": "2026-12-12 07:11",
+  "RMA1": "2026-12-12 07:13",
+  "RMA4": "2026-12-12 07:11",
+  "RMA10": "2026-12-12 07:13"
  },
  "nucleos": [
   {
-   "lat": -34.586,
-   "lon": -64.7019,
-   "max_dbz": 65,
-   "tope_km": 12.9,
-   "radar": "RMA16",
+   "lat": -32.7101,
+   "lon": -64.8138,
+   "max_dbz": 62,
+   "tope_km": 4.7,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -35.4096,
+   "lon": -68.1574,
+   "max_dbz": 61,
+   "tope_km": 10.0,
+   "radar": "RMA18",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.1475,
+   "lat": -30.1385,
    "lon": -67.257,
-   "max_dbz": 63,
+   "max_dbz": 61,
    "tope_km": 2.3,
    "radar": "RMA15",
    "nivel": null,
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -35.3278,
-   "lon": -68.3058,
-   "max_dbz": 62,
+   "lat": -34.7016,
+   "lon": -64.6356,
+   "max_dbz": 60,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.0736,
+   "lon": -64.9018,
+   "max_dbz": 60,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.347,
+   "lon": -63.8795,
+   "max_dbz": 60,
+   "tope_km": 4.7,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -35.7178,
+   "lon": -66.7082,
+   "max_dbz": 59,
    "tope_km": 10.6,
    "radar": "RMA18",
    "nivel": "granizo probable"
   },
   {
-   "lat": -35.7966,
-   "lon": -65.0442,
-   "max_dbz": 59,
+   "lat": -35.5243,
+   "lon": -66.6123,
+   "max_dbz": 58,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.7639,
+   "lon": -64.978,
+   "max_dbz": 58,
+   "tope_km": 11.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.7811,
+   "lon": -66.4229,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "radar": "RMA18",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.0646,
+   "lon": -68.7749,
+   "max_dbz": 58,
+   "tope_km": 7.0,
+   "radar": "RMA19",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.488,
+   "lon": -64.1719,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.1831,
+   "lon": -64.9127,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -35.8714,
+   "lon": -66.6739,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "radar": "RMA18",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.4115,
+   "lon": -68.4784,
+   "max_dbz": 57,
+   "tope_km": 11.1,
+   "radar": "RMA19",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.3582,
+   "lon": -68.5443,
+   "max_dbz": 57,
+   "tope_km": 11.1,
+   "radar": "RMA19",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.6242,
+   "lon": -68.1051,
+   "max_dbz": 57,
+   "tope_km": 8.2,
+   "radar": "RMA19",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.586,
+   "lon": -64.5694,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.8793,
+   "lon": -64.5915,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.7527,
+   "lon": -65.5743,
+   "max_dbz": 56,
    "tope_km": 14.1,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.8708,
-   "lon": -64.989,
-   "max_dbz": 59,
-   "tope_km": 8.8,
+   "lat": -34.1218,
+   "lon": -64.2492,
+   "max_dbz": 56,
+   "tope_km": 7.6,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -32.7101,
-   "lon": -64.8248,
-   "max_dbz": 59,
-   "tope_km": 5.3,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
+   "lat": -34.0143,
+   "lon": -64.8454,
+   "max_dbz": 56,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -37.6874,
-   "lon": -56.4393,
-   "max_dbz": 59,
+   "lat": -34.9816,
+   "lon": -68.2145,
+   "max_dbz": 56,
+   "tope_km": 10.0,
+   "radar": "RMA18",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.9888,
+   "lon": -66.4913,
+   "max_dbz": 56,
+   "tope_km": 5.9,
+   "radar": "RMA18",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -30.587,
+   "lon": -64.613,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "radar": "RMA15",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.2338,
+   "lon": -68.6541,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "radar": "RMA19",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.6176,
+   "lon": -64.7621,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -35.9076,
+   "lon": -65.0421,
+   "max_dbz": 55,
+   "tope_km": 12.3,
+   "radar": "RMA18",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.9797,
+   "lon": -66.3886,
+   "max_dbz": 55,
+   "tope_km": 5.9,
+   "radar": "RMA18",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -30.6943,
+   "lon": -64.814,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "radar": "RMA15",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -39.7258,
+   "lon": -66.5421,
+   "max_dbz": 55,
+   "tope_km": 5.9,
+   "radar": "RMA7",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.3224,
+   "lon": -64.4731,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -30.9714,
+   "lon": -65.0095,
+   "max_dbz": 54,
+   "tope_km": 11.1,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -34.6483,
+   "lon": -64.5363,
+   "max_dbz": 53,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -34.8994,
+   "lon": -68.1004,
+   "max_dbz": 53,
+   "tope_km": 12.9,
+   "radar": "RMA18",
+   "nivel": null
+  },
+  {
+   "lat": -35.8624,
+   "lon": -66.4115,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "radar": "RMA18",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -34.9775,
+   "lon": -68.1161,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "radar": "RMA19",
+   "nivel": null
+  },
+  {
+   "lat": -32.6285,
+   "lon": -64.7259,
+   "max_dbz": 52,
+   "tope_km": 4.7,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -35.9797,
+   "lon": -66.6739,
+   "max_dbz": 52,
+   "tope_km": 8.8,
+   "radar": "RMA18",
+   "nivel": null
+  },
+  {
+   "lat": -35.9437,
+   "lon": -66.1376,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "radar": "RMA18",
+   "nivel": null
+  },
+  {
+   "lat": -30.7658,
+   "lon": -65.5437,
+   "max_dbz": 52,
+   "tope_km": 10.6,
+   "radar": "RMA15",
+   "nivel": null
+  },
+  {
+   "lat": -37.7145,
+   "lon": -56.3925,
+   "max_dbz": 52,
    "tope_km": 2.3,
    "radar": "RMA6",
    "nivel": null,
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -33.9426,
-   "lon": -65.0,
-   "max_dbz": 58,
-   "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.8994,
-   "lon": -68.3058,
-   "max_dbz": 58,
-   "tope_km": 10.6,
-   "radar": "RMA18",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.9334,
-   "lon": -68.1381,
-   "max_dbz": 58,
-   "tope_km": 11.1,
-   "radar": "RMA19",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -35.8263,
-   "lon": -66.7766,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "radar": "RMA18",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -35.9076,
-   "lon": -66.4457,
-   "max_dbz": 56,
-   "tope_km": 8.2,
-   "radar": "RMA18",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.6661,
-   "lon": -65.0553,
-   "max_dbz": 55,
-   "tope_km": 9.4,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.6572,
-   "lon": -64.7682,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -35.6363,
-   "lon": -65.7838,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "radar": "RMA18",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.1893,
-   "lon": -68.698,
-   "max_dbz": 55,
-   "tope_km": 10.0,
-   "radar": "RMA19",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.381,
-   "lon": -64.2933,
-   "max_dbz": 54,
-   "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -32.6829,
-   "lon": -64.3412,
-   "max_dbz": 54,
-   "tope_km": 3.5,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
-  },
-  {
-   "lat": -34.8445,
-   "lon": -68.146,
-   "max_dbz": 54,
-   "tope_km": 10.6,
-   "radar": "RMA18",
-   "nivel": null
-  },
-  {
-   "lat": -32.1922,
-   "lon": -64.9347,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -35.8985,
-   "lon": -66.5484,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "radar": "RMA18",
-   "nivel": null
-  },
-  {
-   "lat": -34.3316,
-   "lon": -68.5004,
-   "max_dbz": 53,
-   "tope_km": 8.2,
-   "radar": "RMA19",
-   "nivel": null
-  },
-  {
-   "lat": -37.7428,
-   "lon": -66.7439,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "radar": "RMA7",
-   "nivel": null
-  },
-  {
-   "lat": -35.7791,
-   "lon": -65.5522,
-   "max_dbz": 52,
-   "tope_km": 11.7,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -35.7359,
-   "lon": -65.6811,
-   "max_dbz": 52,
-   "tope_km": 6.4,
-   "radar": "RMA18",
-   "nivel": null
-  },
-  {
-   "lat": -35.8534,
-   "lon": -66.6625,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "radar": "RMA18",
-   "nivel": null
-  },
-  {
-   "lat": -34.8628,
-   "lon": -68.0722,
-   "max_dbz": 52,
-   "tope_km": 12.9,
-   "radar": "RMA19",
-   "nivel": null
-  },
-  {
-   "lat": -35.6562,
-   "lon": -65.6626,
-   "max_dbz": 51,
-   "tope_km": 13.5,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -30.587,
-   "lon": -64.8774,
-   "max_dbz": 51,
-   "tope_km": 8.8,
-   "radar": "RMA15",
-   "nivel": null
-  },
-  {
-   "lat": -39.4497,
-   "lon": -67.2544,
-   "max_dbz": 51,
-   "tope_km": 5.3,
-   "radar": "RMA7",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -24.5317,
-   "lon": -58.8046,
-   "max_dbz": 51,
+   "lat": -24.5678,
+   "lon": -58.7745,
+   "max_dbz": 50,
    "tope_km": 12.9,
    "radar": "RMA3",
    "nivel": null
   },
   {
-   "lat": -32.5378,
-   "lon": -64.9127,
-   "max_dbz": 50,
-   "tope_km": 5.9,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
    "lat": -35.8534,
-   "lon": -65.1562,
+   "lon": -65.5328,
    "max_dbz": 50,
-   "tope_km": 11.7,
+   "tope_km": 7.0,
    "radar": "RMA18",
    "nivel": null
   },
   {
-   "lat": -30.5904,
-   "lon": -64.9988,
+   "lat": -35.8985,
+   "lon": -66.2061,
    "max_dbz": 50,
-   "tope_km": 7.6,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -32.6467,
-   "lon": -64.9127,
-   "max_dbz": 49,
    "tope_km": 5.9,
-   "radar": "RMA17",
+   "radar": "RMA18",
    "nivel": null,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -30.8819,
-   "lon": -65.0043,
-   "max_dbz": 49,
-   "tope_km": 9.4,
+   "lat": -30.6943,
+   "lon": -66.6013,
+   "max_dbz": 50,
+   "tope_km": 2.3,
    "radar": "RMA15",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -34.8805,
+   "lon": -68.0392,
+   "max_dbz": 50,
+   "tope_km": 13.5,
+   "radar": "RMA19",
    "nivel": null
   },
   {
-   "lat": -39.5389,
-   "lon": -67.385,
+   "lat": -25.8715,
+   "lon": -57.535,
+   "max_dbz": 50,
+   "tope_km": 9.4,
+   "radar": "RMA4",
+   "nivel": null
+  },
+  {
+   "lat": -38.3955,
+   "lon": -62.193,
+   "max_dbz": 50,
+   "tope_km": 0.6,
+   "radar": "RMA10",
+   "nivel": null,
+   "descartado": "tope bajo (0.6 km)"
+  },
+  {
+   "lat": -32.2286,
+   "lon": -63.9894,
    "max_dbz": 49,
-   "tope_km": 4.7,
+   "tope_km": 5.3,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -35.8624,
+   "lon": -66.5712,
+   "max_dbz": 49,
+   "tope_km": 5.3,
+   "radar": "RMA18",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -24.8021,
+   "lon": -59.0455,
+   "max_dbz": 48,
+   "tope_km": 8.2,
+   "radar": "RMA3",
+   "nivel": null
+  },
+  {
+   "lat": -36.0609,
+   "lon": -66.0235,
+   "max_dbz": 48,
+   "tope_km": 7.0,
+   "radar": "RMA18",
+   "nivel": null
+  },
+  {
+   "lat": -38.5516,
+   "lon": -67.0764,
+   "max_dbz": 48,
+   "tope_km": 5.3,
    "radar": "RMA7",
    "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -29.716,
@@ -327,45 +472,78 @@
    "nivel": null
   },
   {
-   "lat": -35.3556,
-   "lon": -68.1161,
-   "max_dbz": 48,
-   "tope_km": 11.1,
-   "radar": "RMA19",
-   "nivel": null
-  },
-  {
-   "lat": -35.9437,
-   "lon": -66.1033,
-   "max_dbz": 47,
-   "tope_km": 5.3,
-   "radar": "RMA18",
+   "lat": -39.4676,
+   "lon": -67.1476,
+   "max_dbz": 46,
+   "tope_km": 3.5,
+   "radar": "RMA7",
    "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -34.5888,
-   "lon": -68.1271,
-   "max_dbz": 47,
-   "tope_km": 8.2,
-   "radar": "RMA19",
-   "nivel": null
+   "descartado": "tope bajo (3.5 km)"
   }
  ],
  "localidades": {
-  "Las Malvinas": {
+  "Cruz del Eje": {
    "nivel": "granizo probable",
-   "km": 8.9,
-   "max_dbz": 58,
-   "tope_km": 10.6,
-   "visto": "2026-12-12 06:54"
+   "km": 6.0,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 07:20"
   },
-  "Los Overos": {
+  "El Brete": {
+   "nivel": "granizo probable",
+   "km": 6.0,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 07:20"
+  },
+  "Las Playas": {
+   "nivel": "granizo probable",
+   "km": 3.5,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "visto": "2026-12-12 07:20"
+  },
+  "Mattaldi": {
    "nivel": "posible granizo",
-   "km": 3.4,
+   "km": 0.8,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "visto": "2026-12-12 07:18"
+  },
+  "Olivares de San Nicolás": {
+   "nivel": "posible granizo",
+   "km": 9.1,
    "max_dbz": 56,
+   "tope_km": 7.0,
+   "visto": "2026-12-12 07:13"
+  },
+  "Villa Huidobro": {
+   "nivel": "granizo probable",
+   "km": 4.3,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "visto": "2026-12-12 07:18"
+  },
+  "Goudge": {
+   "nivel": "posible granizo",
+   "km": 6.7,
+   "max_dbz": 57,
    "tope_km": 8.2,
-   "visto": "2026-12-12 06:54"
+   "visto": "2026-12-12 07:13"
+  },
+  "La Llave Nueva": {
+   "nivel": "posible granizo",
+   "km": 8.9,
+   "max_dbz": 57,
+   "tope_km": 8.2,
+   "visto": "2026-12-12 07:13"
+  },
+  "Martín de Loyola": {
+   "nivel": "granizo probable",
+   "km": 9.9,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "visto": "2026-12-12 07:11"
   }
  }
 }
