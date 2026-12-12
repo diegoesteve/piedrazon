@@ -1,44 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 06:15",
+ "consultado": "2026-12-12 06:30",
  "radares": {
-  "RMA16": "2026-12-12 06:04",
-  "RMA17": "2026-12-12 06:05"
+  "RMA16": "2026-12-12 06:12",
+  "RMA17": "2026-12-12 06:21"
  },
  "nucleos": [
   {
-   "lat": -34.3988,
-   "lon": -64.6136,
-   "max_dbz": 57,
-   "tope_km": 8.8,
+   "lat": -34.4434,
+   "lon": -64.5694,
+   "max_dbz": 59,
+   "tope_km": 9.4,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.2023,
-   "lon": -64.6909,
-   "max_dbz": 52,
-   "tope_km": 11.1,
+   "lat": -34.1218,
+   "lon": -64.4258,
+   "max_dbz": 56,
+   "tope_km": 6.4,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.1948,
+   "lon": -65.1215,
+   "max_dbz": 53,
+   "tope_km": 1.8,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (1.8 km)"
+  },
+  {
+   "lat": -34.3096,
+   "lon": -64.7461,
+   "max_dbz": 51,
+   "tope_km": 11.7,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -32.5378,
-   "lon": -64.8908,
-   "max_dbz": 52,
-   "tope_km": 5.9,
+   "lat": -32.1739,
+   "lon": -65.0007,
+   "max_dbz": 51,
+   "tope_km": 8.2,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "nivel": null
   }
  ],
  "localidades": {
   "Del Campillo": {
    "nivel": "posible granizo",
-   "km": 8.0,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "visto": "2026-12-12 06:04"
+   "km": 8.5,
+   "max_dbz": 59,
+   "tope_km": 9.4,
+   "visto": "2026-12-12 06:12"
   }
  }
 }
