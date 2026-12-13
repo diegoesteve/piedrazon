@@ -1,42 +1,34 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 03:45",
+ "consultado": "2026-12-13 04:00",
  "radares": {
-  "RMA16": "2026-12-13 03:32",
-  "RMA1": "2026-12-13 03:28"
+  "RMA1": "2026-12-13 03:28",
+  "RMA16": "2026-12-13 03:49"
  },
  "nucleos": [
   {
-   "lat": -33.1767,
-   "lon": -65.1657,
-   "max_dbz": 60,
-   "tope_km": 9.4,
+   "lat": -33.1133,
+   "lon": -65.4528,
+   "max_dbz": 58,
+   "tope_km": 8.2,
    "radar": "RMA16",
-   "nivel": "granizo probable"
+   "nivel": "posible granizo"
   },
   {
    "lat": -33.24,
-   "lon": -65.1546,
-   "max_dbz": 58,
-   "tope_km": 9.4,
+   "lon": -64.989,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -33.3755,
-   "lon": -64.9007,
-   "max_dbz": 57,
+   "lat": -33.5289,
+   "lon": -64.5915,
+   "max_dbz": 54,
    "tope_km": 7.6,
    "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -33.4568,
-   "lon": -64.7571,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
+   "nivel": null
   },
   {
    "lat": -31.423,
@@ -47,37 +39,37 @@
    "nivel": null
   },
   {
-   "lat": -33.1857,
-   "lon": -65.4859,
-   "max_dbz": 50,
-   "tope_km": 5.9,
+   "lat": -33.4387,
+   "lon": -64.724,
+   "max_dbz": 53,
+   "tope_km": 8.8,
    "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "nivel": null
   },
   {
-   "lat": -33.5379,
-   "lon": -64.6577,
+   "lat": -33.1635,
+   "lon": -65.1386,
    "max_dbz": 49,
-   "tope_km": 7.0,
+   "tope_km": 8.2,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -33.592,
+   "lon": -64.4921,
+   "max_dbz": 49,
+   "tope_km": 6.4,
    "radar": "RMA16",
    "nivel": null
   }
  ],
  "localidades": {
-  "Bulnes": {
-   "nivel": "granizo probable",
-   "km": 9.1,
+  "Achiras": {
+   "nivel": "posible granizo",
+   "km": 7.9,
    "max_dbz": 56,
-   "tope_km": 10.0,
-   "visto": "2026-12-13 03:32"
-  },
-  "Suco": {
-   "nivel": "granizo probable",
-   "km": 6.9,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "visto": "2026-12-13 03:32"
+   "tope_km": 8.8,
+   "visto": "2026-12-13 03:49"
   }
  }
 }
