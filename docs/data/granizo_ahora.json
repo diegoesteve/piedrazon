@@ -1,99 +1,144 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 10:30",
+ "consultado": "2026-12-13 10:45",
  "radares": {
-  "RMA1": "2026-12-13 10:02"
+  "RMA1": "2026-12-13 10:30"
  },
  "nucleos": [
   {
-   "lat": -30.908,
-   "lon": -62.8687,
-   "max_dbz": 55,
-   "tope_km": 9.4,
+   "lat": -30.6267,
+   "lon": -62.6965,
+   "max_dbz": 59,
+   "tope_km": 11.7,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.8355,
+   "lon": -63.9768,
+   "max_dbz": 57,
+   "tope_km": 12.9,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.3689,
+   "lon": -63.4819,
+   "max_dbz": 57,
+   "tope_km": 8.8,
    "radar": "RMA1",
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.9442,
-   "lon": -63.8046,
+   "lat": -31.0528,
+   "lon": -62.4921,
+   "max_dbz": 57,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.1439,
+   "lon": -62.7826,
+   "max_dbz": 56,
+   "tope_km": 14.1,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.3238,
+   "lon": -63.8692,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.8899,
+   "lon": -64.1919,
    "max_dbz": 54,
    "tope_km": 6.4,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.1348,
-   "lon": -62.9763,
+   "lat": -30.7448,
+   "lon": -62.6427,
    "max_dbz": 53,
-   "tope_km": 13.5,
+   "tope_km": 11.7,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.4084,
-   "lon": -64.5792,
-   "max_dbz": 52,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -29.5486,
-   "lon": -63.1376,
-   "max_dbz": 52,
-   "tope_km": 14.1,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.7811,
-   "lon": -64.1059,
-   "max_dbz": 52,
-   "tope_km": 10.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.6176,
-   "lon": -62.9225,
-   "max_dbz": 52,
-   "tope_km": 13.5,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.8264,
-   "lon": -64.2027,
-   "max_dbz": 51,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.7357,
-   "lon": -64.2242,
-   "max_dbz": 51,
-   "tope_km": 10.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.372,
-   "lon": -64.676,
-   "max_dbz": 48,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.8808,
-   "lon": -64.2672,
-   "max_dbz": 47,
-   "tope_km": 4.7,
+   "lat": -31.0619,
+   "lon": -65.1386,
+   "max_dbz": 53,
+   "tope_km": 5.9,
    "radar": "RMA1",
    "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -30.5267,
+   "lon": -64.3533,
+   "max_dbz": 51,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.463,
+   "lon": -64.4394,
+   "max_dbz": 49,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -29.6771,
+   "lon": -62.8256,
+   "max_dbz": 48,
+   "tope_km": 11.1,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.0076,
+   "lon": -62.3308,
+   "max_dbz": 47,
+   "tope_km": 12.3,
+   "radar": "RMA1",
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Kilómetro 658": {
+   "nivel": "posible granizo",
+   "km": 4.7,
+   "max_dbz": 57,
+   "tope_km": 8.8,
+   "visto": "2026-12-13 10:30"
+  },
+  "Montecristo": {
+   "nivel": "posible granizo",
+   "km": 3.2,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "visto": "2026-12-13 10:30"
+  },
+  "Sagrada Familia": {
+   "nivel": "posible granizo",
+   "km": 9.7,
+   "max_dbz": 57,
+   "tope_km": 8.8,
+   "visto": "2026-12-13 10:30"
+  },
+  "Santiago Temple": {
+   "nivel": "posible granizo",
+   "km": 6.5,
+   "max_dbz": 57,
+   "tope_km": 8.8,
+   "visto": "2026-12-13 10:30"
+  }
+ }
 }
