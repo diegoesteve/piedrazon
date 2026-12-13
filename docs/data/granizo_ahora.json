@@ -1,35 +1,58 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 07:15",
+ "consultado": "2026-12-13 07:30",
  "radares": {
-  "RMA1": "2026-12-13 06:59",
-  "RMA16": "2026-12-13 07:05"
+  "RMA16": "2026-12-13 07:13",
+  "RMA1": "2026-12-13 07:17"
  },
  "nucleos": [
   {
-   "lat": -32.5226,
-   "lon": -65.0332,
+   "lat": -32.5591,
+   "lon": -65.0,
    "max_dbz": 59,
-   "tope_km": 9.4,
+   "tope_km": 11.1,
    "radar": "RMA16",
-   "nivel": "posible granizo"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -32.4223,
+   "lat": -32.4496,
+   "lon": -63.5093,
+   "max_dbz": 57,
+   "tope_km": 13.5,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.55,
    "lon": -63.5424,
-   "max_dbz": 54,
-   "tope_km": 12.9,
+   "max_dbz": 55,
+   "tope_km": 12.3,
    "radar": "RMA16",
-   "nivel": null
+   "nivel": "granizo probable"
   },
   {
-   "lat": -32.4535,
-   "lon": -63.6002,
-   "max_dbz": 50,
-   "tope_km": 10.6,
+   "lat": -32.5871,
+   "lon": -64.945,
+   "max_dbz": 54,
+   "tope_km": 7.6,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Dalmacio Vélez": {
+   "nivel": "granizo probable",
+   "km": 8.0,
+   "max_dbz": 55,
+   "tope_km": 12.3,
+   "visto": "2026-12-13 07:13"
+  },
+  "Luca": {
+   "nivel": "granizo probable",
+   "km": 6.2,
+   "max_dbz": 55,
+   "tope_km": 12.3,
+   "visto": "2026-12-13 07:13"
+  }
+ }
 }
