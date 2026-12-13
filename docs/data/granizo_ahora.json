@@ -1,18 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 09:30",
+ "consultado": "2026-12-13 09:45",
  "radares": {
-  "RMA16": "2026-12-13 09:16",
-  "RMA1": "2026-12-13 09:07",
-  "RMA17": "2026-12-13 09:16"
+  "RMA1": "2026-12-13 09:35",
+  "RMA17": "2026-12-13 09:16",
+  "RMA16": "2026-12-13 09:16"
  },
  "nucleos": [
   {
-   "lat": -32.4588,
-   "lon": -64.9338,
-   "max_dbz": 60,
-   "tope_km": 10.0,
-   "radar": "RMA16",
+   "lat": -30.7811,
+   "lon": -64.2134,
+   "max_dbz": 63,
+   "tope_km": null,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.1074,
+   "lon": -63.2344,
+   "max_dbz": 62,
+   "tope_km": 15.2,
+   "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
@@ -24,33 +32,17 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.4268,
-   "lon": -64.988,
-   "max_dbz": 59,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.554,
-   "lon": -64.5577,
-   "max_dbz": 59,
-   "tope_km": 13.5,
-   "radar": "RMA1",
+   "lat": -32.4588,
+   "lon": -64.9338,
+   "max_dbz": 60,
+   "tope_km": 10.0,
+   "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.0434,
-   "lon": -63.5895,
+   "lat": -30.6358,
+   "lon": -63.1484,
    "max_dbz": 58,
-   "tope_km": 14.7,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.554,
-   "lon": -64.8697,
-   "max_dbz": 57,
    "tope_km": 11.7,
    "radar": "RMA1",
    "nivel": "granizo probable"
@@ -64,92 +56,53 @@
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.554,
-   "lon": -64.7406,
-   "max_dbz": 55,
-   "tope_km": 13.5,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.5631,
-   "lon": -63.342,
-   "max_dbz": 55,
-   "tope_km": 13.5,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.7811,
-   "lon": -63.4281,
+   "lat": -31.621,
+   "lon": -65.1709,
    "max_dbz": 54,
-   "tope_km": 11.1,
+   "tope_km": 5.9,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -30.772,
+   "lon": -63.2129,
+   "max_dbz": 54,
+   "tope_km": 12.3,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.8536,
-   "lon": -63.7831,
+   "lat": -29.4935,
+   "lon": -63.4066,
    "max_dbz": 52,
-   "tope_km": 7.6,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.6267,
-   "lon": -63.4926,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.6176,
-   "lon": -64.0198,
-   "max_dbz": 50,
-   "tope_km": 7.6,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.299,
-   "lon": -65.3753,
-   "max_dbz": 48,
-   "tope_km": 11.7,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.4175,
-   "lon": -65.0095,
-   "max_dbz": 48,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -29.4015,
-   "lon": -63.6002,
-   "max_dbz": 47,
    "tope_km": 13.5,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.7266,
+   "lon": -63.9552,
+   "max_dbz": 50,
+   "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   }
  ],
  "localidades": {
+  "Cañada de Río Pinto": {
+   "nivel": "granizo probable",
+   "km": 5.9,
+   "max_dbz": 63,
+   "tope_km": null,
+   "visto": "2026-12-13 09:35"
+  },
   "Colonia Barge": {
    "nivel": "granizo probable",
    "km": 9.6,
    "max_dbz": 60,
    "tope_km": 8.2,
    "visto": "2026-12-13 09:16"
-  },
-  "Los Chañaritos (dpto. Cruz del Eje)": {
-   "nivel": "granizo probable",
-   "km": 9.0,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "visto": "2026-12-13 09:07"
   },
   "Monte Buey": {
    "nivel": "posible granizo",
@@ -165,12 +118,19 @@
    "tope_km": 8.2,
    "visto": "2026-12-13 09:16"
   },
-  "Olivares de San Nicolás": {
+  "Sarmiento": {
    "nivel": "granizo probable",
-   "km": 1.2,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "visto": "2026-12-13 09:07"
+   "km": 9.0,
+   "max_dbz": 63,
+   "tope_km": null,
+   "visto": "2026-12-13 09:35"
+  },
+  "Villa Gutiérrez": {
+   "nivel": "granizo probable",
+   "km": 9.8,
+   "max_dbz": 63,
+   "tope_km": null,
+   "visto": "2026-12-13 09:35"
   },
   "Wenceslao Escalante": {
    "nivel": "granizo probable",
