@@ -1,58 +1,35 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 05:15",
+ "consultado": "2026-12-13 05:30",
  "radares": {
-  "RMA16": "2026-12-13 05:03",
-  "RMA1": "2026-12-13 05:00"
+  "RMA1": "2026-12-13 05:09",
+  "RMA16": "2026-12-13 05:11"
  },
  "nucleos": [
   {
-   "lat": -32.55,
-   "lon": -63.3878,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
+   "lat": -32.5871,
+   "lon": -63.3635,
+   "max_dbz": 58,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
   },
   {
-   "lat": -33.5289,
-   "lon": -64.1056,
-   "max_dbz": 53,
-   "tope_km": 10.0,
+   "lat": -33.601,
+   "lon": -64.0173,
+   "max_dbz": 52,
+   "tope_km": 8.8,
    "radar": "RMA16",
    "nivel": null
-  },
-  {
-   "lat": -32.3019,
-   "lon": -63.7831,
-   "max_dbz": 50,
-   "tope_km": 5.3,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "localidades": {
-  "Arroyo Cabral": {
-   "nivel": "granizo probable",
-   "km": 6.9,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "visto": "2026-12-13 05:03"
-  },
   "La Palestina": {
-   "nivel": "granizo probable",
-   "km": 7.5,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "visto": "2026-12-13 05:03"
-  },
-  "Luca": {
-   "nivel": "granizo probable",
-   "km": 8.5,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "visto": "2026-12-13 05:03"
+   "nivel": "posible granizo",
+   "km": 5.3,
+   "max_dbz": 58,
+   "tope_km": 6.4,
+   "visto": "2026-12-13 05:09"
   }
  }
 }
