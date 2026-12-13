@@ -1,75 +1,68 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 04:00",
+ "consultado": "2026-12-13 04:15",
  "radares": {
-  "RMA1": "2026-12-13 03:28",
-  "RMA16": "2026-12-13 03:49"
+  "RMA16": "2026-12-13 03:57",
+  "RMA1": "2026-12-13 03:55"
  },
  "nucleos": [
   {
-   "lat": -33.1133,
-   "lon": -65.4528,
+   "lat": -33.1405,
+   "lon": -65.4086,
+   "max_dbz": 59,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.2762,
+   "lon": -64.9448,
    "max_dbz": 58,
    "tope_km": 8.2,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -33.24,
-   "lon": -64.989,
-   "max_dbz": 56,
+   "lat": -31.423,
+   "lon": -61.8144,
+   "max_dbz": 58,
    "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.2852,
+   "lon": -65.0221,
+   "max_dbz": 55,
+   "tope_km": 8.2,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -33.5289,
-   "lon": -64.5915,
+   "lat": -33.3665,
+   "lon": -64.9117,
    "max_dbz": 54,
+   "tope_km": 8.8,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -33.4838,
+   "lon": -64.6798,
+   "max_dbz": 52,
    "tope_km": 7.6,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -31.423,
-   "lon": -62.0188,
-   "max_dbz": 53,
-   "tope_km": 11.7,
+   "lat": -31.5581,
+   "lon": -63.8907,
+   "max_dbz": 50,
+   "tope_km": 5.9,
    "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -33.4387,
-   "lon": -64.724,
-   "max_dbz": 53,
-   "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.1635,
-   "lon": -65.1386,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -33.592,
-   "lon": -64.4921,
-   "max_dbz": 49,
-   "tope_km": 6.4,
-   "radar": "RMA16",
-   "nivel": null
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
- "localidades": {
-  "Achiras": {
-   "nivel": "posible granizo",
-   "km": 7.9,
-   "max_dbz": 56,
-   "tope_km": 8.8,
-   "visto": "2026-12-13 03:49"
-  }
- }
+ "localidades": {}
 }
