@@ -1,99 +1,75 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 02:00",
+ "consultado": "2026-12-13 02:15",
  "radares": {
-  "RMA16": "2026-12-13 01:46",
-  "RMA1": "2026-12-13 01:47"
+  "RMA16": "2026-12-13 02:02",
+  "RMA1": "2026-12-13 01:56"
  },
  "nucleos": [
   {
-   "lat": -33.1857,
-   "lon": -65.4197,
-   "max_dbz": 62,
-   "tope_km": 11.7,
+   "lat": -33.1948,
+   "lon": -65.1878,
+   "max_dbz": 66,
+   "tope_km": 11.1,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.1314,
-   "lon": -65.773,
-   "max_dbz": 59,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -33.1458,
-   "lon": -65.3108,
-   "max_dbz": 58,
+   "lat": -33.2038,
+   "lon": -65.4859,
+   "max_dbz": 60,
    "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
+   "radar": "RMA16",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -33.3123,
-   "lon": -65.243,
+   "lat": -33.1724,
+   "lon": -65.2355,
+   "max_dbz": 60,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.1586,
+   "lon": -65.6847,
    "max_dbz": 56,
    "tope_km": 9.4,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -33.3304,
-   "lon": -63.94,
-   "max_dbz": 54,
-   "tope_km": 7.6,
+   "lat": -33.5019,
+   "lon": -64.3375,
+   "max_dbz": 55,
+   "tope_km": 6.4,
    "radar": "RMA16",
-   "nivel": null
+   "nivel": "posible granizo"
   },
   {
-   "lat": -33.2762,
-   "lon": -64.0614,
-   "max_dbz": 54,
-   "tope_km": 7.0,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.3665,
-   "lon": -64.6467,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.1314,
-   "lon": -65.6957,
+   "lat": -33.556,
+   "lon": -64.2381,
    "max_dbz": 52,
-   "tope_km": 8.8,
+   "tope_km": 5.3,
    "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.1314,
-   "lon": -65.5632,
-   "max_dbz": 51,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.4026,
-   "lon": -63.9731,
-   "max_dbz": 49,
-   "tope_km": 7.0,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.4026,
-   "lon": -63.7854,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": null
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Malena": {
+   "nivel": "posible granizo",
+   "km": 8.8,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-13 02:02"
+  },
+  "San Basilio": {
+   "nivel": "posible granizo",
+   "km": 2.1,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-13 02:02"
+  }
+ }
 }
