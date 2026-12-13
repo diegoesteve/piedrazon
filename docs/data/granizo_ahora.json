@@ -1,43 +1,106 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 04:30",
+ "consultado": "2026-12-13 04:45",
  "radares": {
-  "RMA1": "2026-12-13 04:14",
-  "RMA16": "2026-12-13 04:13"
+  "RMA16": "2026-12-13 04:30",
+  "RMA1": "2026-12-13 04:32"
  },
  "nucleos": [
   {
-   "lat": -33.2038,
-   "lon": -65.2319,
-   "max_dbz": 61,
-   "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.3214,
-   "lon": -64.7571,
-   "max_dbz": 53,
-   "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.5379,
-   "lon": -64.4258,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -32.7775,
-   "lon": -63.5203,
-   "max_dbz": 49,
+   "lat": -32.6593,
+   "lon": -63.6418,
+   "max_dbz": 56,
    "tope_km": 9.4,
    "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.4026,
+   "lon": -64.6246,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.8321,
+   "lon": -63.432,
+   "max_dbz": 52,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -33.2671,
+   "lon": -65.0994,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -33.4838,
+   "lon": -64.216,
+   "max_dbz": 50,
+   "tope_km": 7.0,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -32.5248,
+   "lon": -63.5787,
+   "max_dbz": 50,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -33.565,
+   "lon": -64.3706,
+   "max_dbz": 49,
+   "tope_km": 5.9,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -33.4929,
+   "lon": -64.4921,
+   "max_dbz": 49,
+   "tope_km": 8.8,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -31.7738,
+   "lon": -61.8036,
+   "max_dbz": 47,
+   "tope_km": 8.8,
+   "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Dalmacio Vélez": {
+   "nivel": "posible granizo",
+   "km": 7.5,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "visto": "2026-12-13 04:30"
+  },
+  "Las Perdices": {
+   "nivel": "posible granizo",
+   "km": 7.5,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "visto": "2026-12-13 04:30"
+  },
+  "Sampacho": {
+   "nivel": "posible granizo",
+   "km": 8.5,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "visto": "2026-12-13 04:30"
+  }
+ }
 }
