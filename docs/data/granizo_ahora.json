@@ -1,59 +1,75 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 08:30",
+ "consultado": "2026-12-14 08:45",
  "radares": {
-  "RMA1": "2026-12-14 08:20",
-  "RMA16": "2026-12-14 08:22"
+  "RMA16": "2026-12-14 08:31",
+  "RMA1": "2026-12-14 08:30",
+  "RMA17": "2026-12-14 08:32"
  },
  "nucleos": [
   {
-   "lat": -30.7448,
-   "lon": -64.5685,
-   "max_dbz": 57,
-   "tope_km": 7.0,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -33.2129,
-   "lon": -65.0994,
-   "max_dbz": 56,
+   "lat": -33.2038,
+   "lon": -65.1105,
+   "max_dbz": 59,
    "tope_km": 1.8,
    "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -30.6085,
-   "lon": -63.8046,
-   "max_dbz": 53,
+   "lat": -32.101,
+   "lon": -64.9567,
+   "max_dbz": 56,
+   "tope_km": 6.4,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.5631,
+   "lon": -64.321,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.6267,
+   "lon": -63.7078,
+   "max_dbz": 51,
    "tope_km": 6.4,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.5722,
-   "lon": -64.3856,
-   "max_dbz": 52,
+   "lat": -30.7175,
+   "lon": -64.4824,
+   "max_dbz": 48,
    "tope_km": 6.4,
    "radar": "RMA1",
    "nivel": null
   }
  ],
  "localidades": {
-  "Charbonier": {
+  "Avellaneda": {
    "nivel": "posible granizo",
-   "km": 1.9,
-   "max_dbz": 57,
-   "tope_km": 7.0,
-   "visto": "2026-12-14 08:20"
+   "km": 9.7,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-14 08:30"
   },
-  "San Marcos Sierra": {
+  "La Población": {
    "nivel": "posible granizo",
-   "km": 8.3,
-   "max_dbz": 57,
-   "tope_km": 7.0,
-   "visto": "2026-12-14 08:20"
+   "km": 4.6,
+   "max_dbz": 56,
+   "tope_km": 6.4,
+   "visto": "2026-12-14 08:32"
+  },
+  "Los Pozos": {
+   "nivel": "posible granizo",
+   "km": 7.3,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-14 08:30"
   }
  }
 }
