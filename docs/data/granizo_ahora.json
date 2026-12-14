@@ -1,67 +1,100 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 20:45",
+ "consultado": "2026-12-13 21:00",
  "radares": {
-  "RMA16": "2026-12-13 20:30",
-  "RMA1": "2026-12-13 20:25",
-  "RMA17": "2026-12-13 20:33"
+  "RMA17": "2026-12-13 20:49",
+  "RMA1": "2026-12-13 20:43",
+  "RMA16": "2026-12-13 20:46"
  },
  "nucleos": [
   {
-   "lat": -34.9945,
-   "lon": -65.497,
+   "lat": -34.7994,
+   "lon": -65.519,
    "max_dbz": 62,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.6572,
+   "lon": -65.7951,
+   "max_dbz": 62,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.8502,
+   "lon": -65.7951,
+   "max_dbz": 61,
    "tope_km": 10.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
+   "lat": -32.0785,
+   "lon": -65.5905,
+   "max_dbz": 59,
+   "tope_km": 12.3,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.98,
+   "lon": -65.5474,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -32.0069,
-   "lon": -65.7411,
-   "max_dbz": 61,
+   "lon": -65.8594,
+   "max_dbz": 58,
    "tope_km": 11.1,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.0014,
-   "lon": -65.7951,
-   "max_dbz": 60,
-   "tope_km": 17.0,
+   "lat": -35.0653,
+   "lon": -65.2982,
+   "max_dbz": 58,
+   "tope_km": 11.1,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.5581,
-   "lon": -65.0526,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -32.0736,
-   "lon": -65.6932,
+   "lat": -32.1192,
+   "lon": -65.6163,
    "max_dbz": 55,
    "tope_km": 17.0,
    "radar": "RMA17",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.9711,
+   "lon": -65.6658,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.5401,
+   "lon": -64.9127,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -32.0517,
+   "lon": -65.6765,
+   "max_dbz": 50,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": null
   }
  ],
- "localidades": {
-  "Ambul": {
-   "nivel": "posible granizo",
-   "km": 5.0,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "visto": "2026-12-13 20:25"
-  },
-  "Panaholma": {
-   "nivel": "posible granizo",
-   "km": 7.1,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "visto": "2026-12-13 20:25"
-  }
- }
+ "localidades": {}
 }
