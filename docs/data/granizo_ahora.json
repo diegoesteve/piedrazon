@@ -1,29 +1,59 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 08:15",
+ "consultado": "2026-12-14 08:30",
  "radares": {
-  "RMA1": "2026-12-14 08:02",
-  "RMA16": "2026-12-14 07:58"
+  "RMA1": "2026-12-14 08:20",
+  "RMA16": "2026-12-14 08:22"
  },
  "nucleos": [
   {
-   "lat": -33.2038,
-   "lon": -65.0884,
-   "max_dbz": 58,
+   "lat": -30.7448,
+   "lon": -64.5685,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.2129,
+   "lon": -65.0994,
+   "max_dbz": 56,
    "tope_km": 1.8,
    "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -30.7085,
-   "lon": -64.4071,
-   "max_dbz": 49,
-   "tope_km": 5.3,
+   "lat": -30.6085,
+   "lon": -63.8046,
+   "max_dbz": 53,
+   "tope_km": 6.4,
    "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
+   "nivel": null
+  },
+  {
+   "lat": -30.5722,
+   "lon": -64.3856,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Charbonier": {
+   "nivel": "posible granizo",
+   "km": 1.9,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "visto": "2026-12-14 08:20"
+  },
+  "San Marcos Sierra": {
+   "nivel": "posible granizo",
+   "km": 8.3,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "visto": "2026-12-14 08:20"
+  }
+ }
 }
