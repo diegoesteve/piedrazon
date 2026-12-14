@@ -1,21 +1,12 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 08:45",
+ "consultado": "2026-12-14 09:00",
  "radares": {
-  "RMA16": "2026-12-14 08:31",
-  "RMA1": "2026-12-14 08:30",
+  "RMA1": "2026-12-14 08:48",
+  "RMA16": "2026-12-14 08:47",
   "RMA17": "2026-12-14 08:32"
  },
  "nucleos": [
-  {
-   "lat": -33.2038,
-   "lon": -65.1105,
-   "max_dbz": 59,
-   "tope_km": 1.8,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
-  },
   {
    "lat": -32.101,
    "lon": -64.9567,
@@ -25,51 +16,31 @@
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.5631,
-   "lon": -64.321,
+   "lat": -33.2309,
+   "lon": -65.0884,
    "max_dbz": 55,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
+   "tope_km": 1.8,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (1.8 km)"
   },
   {
    "lat": -30.6267,
-   "lon": -63.7078,
-   "max_dbz": 51,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.7175,
-   "lon": -64.4824,
+   "lon": -63.5034,
    "max_dbz": 48,
-   "tope_km": 6.4,
+   "tope_km": 5.3,
    "radar": "RMA1",
-   "nivel": null
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "localidades": {
-  "Avellaneda": {
-   "nivel": "posible granizo",
-   "km": 9.7,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "visto": "2026-12-14 08:30"
-  },
   "La Población": {
    "nivel": "posible granizo",
    "km": 4.6,
    "max_dbz": 56,
    "tope_km": 6.4,
    "visto": "2026-12-14 08:32"
-  },
-  "Los Pozos": {
-   "nivel": "posible granizo",
-   "km": 7.3,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "visto": "2026-12-14 08:30"
   }
  }
 }
