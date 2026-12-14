@@ -1,100 +1,139 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 03:30",
+ "consultado": "2026-12-14 03:45",
  "radares": {
-  "RMA1": "2026-12-14 03:19",
-  "RMA16": "2026-12-14 03:19",
-  "RMA17": "2026-12-14 03:14"
+  "RMA17": "2026-12-14 03:30",
+  "RMA1": "2026-12-14 03:37",
+  "RMA16": "2026-12-14 03:35"
  },
  "nucleos": [
   {
-   "lat": -31.5671,
-   "lon": -65.3968,
-   "max_dbz": 56,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
+   "lat": -32.1284,
+   "lon": -65.0007,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -34.0409,
-   "lon": -62.5824,
+   "lat": -32.4314,
+   "lon": -65.2982,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.3766,
+   "lon": -65.0884,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.4679,
+   "lon": -65.1436,
    "max_dbz": 55,
-   "tope_km": 7.0,
-   "radar": "RMA17",
+   "tope_km": 7.6,
+   "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
    "lat": -32.4405,
-   "lon": -65.1105,
-   "max_dbz": 54,
+   "lon": -64.9227,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.5581,
+   "lon": -65.1924,
+   "max_dbz": 53,
    "tope_km": 7.6,
-   "radar": "RMA16",
+   "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -32.1192,
-   "lon": -64.9897,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -32.4679,
-   "lon": -65.3313,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -32.5226,
-   "lon": -65.2761,
-   "max_dbz": 50,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.574,
-   "lon": -63.0124,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.7,
-   "lon": -62.9351,
-   "max_dbz": 49,
+   "lat": -32.5287,
+   "lon": -65.1985,
+   "max_dbz": 51,
    "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -32.0554,
-   "lon": -64.9567,
-   "max_dbz": 49,
-   "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -31.6063,
+   "lat": -32.4561,
+   "lon": -65.0007,
+   "max_dbz": 51,
+   "tope_km": 10.6,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -32.3911,
+   "lon": -65.0095,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.6339,
+   "lon": -65.2651,
+   "max_dbz": 51,
+   "tope_km": 13.5,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -32.3742,
+   "lon": -65.1546,
+   "max_dbz": 50,
+   "tope_km": 12.3,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -32.3949,
    "lon": -65.4417,
+   "max_dbz": 49,
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -31.6713,
+   "lon": -65.2975,
    "max_dbz": 48,
    "tope_km": 14.1,
-   "radar": "RMA16",
+   "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -31.3329,
-   "lon": -65.6335,
+   "lat": -31.7019,
+   "lon": -65.1817,
    "max_dbz": 47,
-   "tope_km": 9.4,
+   "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "La Población": {
+   "nivel": "granizo probable",
+   "km": 5.6,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "visto": "2026-12-14 03:30"
+  },
+  "Luyaba": {
+   "nivel": "granizo probable",
+   "km": 7.3,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "visto": "2026-12-14 03:30"
+  }
+ }
 }
