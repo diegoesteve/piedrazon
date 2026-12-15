@@ -1,46 +1,76 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 08:00",
+ "consultado": "2026-12-15 08:15",
  "radares": {
-  "RMA16": "2026-12-15 07:26",
-  "RMA17": "2026-12-15 07:43"
+  "RMA17": "2026-12-15 08:07",
+  "RMA16": "2026-12-15 07:51"
  },
  "nucleos": [
   {
-   "lat": -33.2881,
-   "lon": -62.9231,
-   "max_dbz": 57,
-   "tope_km": 1.2,
+   "lat": -31.9275,
+   "lon": -62.6923,
+   "max_dbz": 70,
+   "tope_km": 8.2,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (1.2 km)"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -32.1284,
+   "lat": -31.9458,
    "lon": -62.2966,
-   "max_dbz": 53,
+   "max_dbz": 65,
+   "tope_km": 7.6,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.153,
+   "lon": -62.8462,
+   "max_dbz": 62,
+   "tope_km": 2.3,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -32.6467,
+   "lon": -61.736,
+   "max_dbz": 61,
+   "tope_km": 7.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.7075,
+   "lon": -64.0883,
+   "max_dbz": 58,
+   "tope_km": 2.9,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (2.9 km)"
+  },
+  {
+   "lat": -31.9549,
+   "lon": -61.9888,
+   "max_dbz": 49,
    "tope_km": 7.0,
    "radar": "RMA17",
    "nivel": null
-  },
-  {
-   "lat": -33.2971,
-   "lon": -62.6923,
-   "max_dbz": 51,
-   "tope_km": 1.8,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
-  },
-  {
-   "lat": -33.592,
-   "lon": -65.8172,
-   "max_dbz": 50,
-   "tope_km": 1.2,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (1.2 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "El Fortín": {
+   "nivel": "granizo probable",
+   "km": 2.7,
+   "max_dbz": 65,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 08:07"
+  },
+  "Las Varillas": {
+   "nivel": "granizo probable",
+   "km": 6.0,
+   "max_dbz": 70,
+   "tope_km": 8.2,
+   "visto": "2026-12-15 08:07"
+  }
+ }
 }
