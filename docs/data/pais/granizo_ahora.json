@@ -1,47 +1,39 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 21:00",
+ "consultado": "2026-12-14 21:15",
  "radares": {
-  "RMA2": "2026-12-14 20:49",
-  "RMA5": "2026-12-14 20:45",
-  "RMA10": "2026-12-14 20:45",
-  "RMA6": "2026-12-14 20:28",
-  "RMA14": "2026-12-14 20:45",
+  "RMA5": "2026-12-14 21:03",
+  "RMA10": "2026-12-14 21:03",
+  "RMA14": "2026-12-14 20:54",
+  "RMA2": "2026-12-14 20:58",
   "RMA8": "2026-12-14 20:42",
-  "RMA11": "2026-12-14 20:49"
+  "RMA11": "2026-12-14 20:49",
+  "RMA3": "2026-12-14 20:57"
  },
  "nucleos": [
   {
-   "lat": -35.5671,
-   "lon": -58.2968,
-   "max_dbz": 61,
+   "lat": -35.5761,
+   "lon": -58.1735,
+   "max_dbz": 62,
    "tope_km": 7.6,
    "radar": "RMA2",
    "nivel": "granizo probable"
   },
   {
-   "lat": -38.999,
-   "lon": -61.8493,
-   "max_dbz": 59,
-   "tope_km": 8.8,
+   "lat": -22.6505,
+   "lon": -60.9931,
+   "max_dbz": 58,
+   "tope_km": 9.4,
+   "radar": "RMA3",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -38.99,
+   "lon": -61.8256,
+   "max_dbz": 55,
+   "tope_km": 6.4,
    "radar": "RMA10",
    "nivel": "posible granizo"
-  },
-  {
-   "lat": -35.3117,
-   "lon": -61.8459,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "radar": "RMA14",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -35.4298,
-   "lon": -62.2109,
-   "max_dbz": 54,
-   "tope_km": 7.0,
-   "radar": "RMA14",
-   "nivel": null
   },
   {
    "lat": -30.2319,
@@ -53,11 +45,28 @@
    "descartado": "tope bajo (4.7 km)"
   },
   {
-   "lat": -38.9451,
-   "lon": -61.9204,
+   "lat": -35.6741,
+   "lon": -58.6333,
+   "max_dbz": 51,
+   "tope_km": 5.3,
+   "radar": "RMA2",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -35.2753,
+   "lon": -61.8231,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "radar": "RMA14",
+   "nivel": null
+  },
+  {
+   "lat": -35.3935,
+   "lon": -62.1653,
    "max_dbz": 50,
    "tope_km": 7.0,
-   "radar": "RMA10",
+   "radar": "RMA14",
    "nivel": null
   },
   {
@@ -68,30 +77,7 @@
    "radar": "RMA11",
    "nivel": null,
    "descartado": "tope bajo (2.9 km)"
-  },
-  {
-   "lat": -36.8066,
-   "lon": -59.8571,
-   "max_dbz": 48,
-   "tope_km": 7.6,
-   "radar": "RMA6",
-   "nivel": null
   }
  ],
- "localidades": {
-  "Las Toscas (Buenos Aires)": {
-   "nivel": "posible granizo",
-   "km": 6.9,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "visto": "2026-12-14 20:45"
-  },
-  "Ranchos": {
-   "nivel": "granizo probable",
-   "km": 6.0,
-   "max_dbz": 61,
-   "tope_km": 7.6,
-   "visto": "2026-12-14 20:49"
-  }
- }
+ "localidades": {}
 }
