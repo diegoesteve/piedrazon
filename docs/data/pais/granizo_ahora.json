@@ -1,33 +1,25 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 16:15",
+ "consultado": "2026-12-15 16:30",
  "radares": {
-  "RMA20": "2026-12-15 16:04",
-  "RMA6": "2026-12-15 15:40",
-  "RMA3": "2026-12-15 15:59",
-  "RMA11": "2026-12-15 15:57"
+  "RMA20": "2026-12-15 16:21",
+  "RMA11": "2026-12-15 16:05",
+  "RMA3": "2026-12-15 16:17",
+  "RMA1": "2026-12-15 16:16",
+  "AR7": "2026-12-15 16:10"
  },
  "nucleos": [
   {
-   "lat": -24.6467,
-   "lon": -63.7591,
-   "max_dbz": 61,
-   "tope_km": 5.3,
-   "radar": "RMA20",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -26.1253,
-   "lon": -65.446,
-   "max_dbz": 57,
-   "tope_km": 8.8,
+   "lat": -25.1416,
+   "lon": -64.8837,
+   "max_dbz": 58,
+   "tope_km": 8.2,
    "radar": "RMA20",
    "nivel": "posible granizo"
   },
   {
-   "lat": -24.9349,
-   "lon": -63.2571,
+   "lat": -24.9439,
+   "lon": -63.2972,
    "max_dbz": 56,
    "tope_km": 5.3,
    "radar": "RMA20",
@@ -35,63 +27,121 @@
    "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -26.1142,
-   "lon": -65.5248,
+   "lat": -31.432,
+   "lon": -64.6438,
    "max_dbz": 56,
-   "tope_km": 11.1,
-   "radar": "RMA11",
-   "nivel": "granizo probable"
+   "tope_km": 7.6,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
   },
   {
-   "lat": -25.1147,
-   "lon": -62.9759,
+   "lat": -24.8741,
+   "lon": -61.2943,
    "max_dbz": 55,
-   "tope_km": 7.0,
-   "radar": "RMA20",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -24.3579,
-   "lon": -64.5724,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "radar": "RMA20",
-   "nivel": null
-  },
-  {
-   "lat": -27.2676,
-   "lon": -66.5049,
-   "max_dbz": 51,
-   "tope_km": 10.6,
-   "radar": "RMA11",
-   "nivel": null
-  },
-  {
-   "lat": -37.3526,
-   "lon": -57.4459,
-   "max_dbz": 50,
-   "tope_km": 5.3,
-   "radar": "RMA6",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -24.6489,
-   "lon": -61.4549,
-   "max_dbz": 50,
    "tope_km": 4.7,
    "radar": "RMA3",
    "nivel": null,
    "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -26.1233,
+   "lon": -65.4732,
+   "max_dbz": 53,
+   "tope_km": 8.8,
+   "radar": "RMA11",
+   "nivel": null
+  },
+  {
+   "lat": -25.1955,
+   "lon": -62.986,
+   "max_dbz": 49,
+   "tope_km": 7.0,
+   "radar": "RMA20",
+   "nivel": null
+  },
+  {
+   "lat": -31.5041,
+   "lon": -64.6007,
+   "max_dbz": 49,
+   "tope_km": 4.7,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -29.7713,
+   "lon": -60.9157,
+   "max_dbz": 48,
+   "tope_km": 7.2,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
+   "lat": -29.8817,
+   "lon": -60.9266,
+   "max_dbz": 46,
+   "tope_km": 7.2,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
+   "lat": -29.6976,
+   "lon": -60.9482,
+   "max_dbz": 46,
+   "tope_km": 7.2,
+   "radar": "AR7",
+   "nivel": null
   }
  ],
  "localidades": {
-  "El Jardín": {
+  "Cabalango": {
    "nivel": "posible granizo",
-   "km": 7.3,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "visto": "2026-12-15 16:04"
+   "km": 9.2,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 16:16"
+  },
+  "Cuesta Blanca": {
+   "nivel": "posible granizo",
+   "km": 8.2,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 16:16"
+  },
+  "Tala Huasi": {
+   "nivel": "posible granizo",
+   "km": 8.6,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 16:16"
+  },
+  "Tanti": {
+   "nivel": "posible granizo",
+   "km": 9.9,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 16:16"
+  },
+  "Villa Flor Serrana": {
+   "nivel": "posible granizo",
+   "km": 6.5,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 16:16"
+  },
+  "Villa Río Icho Cruz": {
+   "nivel": "posible granizo",
+   "km": 9.4,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 16:16"
+  },
+  "Lumbreras": {
+   "nivel": "posible granizo",
+   "km": 8.8,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-15 16:21"
   }
  }
 }
