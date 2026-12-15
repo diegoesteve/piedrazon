@@ -1,52 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 17:15",
+ "consultado": "2026-12-15 17:30",
  "radares": {
-  "RMA3": "2026-12-15 17:03",
-  "RMA20": "2026-12-15 17:02",
-  "RMA11": "2026-12-15 16:55"
+  "RMA20": "2026-12-15 17:18",
+  "RMA11": "2026-12-15 17:21",
+  "RMA3": "2026-12-15 17:12"
  },
  "nucleos": [
   {
-   "lat": -24.7481,
-   "lon": -61.3445,
-   "max_dbz": 61,
-   "tope_km": 7.6,
-   "radar": "RMA3",
-   "nivel": "granizo probable"
-  },
-  {
    "lat": -25.8221,
-   "lon": -65.1849,
-   "max_dbz": 58,
-   "tope_km": 10.6,
+   "lon": -65.0644,
+   "max_dbz": 60,
+   "tope_km": 12.9,
    "radar": "RMA20",
    "nivel": "granizo probable"
   },
   {
-   "lat": -25.1147,
-   "lon": -65.0644,
-   "max_dbz": 50,
-   "tope_km": 7.0,
+   "lat": -25.3479,
+   "lon": -64.954,
+   "max_dbz": 60,
+   "tope_km": 10.0,
    "radar": "RMA20",
-   "nivel": null
+   "nivel": "granizo probable"
   },
   {
-   "lat": -25.7328,
-   "lon": -65.3757,
-   "max_dbz": 49,
-   "tope_km": 8.8,
-   "radar": "RMA20",
-   "nivel": null
+   "lat": -24.721,
+   "lon": -61.3545,
+   "max_dbz": 58,
+   "tope_km": 5.3,
+   "radar": "RMA3",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -25.8309,
-   "lon": -65.2565,
-   "max_dbz": 49,
-   "tope_km": 10.6,
-   "radar": "RMA11",
-   "nivel": null
+   "lat": -24.9619,
+   "lon": -64.9138,
+   "max_dbz": 57,
+   "tope_km": 5.9,
+   "radar": "RMA20",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Rosario de la Frontera": {
+   "nivel": "granizo probable",
+   "km": 9.4,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "visto": "2026-12-15 17:18"
+  },
+  "Río Piedras": {
+   "nivel": "granizo probable",
+   "km": 5.8,
+   "max_dbz": 60,
+   "tope_km": 10.0,
+   "visto": "2026-12-15 17:18"
+  }
+ }
 }
