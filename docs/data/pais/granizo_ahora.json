@@ -1,12 +1,13 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 15:45",
+ "consultado": "2026-12-15 16:00",
  "radares": {
-  "RMA3": "2026-12-15 15:32",
+  "RMA16": "2026-12-15 15:21",
+  "RMA6": "2026-12-15 15:40",
+  "RMA11": "2026-12-15 15:48",
+  "RMA3": "2026-12-15 15:41",
   "RMA15": "2026-12-15 15:25",
-  "RMA6": "2026-12-15 15:31",
-  "RMA11": "2026-12-15 15:22",
-  "RMA16": "2026-12-15 15:21"
+  "RMA20": "2026-12-15 15:48"
  },
  "nucleos": [
   {
@@ -19,22 +20,12 @@
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -24.955,
-   "lon": -61.2541,
-   "max_dbz": 59,
-   "tope_km": 5.9,
-   "radar": "RMA3",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -37.3708,
-   "lon": -57.5161,
-   "max_dbz": 59,
-   "tope_km": 3.5,
-   "radar": "RMA6",
-   "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
+   "lat": -26.1324,
+   "lon": -65.5145,
+   "max_dbz": 54,
+   "tope_km": 8.8,
+   "radar": "RMA11",
+   "nivel": null
   },
   {
    "lat": -33.2038,
@@ -46,20 +37,45 @@
    "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -37.2982,
-   "lon": -57.4342,
-   "max_dbz": 49,
-   "tope_km": 3.5,
-   "radar": "RMA6",
+   "lat": -24.964,
+   "lon": -61.2642,
+   "max_dbz": 53,
+   "tope_km": 4.7,
+   "radar": "RMA3",
    "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
+   "descartado": "tope bajo (4.7 km)"
   },
   {
-   "lat": -27.2767,
-   "lon": -66.3708,
-   "max_dbz": 49,
+   "lat": -24.9079,
+   "lon": -63.3073,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "radar": "RMA20",
+   "nivel": null
+  },
+  {
+   "lat": -37.3526,
+   "lon": -57.4459,
+   "max_dbz": 50,
+   "tope_km": 5.3,
+   "radar": "RMA6",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -25.0428,
+   "lon": -64.8536,
+   "max_dbz": 50,
    "tope_km": 10.0,
-   "radar": "RMA11",
+   "radar": "RMA20",
+   "nivel": null
+  },
+  {
+   "lat": -25.9203,
+   "lon": -65.466,
+   "max_dbz": 48,
+   "tope_km": 10.0,
+   "radar": "RMA20",
    "nivel": null
   }
  ],
