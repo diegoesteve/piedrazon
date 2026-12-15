@@ -1,21 +1,28 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 21:45",
+ "consultado": "2026-12-14 22:00",
  "radares": {
-  "RMA2": "2026-12-14 21:35",
-  "RMA14": "2026-12-14 21:27",
-  "RMA10": "2026-12-14 21:12",
-  "RMA6": "2026-12-14 21:13",
+  "RMA5": "2026-12-14 21:39",
   "RMA3": "2026-12-14 21:24",
-  "RMA5": "2026-12-14 21:30"
+  "RMA2": "2026-12-14 21:44",
+  "RMA14": "2026-12-14 21:44",
+  "RMA10": "2026-12-14 21:48"
  },
  "nucleos": [
   {
-   "lat": -35.4153,
-   "lon": -58.0613,
-   "max_dbz": 62,
-   "tope_km": null,
+   "lat": -35.4063,
+   "lon": -57.994,
+   "max_dbz": 64,
+   "tope_km": 8.8,
    "radar": "RMA2",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.9656,
+   "lon": -61.5265,
+   "max_dbz": 61,
+   "tope_km": 7.6,
+   "radar": "RMA14",
    "nivel": "granizo probable"
   },
   {
@@ -36,29 +43,28 @@
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -35.6296,
-   "lon": -58.0949,
-   "max_dbz": 56,
-   "tope_km": 8.2,
+   "lat": -35.6385,
+   "lon": -58.0725,
+   "max_dbz": 55,
+   "tope_km": 7.0,
    "radar": "RMA2",
    "nivel": "posible granizo"
   },
   {
    "lat": -35.075,
-   "lon": -61.6406,
-   "max_dbz": 53,
+   "lon": -61.4239,
+   "max_dbz": 55,
    "tope_km": 7.0,
    "radar": "RMA14",
-   "nivel": null
+   "nivel": "posible granizo"
   },
   {
-   "lat": -36.9891,
-   "lon": -58.1365,
-   "max_dbz": 51,
-   "tope_km": 5.9,
-   "radar": "RMA6",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "lat": -35.5671,
+   "lon": -57.9716,
+   "max_dbz": 52,
+   "tope_km": 7.0,
+   "radar": "RMA2",
+   "nivel": null
   },
   {
    "lat": -22.6596,
@@ -69,45 +75,69 @@
    "nivel": null
   },
   {
-   "lat": -38.99,
-   "lon": -61.79,
-   "max_dbz": 49,
+   "lat": -35.0933,
+   "lon": -61.8687,
+   "max_dbz": 51,
    "tope_km": 5.9,
-   "radar": "RMA10",
+   "radar": "RMA14",
    "nivel": null,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -38.8643,
-   "lon": -61.6952,
+   "lat": -35.0203,
+   "lon": -61.8231,
+   "max_dbz": 51,
+   "tope_km": 5.9,
+   "radar": "RMA14",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -24.8939,
+   "lon": -53.6555,
    "max_dbz": 49,
-   "tope_km": 6.4,
-   "radar": "RMA10",
+   "tope_km": 10.6,
+   "radar": "RMA5",
    "nivel": null
   },
   {
-   "lat": -24.8482,
-   "lon": -53.7372,
+   "lat": -35.7187,
+   "lon": -57.994,
    "max_dbz": 49,
-   "tope_km": 8.8,
-   "radar": "RMA5",
+   "tope_km": 7.0,
+   "radar": "RMA2",
+   "nivel": null
+  },
+  {
+   "lat": -38.6844,
+   "lon": -61.5056,
+   "max_dbz": 48,
+   "tope_km": 7.0,
+   "radar": "RMA10",
    "nivel": null
   }
  ],
  "localidades": {
   "Chascomús": {
    "nivel": "posible granizo",
-   "km": 9.8,
-   "max_dbz": 56,
-   "tope_km": 8.2,
-   "visto": "2026-12-14 21:35"
+   "km": 9.1,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-14 21:44"
+  },
+  "El Triunfo": {
+   "nivel": "posible granizo",
+   "km": 8.8,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-14 21:44"
   },
   "Villa Parque Girado": {
    "nivel": "posible granizo",
-   "km": 7.3,
-   "max_dbz": 56,
-   "tope_km": 8.2,
-   "visto": "2026-12-14 21:35"
+   "km": 5.4,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-14 21:44"
   }
  }
 }
