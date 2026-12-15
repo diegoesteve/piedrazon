@@ -1,12 +1,13 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 04:30",
+ "consultado": "2026-12-15 04:45",
  "radares": {
-  "RMA5": "2026-12-15 04:15",
-  "AR7": "2026-12-15 04:20",
+  "RMA5": "2026-12-15 04:24",
+  "AR7": "2026-12-15 04:30",
   "RMA17": "2026-12-15 04:18",
-  "RMA3": "2026-12-15 04:02",
-  "RMA11": "2026-12-15 04:20"
+  "RMA11": "2026-12-15 04:37",
+  "RMA15": "2026-12-15 04:22",
+  "RMA16": "2026-12-15 04:34"
  },
  "nucleos": [
   {
@@ -19,6 +20,15 @@
    "descartado": "tope bajo (1.8 km)"
   },
   {
+   "lat": -27.1953,
+   "lon": -66.02,
+   "max_dbz": 63,
+   "tope_km": 5.9,
+   "radar": "RMA11",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
    "lat": -33.2071,
    "lon": -62.5934,
    "max_dbz": 59,
@@ -28,13 +38,13 @@
    "descartado": "tope bajo (2.9 km)"
   },
   {
-   "lat": -27.0053,
-   "lon": -65.7105,
-   "max_dbz": 56,
-   "tope_km": 3.5,
-   "radar": "RMA11",
+   "lat": -33.4117,
+   "lon": -65.9166,
+   "max_dbz": 55,
+   "tope_km": 2.3,
+   "radar": "RMA16",
    "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
+   "descartado": "tope bajo (2.3 km)"
   },
   {
    "lat": -33.0628,
@@ -46,28 +56,30 @@
    "descartado": "tope bajo (1.2 km)"
   },
   {
-   "lat": -24.3908,
-   "lon": -53.5025,
-   "max_dbz": 49,
-   "tope_km": 6.4,
-   "radar": "RMA5",
-   "nivel": null
+   "lat": -27.3038,
+   "lon": -66.02,
+   "max_dbz": 52,
+   "tope_km": 2.9,
+   "radar": "RMA11",
+   "nivel": null,
+   "descartado": "tope bajo (2.9 km)"
   },
   {
-   "lat": -23.1894,
-   "lon": -59.4471,
-   "max_dbz": 49,
-   "tope_km": 7.6,
-   "radar": "RMA3",
-   "nivel": null
-  },
-  {
-   "lat": -29.7989,
+   "lat": -29.7528,
    "lon": -60.9157,
-   "max_dbz": 48,
+   "max_dbz": 49,
    "tope_km": 7.8,
    "radar": "AR7",
    "nivel": null
+  },
+  {
+   "lat": -29.1173,
+   "lon": -66.8234,
+   "max_dbz": 48,
+   "tope_km": 2.3,
+   "radar": "RMA15",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
   }
  ],
  "localidades": {}
