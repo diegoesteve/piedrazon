@@ -1,43 +1,36 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 18:00",
+ "consultado": "2026-12-15 18:15",
  "radares": {
   "RMA11": "2026-12-15 17:47",
-  "RMA20": "2026-12-15 17:51",
-  "RMA15": "2026-12-15 17:45"
+  "RMA20": "2026-12-15 18:08",
+  "RMA15": "2026-12-15 18:02",
+  "RMA16": "2026-12-15 17:57"
  },
  "nucleos": [
   {
-   "lat": -25.0697,
-   "lon": -64.8636,
+   "lat": -25.8667,
+   "lon": -64.8435,
    "max_dbz": 56,
-   "tope_km": 8.8,
+   "tope_km": 9.4,
    "radar": "RMA20",
    "nivel": "posible granizo"
   },
   {
-   "lat": -25.5181,
-   "lon": -63.7591,
-   "max_dbz": 54,
-   "tope_km": 4.7,
+   "lat": -25.3748,
+   "lon": -63.7491,
+   "max_dbz": 52,
+   "tope_km": 5.3,
    "radar": "RMA20",
    "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -25.3838,
-   "lon": -64.954,
-   "max_dbz": 53,
-   "tope_km": 8.2,
-   "radar": "RMA20",
-   "nivel": null
-  },
-  {
-   "lat": -25.8132,
-   "lon": -64.9439,
-   "max_dbz": 53,
-   "tope_km": 9.4,
-   "radar": "RMA20",
+   "lat": -28.8354,
+   "lon": -67.7435,
+   "max_dbz": 51,
+   "tope_km": 10.6,
+   "radar": "RMA15",
    "nivel": null
   },
   {
@@ -49,35 +42,29 @@
    "nivel": null
   },
   {
-   "lat": -28.8627,
-   "lon": -67.7753,
+   "lat": -33.2038,
+   "lon": -65.0773,
    "max_dbz": 50,
-   "tope_km": 11.1,
-   "radar": "RMA15",
-   "nivel": null
+   "tope_km": 1.8,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -25.831,
-   "lon": -65.0343,
+   "lat": -25.5002,
+   "lon": -63.739,
    "max_dbz": 49,
-   "tope_km": 7.6,
+   "tope_km": 5.3,
    "radar": "RMA20",
-   "nivel": null
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -24.9709,
-   "lon": -64.9038,
-   "max_dbz": 49,
-   "tope_km": 7.0,
-   "radar": "RMA20",
-   "nivel": null
-  },
-  {
-   "lat": -25.8042,
-   "lon": -64.8234,
-   "max_dbz": 49,
-   "tope_km": 9.4,
-   "radar": "RMA20",
+   "lat": -25.8217,
+   "lon": -65.0502,
+   "max_dbz": 47,
+   "tope_km": 10.6,
+   "radar": "RMA11",
    "nivel": null
   }
  ],
