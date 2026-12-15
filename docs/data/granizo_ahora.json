@@ -1,44 +1,66 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 08:30",
+ "consultado": "2026-12-15 08:45",
  "radares": {
-  "RMA16": "2026-12-15 08:15",
-  "RMA17": "2026-12-15 08:15"
+  "RMA17": "2026-12-15 08:32",
+  "RMA16": "2026-12-15 08:15"
  },
  "nucleos": [
   {
-   "lat": -31.8086,
-   "lon": -62.5714,
-   "max_dbz": 68,
+   "lat": -32.028,
+   "lon": -61.8019,
+   "max_dbz": 72,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.7995,
+   "lon": -62.5824,
+   "max_dbz": 63,
    "tope_km": 7.6,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.6376,
-   "lon": -61.747,
+   "lat": -31.9823,
+   "lon": -62.0108,
    "max_dbz": 62,
-   "tope_km": 5.9,
+   "tope_km": 8.2,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -32.0097,
-   "lon": -61.9998,
-   "max_dbz": 50,
-   "tope_km": 8.2,
+   "lat": -32.1284,
+   "lon": -64.9567,
+   "max_dbz": 59,
+   "tope_km": 7.6,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.0189,
+   "lon": -61.8789,
+   "max_dbz": 54,
+   "tope_km": 8.8,
    "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
+  "La Población": {
+   "nivel": "posible granizo",
+   "km": 6.8,
+   "max_dbz": 59,
+   "tope_km": 7.6,
+   "visto": "2026-12-15 08:32"
+  },
   "Las Varas": {
    "nivel": "granizo probable",
-   "km": 4.5,
-   "max_dbz": 68,
+   "km": 3.5,
+   "max_dbz": 63,
    "tope_km": 7.6,
-   "visto": "2026-12-15 08:15"
+   "visto": "2026-12-15 08:32"
   }
  }
 }
