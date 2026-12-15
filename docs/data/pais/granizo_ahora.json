@@ -1,22 +1,23 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 07:30",
+ "consultado": "2026-12-15 07:45",
  "radares": {
-  "RMA15": "2026-12-15 07:16",
-  "AR7": "2026-12-15 07:10",
+  "RMA15": "2026-12-15 07:25",
+  "AR7": "2026-12-15 07:30",
   "RMA3": "2026-12-15 07:12",
   "RMA11": "2026-12-15 07:15",
-  "RMA17": "2026-12-15 07:18"
+  "RMA17": "2026-12-15 07:26",
+  "RMA16": "2026-12-15 07:26",
+  "AR5": "2026-12-15 07:30"
  },
  "nucleos": [
   {
-   "lat": -32.7011,
-   "lon": -62.0767,
+   "lat": -28.4522,
+   "lon": -66.0619,
    "max_dbz": 58,
-   "tope_km": 4.7,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "tope_km": 7.0,
+   "radar": "RMA15",
+   "nivel": "posible granizo"
   },
   {
    "lat": -28.1138,
@@ -28,57 +29,39 @@
    "descartado": "tope bajo (4.1 km)"
   },
   {
-   "lat": -33.2881,
-   "lon": -62.1537,
+   "lat": -33.2611,
+   "lon": -61.3073,
    "max_dbz": 55,
-   "tope_km": 3.5,
+   "tope_km": 6.4,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
+   "nivel": "posible granizo"
   },
   {
-   "lat": -30.6585,
-   "lon": -66.6225,
-   "max_dbz": 54,
+   "lat": -33.4026,
+   "lon": -65.9055,
+   "max_dbz": 52,
    "tope_km": 2.3,
-   "radar": "RMA15",
+   "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -29.1173,
-   "lon": -66.8234,
-   "max_dbz": 52,
-   "tope_km": 2.9,
+   "lat": -30.363,
+   "lon": -66.5273,
+   "max_dbz": 50,
+   "tope_km": 1.2,
    "radar": "RMA15",
    "nivel": null,
-   "descartado": "tope bajo (2.9 km)"
+   "descartado": "tope bajo (1.2 km)"
   },
   {
-   "lat": -35.1577,
-   "lon": -62.7583,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -33.0538,
-   "lon": -62.0548,
-   "max_dbz": 51,
-   "tope_km": 4.1,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (4.1 km)"
-  },
-  {
-   "lat": -33.144,
-   "lon": -62.0548,
+   "lat": -33.592,
+   "lon": -65.8172,
    "max_dbz": 50,
-   "tope_km": 4.1,
-   "radar": "RMA17",
+   "tope_km": 1.2,
+   "radar": "RMA16",
    "nivel": null,
-   "descartado": "tope bajo (4.1 km)"
+   "descartado": "tope bajo (1.2 km)"
   },
   {
    "lat": -23.4717,
@@ -89,13 +72,30 @@
    "nivel": null
   },
   {
-   "lat": -29.8909,
-   "lon": -60.9049,
+   "lat": -32.9402,
+   "lon": -60.5959,
+   "max_dbz": 48,
+   "tope_km": 2.4,
+   "radar": "AR5",
+   "nivel": null,
+   "descartado": "tope bajo (2.4 km)"
+  },
+  {
+   "lat": -29.8173,
+   "lon": -60.9374,
    "max_dbz": 47,
-   "tope_km": 6.6,
+   "tope_km": 7.8,
    "radar": "AR7",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Chabas": {
+   "nivel": "posible granizo",
+   "km": 5.1,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-15 07:26"
+  }
+ }
 }
