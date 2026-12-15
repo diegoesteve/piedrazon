@@ -1,15 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 14:45",
+ "consultado": "2026-12-15 15:00",
  "radares": {
-  "RMA11": "2026-12-15 14:22"
+  "RMA11": "2026-12-15 14:48",
+  "RMA3": "2026-12-15 14:47"
  },
  "nucleos": [
   {
-   "lat": -26.8966,
-   "lon": -66.3398,
-   "max_dbz": 48,
-   "tope_km": 10.6,
+   "lat": -23.6263,
+   "lon": -60.2301,
+   "max_dbz": 57,
+   "tope_km": 4.1,
+   "radar": "RMA3",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
+  },
+  {
+   "lat": -27.1863,
+   "lon": -66.5049,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "radar": "RMA11",
+   "nivel": null
+  },
+  {
+   "lat": -26.1142,
+   "lon": -65.6073,
+   "max_dbz": 51,
+   "tope_km": 9.4,
    "radar": "RMA11",
    "nivel": null
   }
