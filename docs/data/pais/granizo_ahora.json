@@ -1,36 +1,43 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-16 12:45",
+ "consultado": "2026-12-16 13:00",
  "radares": {
-  "RMA11": "2026-12-16 12:15",
-  "RMA15": "2026-12-16 12:07",
+  "RMA10": "2026-12-16 12:47",
+  "RMA18": "2026-12-16 12:50",
   "RMA14": "2026-12-16 12:35",
-  "RMA10": "2026-12-16 12:29"
+  "RMA15": "2026-12-16 12:48"
  },
  "nucleos": [
   {
-   "lat": -28.2482,
-   "lon": -65.9993,
-   "max_dbz": 53,
-   "tope_km": 4.7,
-   "radar": "RMA11",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "lat": -36.1599,
+   "lon": -65.122,
+   "max_dbz": 61,
+   "tope_km": 11.7,
+   "radar": "RMA18",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -39.7128,
-   "lon": -62.9161,
+   "lat": -36.1689,
+   "lon": -65.4529,
+   "max_dbz": 59,
+   "tope_km": 9.4,
+   "radar": "RMA18",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -38.1328,
+   "lon": -63.2835,
    "max_dbz": 53,
-   "tope_km": 8.8,
+   "tope_km": 7.6,
    "radar": "RMA10",
    "nivel": null
   },
   {
-   "lat": -39.7128,
-   "lon": -62.999,
+   "lat": -36.2318,
+   "lon": -65.3958,
    "max_dbz": 52,
-   "tope_km": 8.8,
-   "radar": "RMA10",
+   "tope_km": 9.4,
+   "radar": "RMA18",
    "nivel": null
   },
   {
@@ -42,23 +49,37 @@
    "nivel": null
   },
   {
-   "lat": -30.6675,
+   "lat": -30.6854,
    "lon": -66.5696,
-   "max_dbz": 50,
+   "max_dbz": 51,
    "tope_km": 2.3,
    "radar": "RMA15",
    "nivel": null,
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -28.0779,
-   "lon": -66.02,
+   "lat": -39.7483,
+   "lon": -62.8805,
    "max_dbz": 49,
-   "tope_km": 4.1,
-   "radar": "RMA11",
-   "nivel": null,
-   "descartado": "tope bajo (4.1 km)"
+   "tope_km": 7.0,
+   "radar": "RMA10",
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Luan Toro": {
+   "nivel": "granizo probable",
+   "km": 5.3,
+   "max_dbz": 61,
+   "tope_km": 11.7,
+   "visto": "2026-12-16 12:50"
+  },
+  "Victorica": {
+   "nivel": "posible granizo",
+   "km": 5.5,
+   "max_dbz": 59,
+   "tope_km": 9.4,
+   "visto": "2026-12-16 12:50"
+  }
+ }
 }
