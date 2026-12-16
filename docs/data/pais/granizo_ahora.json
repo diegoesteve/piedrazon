@@ -1,66 +1,41 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-16 08:46",
+ "consultado": "2026-12-16 09:00",
  "radares": {
-  "RMA11": "2026-12-16 08:23",
-  "RMA17": "2026-12-16 08:37"
+  "RMA11": "2026-12-16 08:39",
+  "RMA17": "2026-12-16 08:45",
+  "RMA15": "2026-12-16 08:40"
  },
  "nucleos": [
   {
-   "lat": -31.9184,
-   "lon": -64.8908,
+   "lat": -32.0371,
+   "lon": -64.9567,
    "max_dbz": 63,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.0554,
-   "lon": -64.9347,
-   "max_dbz": 62,
    "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -27.3219,
-   "lon": -66.0612,
-   "max_dbz": 61,
-   "tope_km": 4.7,
-   "radar": "RMA11",
+   "lat": -30.1385,
+   "lon": -67.257,
+   "max_dbz": 56,
+   "tope_km": 1.8,
+   "radar": "RMA15",
    "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -27.3038,
-   "lon": -66.1851,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "radar": "RMA11",
-   "nivel": null
-  },
-  {
-   "lat": -32.1831,
-   "lon": -64.9457,
+   "lat": -31.9001,
+   "lon": -64.9127,
    "max_dbz": 50,
-   "tope_km": 5.9,
+   "tope_km": 8.8,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -28.2392,
-   "lon": -65.9374,
-   "max_dbz": 49,
-   "tope_km": 2.9,
-   "radar": "RMA11",
-   "nivel": null,
-   "descartado": "tope bajo (2.9 km)"
+   "nivel": null
   },
   {
    "lat": -27.2676,
    "lon": -65.9684,
-   "max_dbz": 49,
+   "max_dbz": 48,
    "tope_km": 3.5,
    "radar": "RMA11",
    "nivel": null,
@@ -70,31 +45,17 @@
  "localidades": {
   "La Población": {
    "nivel": "granizo probable",
-   "km": 9.0,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "visto": "2026-12-16 08:37"
-  },
-  "Los Hornillos": {
-   "nivel": "granizo probable",
-   "km": 9.5,
+   "km": 7.6,
    "max_dbz": 63,
-   "tope_km": 7.6,
-   "visto": "2026-12-16 08:37"
+   "tope_km": 8.2,
+   "visto": "2026-12-16 08:45"
   },
   "San Javier y Yacanto": {
    "nivel": "granizo probable",
-   "km": 9.6,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "visto": "2026-12-16 08:37"
-  },
-  "Villa Alpina": {
-   "nivel": "granizo probable",
-   "km": 8.4,
+   "km": 7.0,
    "max_dbz": 63,
-   "tope_km": 7.6,
-   "visto": "2026-12-16 08:37"
+   "tope_km": 8.2,
+   "visto": "2026-12-16 08:45"
   }
  }
 }
