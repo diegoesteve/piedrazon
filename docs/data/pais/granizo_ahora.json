@@ -1,14 +1,22 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-16 09:30",
+ "consultado": "2026-12-16 09:45",
  "radares": {
+  "RMA16": "2026-12-16 09:30",
+  "RMA18": "2026-12-16 09:32",
   "RMA17": "2026-12-16 09:17",
-  "RMA11": "2026-12-16 09:14",
-  "RMA15": "2026-12-16 08:56",
-  "RMA16": "2026-12-16 09:14",
-  "RMA18": "2026-12-16 09:15"
+  "RMA11": "2026-12-16 09:31",
+  "RMA10": "2026-12-16 09:29"
  },
  "nucleos": [
+  {
+   "lat": -36.3576,
+   "lon": -65.7268,
+   "max_dbz": 61,
+   "tope_km": 11.7,
+   "radar": "RMA18",
+   "nivel": "granizo probable"
+  },
   {
    "lat": -32.0006,
    "lon": -65.0007,
@@ -18,53 +26,62 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -27.3219,
-   "lon": -66.0612,
-   "max_dbz": 60,
+   "lat": -27.4121,
+   "lon": -66.1128,
+   "max_dbz": 56,
    "tope_km": 4.7,
    "radar": "RMA11",
    "nivel": null,
    "descartado": "tope bajo (4.7 km)"
   },
   {
-   "lat": -27.2767,
-   "lon": -65.9787,
-   "max_dbz": 58,
-   "tope_km": 3.5,
+   "lat": -35.5155,
+   "lon": -64.5694,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -27.3219,
+   "lon": -66.0509,
+   "max_dbz": 52,
+   "tope_km": 4.7,
    "radar": "RMA11",
    "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
+   "descartado": "tope bajo (4.7 km)"
   },
   {
-   "lat": -30.1475,
-   "lon": -67.257,
-   "max_dbz": 56,
-   "tope_km": 1.8,
-   "radar": "RMA15",
+   "lat": -27.1501,
+   "lon": -65.8962,
+   "max_dbz": 52,
+   "tope_km": 4.1,
+   "radar": "RMA11",
    "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
+   "descartado": "tope bajo (4.1 km)"
   },
   {
-   "lat": -35.4714,
-   "lon": -64.6467,
+   "lat": -39.9078,
+   "lon": -64.3028,
    "max_dbz": 52,
-   "tope_km": 12.3,
-   "radar": "RMA16",
+   "tope_km": 8.8,
+   "radar": "RMA10",
    "nivel": null
   },
   {
-   "lat": -36.2678,
-   "lon": -65.8181,
-   "max_dbz": 52,
+   "lat": -27.6105,
+   "lon": -65.9168,
+   "max_dbz": 49,
+   "tope_km": 2.9,
+   "radar": "RMA11",
+   "nivel": null,
+   "descartado": "tope bajo (2.9 km)"
+  },
+  {
+   "lat": -35.5729,
+   "lon": -64.5057,
+   "max_dbz": 47,
    "tope_km": 10.6,
-   "radar": "RMA18",
-   "nivel": null
-  },
-  {
-   "lat": -36.3935,
-   "lon": -65.955,
-   "max_dbz": 51,
-   "tope_km": 7.6,
    "radar": "RMA18",
    "nivel": null
   }
@@ -118,6 +135,13 @@
    "max_dbz": 60,
    "tope_km": 8.8,
    "visto": "2026-12-16 09:17"
+  },
+  "Caleufú": {
+   "nivel": "granizo probable",
+   "km": 8.8,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "visto": "2026-12-16 09:30"
   }
  }
 }
