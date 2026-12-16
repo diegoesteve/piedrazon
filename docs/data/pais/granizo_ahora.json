@@ -1,48 +1,41 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-16 06:45",
+ "consultado": "2026-12-16 07:01",
  "radares": {
-  "RMA11": "2026-12-16 06:35",
+  "RMA11": "2026-12-16 06:44",
+  "RMA17": "2026-12-16 06:35",
   "RMA15": "2026-12-16 06:36",
-  "RMA17": "2026-12-16 06:27",
-  "RMA10": "2026-12-16 06:28"
+  "RMA10": "2026-12-16 06:28",
+  "RMA16": "2026-12-16 06:46",
+  "AR7": "2026-12-16 06:40"
  },
  "nucleos": [
   {
-   "lat": -34.1123,
-   "lon": -63.3848,
-   "max_dbz": 66,
-   "tope_km": 1.8,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
-  },
-  {
-   "lat": -26.8421,
-   "lon": -65.8033,
-   "max_dbz": 58,
-   "tope_km": 4.7,
+   "lat": -27.0777,
+   "lon": -65.8962,
+   "max_dbz": 61,
+   "tope_km": 5.3,
    "radar": "RMA11",
    "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -26.5424,
-   "lon": -65.1224,
-   "max_dbz": 58,
+   "lat": -26.5333,
+   "lon": -65.0811,
+   "max_dbz": 59,
    "tope_km": 3.5,
    "radar": "RMA11",
    "nivel": null,
    "descartado": "tope bajo (3.5 km)"
   },
   {
-   "lat": -27.0415,
-   "lon": -65.7002,
+   "lat": -27.2044,
+   "lon": -65.8962,
    "max_dbz": 53,
-   "tope_km": 2.3,
+   "tope_km": 4.1,
    "radar": "RMA11",
    "nivel": null,
-   "descartado": "tope bajo (2.3 km)"
+   "descartado": "tope bajo (4.1 km)"
   },
   {
    "lat": -30.3809,
@@ -54,17 +47,17 @@
    "descartado": "tope bajo (1.2 km)"
   },
   {
-   "lat": -26.8603,
-   "lon": -65.5351,
-   "max_dbz": 51,
-   "tope_km": 2.9,
-   "radar": "RMA11",
+   "lat": -34.1212,
+   "lon": -63.3628,
+   "max_dbz": 52,
+   "tope_km": 1.8,
+   "radar": "RMA17",
    "nivel": null,
-   "descartado": "tope bajo (2.9 km)"
+   "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -27.3489,
-   "lon": -65.9271,
+   "lat": -27.4302,
+   "lon": -65.8962,
    "max_dbz": 50,
    "tope_km": 2.3,
    "radar": "RMA11",
@@ -72,11 +65,28 @@
    "descartado": "tope bajo (2.3 km)"
   },
   {
+   "lat": -34.0591,
+   "lon": -63.8627,
+   "max_dbz": 50,
+   "tope_km": 4.7,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
    "lat": -37.8599,
    "lon": -64.6466,
    "max_dbz": 48,
    "tope_km": 8.8,
    "radar": "RMA10",
+   "nivel": null
+  },
+  {
+   "lat": -29.7344,
+   "lon": -60.9482,
+   "max_dbz": 47,
+   "tope_km": 7.8,
+   "radar": "AR7",
    "nivel": null
   }
  ],
