@@ -1,60 +1,92 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 07:15",
+ "consultado": "2026-12-17 07:30",
  "radares": {
-  "RMA17": "2026-12-17 06:58",
-  "RMA16": "2026-12-17 06:59"
+  "RMA16": "2026-12-17 07:15",
+  "RMA17": "2026-12-17 07:14"
  },
  "nucleos": [
   {
+   "lat": -33.1857,
+   "lon": -65.6847,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -33.2219,
-   "lon": -65.0663,
-   "max_dbz": 64,
+   "lon": -65.0773,
+   "max_dbz": 58,
    "tope_km": 2.3,
    "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -33.1405,
-   "lon": -65.8503,
-   "max_dbz": 60,
-   "tope_km": 10.0,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.153,
-   "lon": -62.1207,
-   "max_dbz": 55,
-   "tope_km": 8.2,
+   "lat": -33.8176,
+   "lon": -62.4175,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "radar": "RMA17",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.5147,
-   "lon": -63.0455,
-   "max_dbz": 52,
+   "lat": -33.8444,
+   "lon": -62.7912,
+   "max_dbz": 56,
    "tope_km": 8.8,
-   "radar": "RMA16",
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.3601,
+   "lon": -62.8792,
+   "max_dbz": 53,
+   "tope_km": 6.4,
+   "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.5569,
-   "lon": -63.11,
-   "max_dbz": 51,
-   "tope_km": 7.6,
+   "lat": -33.7101,
+   "lon": -63.7036,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.8086,
+   "lon": -63.7256,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.7012,
+   "lon": -62.8462,
+   "max_dbz": 50,
+   "tope_km": 7.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -35.1489,
+   "lon": -62.4395,
+   "max_dbz": 48,
+   "tope_km": 9.4,
    "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
-  "Camilo Aldao": {
+  "Pueblo Italiano": {
    "nivel": "posible granizo",
-   "km": 3.8,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "visto": "2026-12-17 06:58"
+   "km": 6.1,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "visto": "2026-12-17 07:14"
   }
  }
 }
