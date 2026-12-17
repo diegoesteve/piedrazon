@@ -1,76 +1,92 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 15:05",
+ "consultado": "2026-12-17 15:15",
  "radares": {
-  "RMA17": "2026-12-17 14:52",
-  "RMA16": "2026-12-17 14:54",
-  "RMA1": "2026-12-17 14:51"
+  "RMA17": "2026-12-17 15:00",
+  "RMA16": "2026-12-17 15:02",
+  "RMA1": "2026-12-17 15:00"
  },
  "nucleos": [
   {
-   "lat": -33.2942,
-   "lon": -65.243,
+   "lat": -33.2852,
+   "lon": -65.1546,
+   "max_dbz": 64,
+   "tope_km": 8.8,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.9249,
+   "lon": -63.5057,
    "max_dbz": 62,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.5741,
+   "lon": -64.6819,
+   "max_dbz": 58,
    "tope_km": 10.6,
-   "radar": "RMA16",
+   "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.9067,
-   "lon": -63.5535,
-   "max_dbz": 60,
-   "tope_km": 11.7,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.4658,
-   "lon": -65.254,
-   "max_dbz": 56,
+   "lat": -33.1133,
+   "lon": -65.5301,
+   "max_dbz": 57,
    "tope_km": 8.8,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.0677,
-   "lon": -63.7696,
-   "max_dbz": 55,
-   "tope_km": 9.4,
-   "radar": "RMA17",
+   "lat": -33.5109,
+   "lon": -65.2209,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -33.9157,
-   "lon": -63.4762,
+   "lat": -32.5515,
+   "lon": -64.633,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.077,
+   "lon": -65.6074,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.0501,
+   "lon": -63.6639,
    "max_dbz": 54,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -33.3151,
+   "lon": -65.2095,
+   "max_dbz": 52,
    "tope_km": 10.0,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -32.5317,
-   "lon": -64.7129,
-   "max_dbz": 53,
-   "tope_km": 12.3,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.1405,
-   "lon": -65.5522,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "radar": "RMA16",
+   "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
-  "Río Bamba": {
-   "nivel": "posible granizo",
-   "km": 3.4,
-   "max_dbz": 55,
-   "tope_km": 9.4,
-   "visto": "2026-12-17 14:52"
+  "Río de los Sauces": {
+   "nivel": "granizo probable",
+   "km": 8.6,
+   "max_dbz": 58,
+   "tope_km": 10.6,
+   "visto": "2026-12-17 15:00"
   }
  }
 }
