@@ -1,16 +1,16 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 12:15",
+ "consultado": "2026-12-17 12:30",
  "radares": {
-  "RMA17": "2026-12-17 12:01",
-  "RMA6": "2026-12-17 12:05",
-  "RMA14": "2026-12-17 12:04",
-  "RMA10": "2026-12-17 11:59",
-  "RMA15": "2026-12-17 11:59",
+  "RMA17": "2026-12-17 12:17",
+  "RMA16": "2026-12-17 12:18",
   "RMA2": "2026-12-17 11:55",
-  "RMA18": "2026-12-17 11:49",
-  "RMA16": "2026-12-17 12:02",
-  "RMA11": "2026-12-17 11:57"
+  "RMA14": "2026-12-17 12:20",
+  "RMA6": "2026-12-17 12:05",
+  "RMA11": "2026-12-17 11:57",
+  "RMA10": "2026-12-17 12:08",
+  "RMA15": "2026-12-17 12:16",
+  "RMA18": "2026-12-17 12:06"
  },
  "nucleos": [
   {
@@ -55,6 +55,15 @@
    "nivel": "granizo probable"
   },
   {
+   "lat": -30.6138,
+   "lon": -66.6013,
+   "max_dbz": 57,
+   "tope_km": 1.8,
+   "radar": "RMA15",
+   "nivel": null,
+   "descartado": "tope bajo (1.8 km)"
+  },
+  {
    "lat": -38.2539,
    "lon": -57.4108,
    "max_dbz": 56,
@@ -63,52 +72,28 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.2129,
-   "lon": -66.2699,
-   "max_dbz": 56,
-   "tope_km": 3.5,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
-  },
-  {
-   "lat": -34.0231,
-   "lon": -61.3073,
+   "lat": -38.2235,
+   "lon": -61.2093,
    "max_dbz": 55,
-   "tope_km": 11.1,
-   "radar": "RMA17",
+   "tope_km": 12.3,
+   "radar": "RMA10",
    "nivel": "granizo probable"
   },
   {
-   "lat": -38.2025,
-   "lon": -61.2528,
-   "max_dbz": 55,
-   "tope_km": 8.8,
-   "radar": "RMA14",
-   "nivel": "posible granizo"
+   "lat": -33.077,
+   "lon": -66.2147,
+   "max_dbz": 54,
+   "tope_km": 4.1,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
   },
   {
-   "lat": -36.6368,
-   "lon": -60.8878,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "radar": "RMA14",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -38.4407,
-   "lon": -61.3159,
-   "max_dbz": 55,
-   "tope_km": 9.4,
-   "radar": "RMA10",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -38.4317,
-   "lon": -61.3989,
+   "lat": -33.9874,
+   "lon": -61.3403,
    "max_dbz": 53,
-   "tope_km": 9.4,
-   "radar": "RMA10",
+   "tope_km": 11.1,
+   "radar": "RMA17",
    "nivel": null
   },
   {
@@ -120,15 +105,6 @@
    "nivel": null
   },
   {
-   "lat": -35.9437,
-   "lon": -66.2289,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "radar": "RMA18",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
    "lat": -38.2539,
    "lon": -57.6683,
    "max_dbz": 52,
@@ -137,21 +113,20 @@
    "nivel": null
   },
   {
-   "lat": -36.5831,
-   "lon": -61.0817,
-   "max_dbz": 52,
+   "lat": -36.6546,
+   "lon": -60.9334,
+   "max_dbz": 51,
    "tope_km": 7.0,
    "radar": "RMA14",
    "nivel": null
   },
   {
-   "lat": -35.9888,
-   "lon": -66.2973,
-   "max_dbz": 51,
-   "tope_km": 5.9,
-   "radar": "RMA18",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "lat": -34.1925,
+   "lon": -61.747,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "radar": "RMA17",
+   "nivel": null
   },
   {
    "lat": -38.1732,
@@ -162,28 +137,19 @@
    "nivel": null
   },
   {
-   "lat": -30.1564,
-   "lon": -67.257,
-   "max_dbz": 50,
-   "tope_km": 1.8,
-   "radar": "RMA15",
-   "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
-  },
-  {
-   "lat": -36.51,
-   "lon": -65.8295,
-   "max_dbz": 50,
-   "tope_km": 7.0,
-   "radar": "RMA18",
+   "lat": -38.4498,
+   "lon": -61.3515,
+   "max_dbz": 49,
+   "tope_km": 10.0,
+   "radar": "RMA10",
    "nivel": null
   },
   {
-   "lat": -34.0231,
-   "lon": -61.4282,
+   "lat": -36.5995,
+   "lon": -65.6241,
    "max_dbz": 49,
-   "tope_km": 10.6,
-   "radar": "RMA17",
+   "tope_km": 6.4,
+   "radar": "RMA18",
    "nivel": null
   },
   {
@@ -193,24 +159,6 @@
    "tope_km": 8.8,
    "radar": "RMA6",
    "nivel": null
-  },
-  {
-   "lat": -36.5294,
-   "lon": -60.865,
-   "max_dbz": 48,
-   "tope_km": 4.7,
-   "radar": "RMA14",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -35.8173,
-   "lon": -66.1262,
-   "max_dbz": 48,
-   "tope_km": 5.3,
-   "radar": "RMA18",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -37.9577,
@@ -237,11 +185,11 @@
    "visto": "2026-12-17 12:05"
   },
   "El Pensamiento": {
-   "nivel": "posible granizo",
-   "km": 5.6,
+   "nivel": "granizo probable",
+   "km": 9.3,
    "max_dbz": 55,
-   "tope_km": 8.8,
-   "visto": "2026-12-17 12:04"
+   "tope_km": 12.3,
+   "visto": "2026-12-17 12:08"
   },
   "Miramar (Buenos Aires)": {
    "nivel": "granizo probable",
