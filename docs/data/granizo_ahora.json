@@ -1,140 +1,93 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 20:30",
+ "consultado": "2026-12-17 20:45",
  "radares": {
-  "RMA17": "2026-12-17 20:18",
-  "RMA16": "2026-12-17 20:13",
-  "RMA1": "2026-12-17 20:15"
+  "RMA1": "2026-12-17 20:34",
+  "RMA17": "2026-12-17 20:34",
+  "RMA16": "2026-12-17 20:30"
  },
  "nucleos": [
   {
-   "lat": -34.0499,
-   "lon": -61.703,
-   "max_dbz": 64,
+   "lat": -33.6026,
+   "lon": -61.9338,
+   "max_dbz": 62,
    "tope_km": 9.4,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.4149,
-   "lon": -63.6816,
-   "max_dbz": 63,
-   "tope_km": 10.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.6026,
-   "lon": -62.1427,
-   "max_dbz": 62,
-   "tope_km": 10.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.101,
-   "lon": -63.9454,
-   "max_dbz": 62,
-   "tope_km": 12.9,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.0964,
-   "lon": -63.9983,
-   "max_dbz": 62,
-   "tope_km": 11.7,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -31.8814,
-   "lon": -63.9768,
+   "lat": -32.0656,
+   "lon": -63.7854,
    "max_dbz": 60,
-   "tope_km": 6.4,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.1053,
+   "lon": -63.7293,
+   "max_dbz": 59,
+   "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.4415,
-   "lon": -63.154,
-   "max_dbz": 59,
-   "tope_km": 11.1,
+   "lat": -33.746,
+   "lon": -62.5714,
+   "max_dbz": 57,
+   "tope_km": 10.0,
    "radar": "RMA17",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.3882,
+   "lon": -63.7366,
+   "max_dbz": 55,
+   "tope_km": null,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.3882,
+   "lon": -63.2749,
+   "max_dbz": 53,
+   "tope_km": 10.6,
+   "radar": "RMA17",
+   "nivel": null
   },
   {
    "lat": -34.4238,
-   "lon": -63.8025,
-   "max_dbz": 59,
-   "tope_km": 8.2,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -33.7549,
-   "lon": -62.7143,
-   "max_dbz": 58,
-   "tope_km": 7.0,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -32.0473,
-   "lon": -63.9952,
-   "max_dbz": 57,
-   "tope_km": 13.5,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.0588,
-   "lon": -61.8459,
-   "max_dbz": 56,
-   "tope_km": 10.6,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.2833,
-   "lon": -63.4178,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -34.3988,
-   "lon": -63.3878,
+   "lon": -62.9231,
    "max_dbz": 53,
-   "tope_km": 11.1,
-   "radar": "RMA16",
+   "tope_km": 9.4,
+   "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.4167,
+   "lat": -33.4207,
+   "lon": -64.0946,
+   "max_dbz": 50,
+   "tope_km": 5.3,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -34.3899,
    "lon": -63.5424,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -34.4345,
-   "lon": -63.2222,
-   "max_dbz": 51,
-   "tope_km": 12.3,
+   "max_dbz": 48,
+   "tope_km": 10.6,
    "radar": "RMA16",
    "nivel": null
   }
  ],
  "localidades": {
-  "Villa Ascasubi": {
+  "Colonia Almada": {
    "nivel": "granizo probable",
-   "km": 9.2,
-   "max_dbz": 62,
-   "tope_km": 12.9,
-   "visto": "2026-12-17 20:18"
+   "km": 8.2,
+   "max_dbz": 60,
+   "tope_km": 11.7,
+   "visto": "2026-12-17 20:30"
   }
  }
 }
