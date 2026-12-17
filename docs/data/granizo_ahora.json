@@ -1,59 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 07:00",
+ "consultado": "2026-12-17 07:15",
  "radares": {
-  "RMA17": "2026-12-17 06:50",
-  "RMA16": "2026-12-17 06:34"
+  "RMA17": "2026-12-17 06:58",
+  "RMA16": "2026-12-17 06:59"
  },
  "nucleos": [
   {
-   "lat": -34.3527,
-   "lon": -63.2419,
-   "max_dbz": 57,
-   "tope_km": 6.4,
+   "lat": -33.2219,
+   "lon": -65.0663,
+   "max_dbz": 64,
+   "tope_km": 2.3,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -33.1405,
+   "lon": -65.8503,
+   "max_dbz": 60,
+   "tope_km": 10.0,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.153,
+   "lon": -62.1207,
+   "max_dbz": 55,
+   "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.5658,
-   "lon": -63.165,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -33.1349,
-   "lon": -62.1427,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -34.5771,
-   "lon": -64.2823,
+   "lat": -34.5147,
+   "lon": -63.0455,
    "max_dbz": 52,
-   "tope_km": 9.4,
+   "tope_km": 8.8,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -33.7818,
-   "lon": -63.7586,
-   "max_dbz": 50,
+   "lat": -34.5569,
+   "lon": -63.11,
+   "max_dbz": 51,
    "tope_km": 7.6,
    "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
-  "Villa Rossi": {
+  "Camilo Aldao": {
    "nivel": "posible granizo",
-   "km": 6.7,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "visto": "2026-12-17 06:50"
+   "km": 3.8,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "visto": "2026-12-17 06:58"
   }
  }
 }
