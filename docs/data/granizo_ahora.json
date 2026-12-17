@@ -1,107 +1,85 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 05:30",
+ "consultado": "2026-12-17 05:45",
  "radares": {
-  "RMA17": "2026-12-17 05:11",
-  "RMA16": "2026-12-17 05:12",
-  "RMA1": "2026-12-17 05:09"
+  "RMA1": "2026-12-17 05:27",
+  "RMA17": "2026-12-17 05:28",
+  "RMA16": "2026-12-17 05:29"
  },
  "nucleos": [
   {
-   "lat": -31.6713,
-   "lon": -63.2859,
-   "max_dbz": 70,
-   "tope_km": 7.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
+   "lat": -33.2219,
+   "lon": -65.0773,
+   "max_dbz": 64,
+   "tope_km": 4.1,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
   },
   {
-   "lat": -32.4713,
-   "lon": -65.257,
+   "lat": -34.9856,
+   "lon": -64.4037,
    "max_dbz": 56,
-   "tope_km": 8.2,
-   "radar": "RMA1",
+   "tope_km": 9.4,
+   "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -33.144,
-   "lon": -64.3521,
+   "lat": -32.4624,
+   "lon": -65.0526,
+   "max_dbz": 54,
+   "tope_km": 7.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -33.1079,
+   "lon": -64.1213,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.0267,
+   "lon": -64.1983,
+   "max_dbz": 53,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.2521,
+   "lon": -64.3082,
    "max_dbz": 53,
    "tope_km": 7.6,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -32.4861,
-   "lon": -65.3092,
+   "lat": -32.5682,
+   "lon": -65.1436,
    "max_dbz": 53,
-   "tope_km": 9.4,
+   "tope_km": 11.1,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -32.6775,
-   "lon": -65.3865,
-   "max_dbz": 52,
+   "lat": -33.171,
+   "lon": -64.2202,
+   "max_dbz": 51,
    "tope_km": 10.0,
-   "radar": "RMA16",
+   "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -33.2942,
-   "lon": -64.5583,
-   "max_dbz": 51,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.2852,
-   "lon": -65.762,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -34.8438,
-   "lon": -64.4479,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -32.3857,
-   "lon": -65.1546,
+   "lat": -34.9502,
+   "lon": -64.6025,
    "max_dbz": 49,
-   "tope_km": 10.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -35.1449,
-   "lon": -64.9448,
-   "max_dbz": 47,
-   "tope_km": 9.4,
+   "tope_km": 8.2,
    "radar": "RMA16",
    "nivel": null
   }
  ],
- "localidades": {
-  "Calchín": {
-   "nivel": "granizo probable",
-   "km": 8.4,
-   "max_dbz": 70,
-   "tope_km": 7.0,
-   "visto": "2026-12-17 05:11"
-  },
-  "Luque": {
-   "nivel": "granizo probable",
-   "km": 5.9,
-   "max_dbz": 70,
-   "tope_km": 7.0,
-   "visto": "2026-12-17 05:11"
-  }
- }
+ "localidades": {}
 }
