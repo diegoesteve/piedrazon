@@ -1,77 +1,96 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 15:30",
+ "consultado": "2026-12-18 15:45",
  "radares": {
-  "RMA1": "2026-12-18 15:11",
-  "RMA17": "2026-12-18 15:13",
-  "RMA16": "2026-12-18 15:03"
+  "RMA1": "2026-12-18 15:30",
+  "RMA17": "2026-12-18 15:29",
+  "RMA16": "2026-12-18 15:36"
  },
  "nucleos": [
   {
-   "lat": -34.0591,
-   "lon": -62.8578,
-   "max_dbz": 58,
-   "tope_km": 11.7,
-   "radar": "RMA16",
+   "lat": -30.1439,
+   "lon": -63.7401,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.8802,
-   "lon": -62.5274,
-   "max_dbz": 56,
-   "tope_km": 8.2,
-   "radar": "RMA17",
+   "lat": -29.8604,
+   "lon": -64.009,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.1348,
+   "lon": -63.9552,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "radar": "RMA1",
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.1439,
-   "lon": -63.9875,
-   "max_dbz": 52,
-   "tope_km": 12.3,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.0069,
-   "lon": -64.0521,
-   "max_dbz": 52,
-   "tope_km": 10.6,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -34.0677,
-   "lon": -62.7693,
-   "max_dbz": 52,
+   "lat": -33.8265,
+   "lon": -62.5494,
+   "max_dbz": 53,
    "tope_km": 4.7,
    "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (4.7 km)"
   },
   {
-   "lat": -30.08,
-   "lon": -63.9983,
-   "max_dbz": 51,
-   "tope_km": 12.3,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.1074,
-   "lon": -64.1704,
-   "max_dbz": 51,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.0434,
+   "lat": -30.0251,
    "lon": -63.8799,
-   "max_dbz": 49,
-   "tope_km": 7.0,
+   "max_dbz": 48,
+   "tope_km": 11.1,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Caminiaga": {
+   "nivel": "posible granizo",
+   "km": 9.9,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "visto": "2026-12-18 15:30"
+  },
+  "Cerro Colorado": {
+   "nivel": "posible granizo",
+   "km": 4.3,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "visto": "2026-12-18 15:30"
+  },
+  "Churqui Cañada": {
+   "nivel": "posible granizo",
+   "km": 9.1,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "visto": "2026-12-18 15:30"
+  },
+  "El Rodeo": {
+   "nivel": "posible granizo",
+   "km": 10.0,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "visto": "2026-12-18 15:30"
+  },
+  "San Francisco del Chañar": {
+   "nivel": "granizo probable",
+   "km": 7.4,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "visto": "2026-12-18 15:30"
+  },
+  "Santa Elena": {
+   "nivel": "posible granizo",
+   "km": 9.5,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "visto": "2026-12-18 15:30"
+  }
+ }
 }
