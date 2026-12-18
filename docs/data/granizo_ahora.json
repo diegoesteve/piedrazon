@@ -1,60 +1,90 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 16:45",
+ "consultado": "2026-12-18 17:00",
  "radares": {
-  "RMA16": "2026-12-18 16:33",
-  "RMA1": "2026-12-18 16:24"
+  "RMA1": "2026-12-18 16:43",
+  "RMA16": "2026-12-18 16:50"
  },
  "nucleos": [
   {
-   "lat": -29.7688,
-   "lon": -63.3313,
-   "max_dbz": 55,
-   "tope_km": 10.6,
+   "lat": -30.3993,
+   "lon": -65.1709,
+   "max_dbz": 58,
+   "tope_km": 12.9,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -29.7046,
-   "lon": -63.299,
-   "max_dbz": 54,
-   "tope_km": 10.6,
+   "lat": -30.4448,
+   "lon": -65.0311,
+   "max_dbz": 55,
+   "tope_km": 12.3,
    "radar": "RMA1",
-   "nivel": null
+   "nivel": "granizo probable"
   },
   {
    "lat": -30.5631,
-   "lon": -64.321,
-   "max_dbz": 51,
-   "tope_km": 8.2,
+   "lon": -64.1059,
+   "max_dbz": 53,
+   "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.654,
-   "lon": -63.6002,
-   "max_dbz": 51,
+   "lat": -30.4448,
+   "lon": -64.7406,
+   "max_dbz": 52,
+   "tope_km": 10.0,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.372,
+   "lon": -64.9342,
+   "max_dbz": 49,
+   "tope_km": 7.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.5176,
+   "lon": -64.3748,
+   "max_dbz": 49,
    "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.4266,
-   "lon": -64.1381,
+   "lat": -32.3218,
+   "lon": -64.7792,
    "max_dbz": 49,
-   "tope_km": 3.5,
+   "tope_km": 7.0,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -30.4812,
+   "lon": -64.278,
+   "max_dbz": 48,
+   "tope_km": 7.0,
    "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
+   "nivel": null
   }
  ],
  "localidades": {
-  "Villa Candelaria Norte": {
+  "Guanaco Muerto": {
    "nivel": "granizo probable",
-   "km": 6.3,
+   "km": 3.8,
    "max_dbz": 55,
-   "tope_km": 10.6,
-   "visto": "2026-12-18 16:24"
+   "tope_km": 12.3,
+   "visto": "2026-12-18 16:43"
+  },
+  "La Batea": {
+   "nivel": "granizo probable",
+   "km": 9.9,
+   "max_dbz": 58,
+   "tope_km": 12.9,
+   "visto": "2026-12-18 16:43"
   }
  }
 }
