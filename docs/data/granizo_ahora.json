@@ -1,10 +1,10 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 15:15",
+ "consultado": "2026-12-18 15:26",
  "radares": {
   "RMA16": "2026-12-18 15:03",
-  "RMA1": "2026-12-18 15:02",
-  "RMA17": "2026-12-18 15:05"
+  "RMA17": "2026-12-18 15:13",
+  "RMA1": "2026-12-18 15:11"
  },
  "nucleos": [
   {
@@ -16,69 +16,62 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.5378,
-   "lon": -64.3302,
+   "lat": -33.8802,
+   "lon": -62.5274,
    "max_dbz": 56,
-   "tope_km": 7.0,
+   "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.016,
-   "lon": -64.3533,
-   "max_dbz": 53,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.1165,
-   "lon": -64.0951,
-   "max_dbz": 53,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -29.7505,
-   "lon": -63.342,
+   "lat": -34.0677,
+   "lon": -62.7693,
    "max_dbz": 52,
-   "tope_km": 9.4,
+   "tope_km": 4.7,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -30.1439,
+   "lon": -63.9875,
+   "max_dbz": 52,
+   "tope_km": 12.3,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -29.9428,
+   "lat": -30.0069,
+   "lon": -64.0521,
+   "max_dbz": 52,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.08,
+   "lon": -63.9983,
+   "max_dbz": 51,
+   "tope_km": 12.3,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.1074,
    "lon": -64.1704,
-   "max_dbz": 52,
-   "tope_km": 11.7,
+   "max_dbz": 51,
+   "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.016,
-   "lon": -64.1381,
+   "lat": -30.0434,
+   "lon": -63.8799,
    "max_dbz": 49,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.2534,
-   "lon": -63.9552,
-   "max_dbz": 48,
    "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {
-  "Elena": {
-   "nivel": "posible granizo",
-   "km": 7.0,
-   "max_dbz": 56,
-   "tope_km": 7.0,
-   "visto": "2026-12-18 15:05"
-  }
- }
+ "localidades": {}
 }
