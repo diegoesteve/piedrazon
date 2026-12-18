@@ -1,162 +1,204 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 07:45",
+ "consultado": "2026-12-18 08:01",
  "radares": {
-  "RMA17": "2026-12-18 07:33",
-  "RMA1": "2026-12-18 07:36",
-  "AR7": "2026-12-18 07:30",
-  "RMA15": "2026-12-18 07:28",
-  "RMA6": "2026-12-18 07:14"
+  "RMA17": "2026-12-18 07:50",
+  "RMA1": "2026-12-18 07:45",
+  "RMA15": "2026-12-18 07:45",
+  "AR7": "2026-12-18 07:40",
+  "RMA19": "2026-12-18 07:50"
  },
  "nucleos": [
   {
-   "lat": -30.9354,
-   "lon": -64.9514,
-   "max_dbz": 64,
+   "lat": -31.396,
+   "lon": -65.2677,
+   "max_dbz": 63,
    "tope_km": 12.3,
-   "radar": "RMA15",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -31.414,
-   "lon": -65.3215,
-   "max_dbz": 62,
-   "tope_km": 8.8,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.87,
-   "lon": -60.4615,
+   "lat": -32.0006,
+   "lon": -65.0007,
    "max_dbz": 58,
-   "tope_km": 15.0,
-   "radar": "AR7",
-   "nivel": "granizo probable"
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
   },
   {
-   "lat": -30.9714,
-   "lon": -64.2995,
-   "max_dbz": 57,
+   "lat": -30.9442,
+   "lon": -64.8267,
+   "max_dbz": 58,
    "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": "posible granizo"
   },
   {
-   "lat": -31.45,
-   "lon": -64.5039,
+   "lat": -32.1284,
+   "lon": -64.9677,
+   "max_dbz": 57,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.8627,
+   "lon": -65.0526,
    "max_dbz": 55,
-   "tope_km": 5.9,
+   "tope_km": 6.4,
    "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -31.423,
+   "lon": -65.4829,
+   "max_dbz": 54,
+   "tope_km": 11.1,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.9714,
+   "lon": -64.2565,
+   "max_dbz": 53,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -32.9254,
+   "lon": -68.8078,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "radar": "RMA19",
    "nivel": null,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -38.0835,
-   "lon": -56.1701,
-   "max_dbz": 55,
-   "tope_km": 4.7,
-   "radar": "RMA6",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -32.1192,
-   "lon": -64.9677,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "radar": "RMA17",
+   "lat": -30.8372,
+   "lon": -64.9938,
+   "max_dbz": 49,
+   "tope_km": 7.6,
+   "radar": "RMA15",
    "nivel": null
   },
   {
-   "lat": -30.9337,
-   "lon": -60.4291,
-   "max_dbz": 53,
+   "lat": -30.9064,
+   "lon": -60.3318,
+   "max_dbz": 49,
    "tope_km": 15.0,
    "radar": "AR7",
    "nivel": null
   },
   {
-   "lat": -31.3536,
-   "lon": -65.787,
-   "max_dbz": 53,
-   "tope_km": 10.0,
-   "radar": "RMA15",
-   "nivel": null
-  },
-  {
-   "lat": -31.4237,
-   "lon": -59.8127,
-   "max_dbz": 52,
-   "tope_km": 12.6,
+   "lat": -30.8335,
+   "lon": -60.3318,
+   "max_dbz": 49,
+   "tope_km": 15.0,
    "radar": "AR7",
    "nivel": null
   },
   {
-   "lat": -32.0006,
-   "lon": -64.9897,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -31.3891,
-   "lon": -65.7235,
-   "max_dbz": 50,
-   "tope_km": 10.6,
-   "radar": "RMA15",
-   "nivel": null
+   "lat": -32.5,
+   "lon": -68.8737,
+   "max_dbz": 48,
+   "tope_km": 5.3,
+   "radar": "RMA19",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "localidades": {
-  "Ascochinga": {
+  "Alto Resbaloso - El Barrial": {
    "nivel": "posible granizo",
-   "km": 2.8,
-   "max_dbz": 57,
+   "km": 7.6,
+   "max_dbz": 58,
    "tope_km": 8.2,
-   "visto": "2026-12-18 07:36"
+   "visto": "2026-12-18 07:50"
   },
-  "La Granja": {
+  "Bañado de Soto": {
    "nivel": "posible granizo",
-   "km": 5.1,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "visto": "2026-12-18 07:36"
+   "km": 7.5,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-18 07:45"
   },
-  "La Pampa": {
+  "El Pueblito (dpto. San Javier, Córdoba)": {
    "nivel": "posible granizo",
-   "km": 3.9,
+   "km": 8.4,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:50"
+  },
+  "El Valle": {
+   "nivel": "posible granizo",
+   "km": 8.6,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:50"
+  },
+  "La Población": {
+   "nivel": "posible granizo",
+   "km": 7.8,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:50"
+  },
+  "La Travesía": {
+   "nivel": "posible granizo",
+   "km": 7.3,
    "max_dbz": 57,
    "tope_km": 8.2,
-   "visto": "2026-12-18 07:36"
+   "visto": "2026-12-18 07:50"
+  },
+  "Las Cañadas": {
+   "nivel": "posible granizo",
+   "km": 9.4,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:45"
+  },
+  "Las Chacras (Córdoba)": {
+   "nivel": "posible granizo",
+   "km": 6.9,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:50"
   },
   "Las Palmas (Córdoba)": {
    "nivel": "granizo probable",
-   "km": 5.0,
-   "max_dbz": 62,
-   "tope_km": 8.8,
-   "visto": "2026-12-18 07:36"
+   "km": 2.9,
+   "max_dbz": 63,
+   "tope_km": 12.3,
+   "visto": "2026-12-18 07:45"
   },
-  "Villa de Pocho": {
-   "nivel": "granizo probable",
-   "km": 9.3,
-   "max_dbz": 62,
-   "tope_km": 8.8,
-   "visto": "2026-12-18 07:36"
+  "Luyaba": {
+   "nivel": "posible granizo",
+   "km": 8.9,
+   "max_dbz": 57,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:50"
+  },
+  "San Javier y Yacanto": {
+   "nivel": "posible granizo",
+   "km": 4.0,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:50"
   },
   "Villa de Soto": {
-   "nivel": "granizo probable",
-   "km": 9.5,
-   "max_dbz": 64,
-   "tope_km": 12.3,
-   "visto": "2026-12-18 07:28"
+   "nivel": "posible granizo",
+   "km": 6.5,
+   "max_dbz": 55,
+   "tope_km": 6.4,
+   "visto": "2026-12-18 07:45"
   },
-  "Naré": {
-   "nivel": "granizo probable",
-   "km": 8.8,
+  "Villa de las Rosas": {
+   "nivel": "posible granizo",
+   "km": 7.5,
    "max_dbz": 58,
-   "tope_km": 15.0,
-   "visto": "2026-12-18 07:30"
+   "tope_km": 8.2,
+   "visto": "2026-12-18 07:50"
   }
  }
 }
