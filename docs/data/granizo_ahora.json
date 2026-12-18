@@ -1,58 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 09:15",
+ "consultado": "2026-12-18 09:30",
  "radares": {
-  "RMA17": "2026-12-18 09:03",
-  "RMA1": "2026-12-18 08:58"
+  "RMA1": "2026-12-18 09:17",
+  "RMA17": "2026-12-18 09:03"
  },
  "nucleos": [
   {
-   "lat": -31.1613,
-   "lon": -64.8482,
-   "max_dbz": 64,
-   "tope_km": 12.9,
+   "lat": -31.1433,
+   "lon": -64.6976,
+   "max_dbz": 62,
+   "tope_km": 7.6,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.8445,
-   "lon": -64.6868,
-   "max_dbz": 60,
-   "tope_km": 8.2,
+   "lat": -30.8355,
+   "lon": -64.5147,
+   "max_dbz": 61,
+   "tope_km": 9.4,
    "radar": "RMA1",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -31.414,
+   "lon": -65.3215,
+   "max_dbz": 59,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -30.9442,
+   "lon": -64.988,
+   "max_dbz": 59,
+   "tope_km": null,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
   },
   {
    "lat": -31.0076,
-   "lon": -64.7083,
-   "max_dbz": 59,
-   "tope_km": 10.6,
+   "lon": -64.5147,
+   "max_dbz": 57,
+   "tope_km": 5.3,
    "radar": "RMA1",
-   "nivel": "granizo probable"
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -31.387,
-   "lon": -65.4614,
-   "max_dbz": 58,
-   "tope_km": 7.6,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.9261,
-   "lon": -65.0956,
+   "lat": -31.1342,
+   "lon": -64.5147,
    "max_dbz": 56,
-   "tope_km": 6.4,
+   "tope_km": 5.3,
    "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.8989,
-   "lon": -64.7298,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -32.0736,
@@ -63,67 +65,56 @@
    "nivel": null
   },
   {
-   "lat": -31.0076,
-   "lon": -65.0203,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -31.2787,
-   "lon": -64.7083,
+   "lat": -30.7266,
+   "lon": -64.4824,
    "max_dbz": 51,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.908,
-   "lon": -64.2242,
-   "max_dbz": 50,
-   "tope_km": 4.7,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -31.414,
-   "lon": -65.3861,
-   "max_dbz": 49,
-   "tope_km": 7.6,
+   "tope_km": 6.4,
    "radar": "RMA1",
    "nivel": null
   }
  ],
  "localidades": {
-  "Chancani": {
-   "nivel": "posible granizo",
-   "km": 3.1,
-   "max_dbz": 58,
-   "tope_km": 7.6,
-   "visto": "2026-12-18 08:58"
-  },
-  "La Higuera": {
-   "nivel": "posible granizo",
-   "km": 10.0,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "visto": "2026-12-18 08:58"
-  },
-  "Las Cañadas": {
+  "Capilla del Monte": {
    "nivel": "granizo probable",
-   "km": 6.5,
+   "km": 1.8,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "visto": "2026-12-18 09:17"
+  },
+  "Charbonier": {
+   "nivel": "granizo probable",
+   "km": 9.5,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "visto": "2026-12-18 09:17"
+  },
+  "Las Palmas": {
+   "nivel": "posible granizo",
+   "km": 4.5,
    "max_dbz": 59,
-   "tope_km": 10.6,
-   "visto": "2026-12-18 08:58"
+   "tope_km": 8.8,
+   "visto": "2026-12-18 09:17"
   },
-  "San Marcos Sierra": {
+  "San Esteban": {
    "nivel": "granizo probable",
-   "km": 9.2,
-   "max_dbz": 60,
-   "tope_km": 8.2,
-   "visto": "2026-12-18 08:58"
+   "km": 9.7,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "visto": "2026-12-18 09:17"
+  },
+  "Villa de Pocho": {
+   "nivel": "posible granizo",
+   "km": 7.5,
+   "max_dbz": 59,
+   "tope_km": 8.8,
+   "visto": "2026-12-18 09:17"
+  },
+  "Villa de Soto": {
+   "nivel": "posible granizo",
+   "km": 8.6,
+   "max_dbz": 59,
+   "tope_km": null,
+   "visto": "2026-12-18 09:17"
   }
  }
 }
