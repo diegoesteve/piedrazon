@@ -1,53 +1,35 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 16:16",
+ "consultado": "2026-12-18 16:30",
  "radares": {
-  "RMA16": "2026-12-18 16:01",
-  "RMA17": "2026-12-18 15:38",
-  "RMA1": "2026-12-18 15:57"
+  "RMA16": "2026-12-18 16:17",
+  "RMA1": "2026-12-18 16:15"
  },
  "nucleos": [
   {
-   "lat": -29.7688,
-   "lon": -63.6648,
+   "lat": -32.9138,
+   "lon": -65.8614,
    "max_dbz": 59,
-   "tope_km": 10.6,
+   "tope_km": 6.4,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -29.7505,
+   "lon": -63.4066,
+   "max_dbz": 55,
+   "tope_km": 11.7,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.2626,
-   "lon": -63.5895,
-   "max_dbz": 54,
-   "tope_km": 10.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -32.3561,
-   "lon": -64.6709,
-   "max_dbz": 49,
-   "tope_km": 5.9,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -29.8696,
-   "lon": -63.5357,
-   "max_dbz": 49,
-   "tope_km": 10.6,
+   "lat": -30.6358,
+   "lon": -63.7293,
+   "max_dbz": 48,
+   "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {
-  "Los Hoyos": {
-   "nivel": "granizo probable",
-   "km": 4.1,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "visto": "2026-12-18 15:57"
-  }
- }
+ "localidades": {}
 }
