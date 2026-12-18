@@ -1,126 +1,135 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 05:45",
+ "consultado": "2026-12-18 06:00",
  "radares": {
-  "RMA16": "2026-12-18 05:30",
-  "RMA17": "2026-12-18 05:31",
-  "RMA1": "2026-12-18 05:29"
+  "RMA16": "2026-12-18 05:46",
+  "RMA1": "2026-12-18 05:47",
+  "RMA17": "2026-12-18 05:47"
  },
  "nucleos": [
   {
-   "lat": -33.2129,
-   "lon": -65.0884,
-   "max_dbz": 61,
-   "tope_km": 1.8,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
-  },
-  {
-   "lat": -31.3689,
-   "lon": -62.4491,
-   "max_dbz": 58,
-   "tope_km": 8.8,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -31.7379,
-   "lon": -65.1924,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.7266,
-   "lon": -62.5029,
-   "max_dbz": 55,
+   "lat": -31.396,
+   "lon": -62.277,
+   "max_dbz": 60,
    "tope_km": 12.9,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.1192,
-   "lon": -64.9897,
+   "lat": -30.7085,
+   "lon": -64.4071,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -31.7289,
+   "lon": -64.9773,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -31.7075,
+   "lon": -65.0332,
    "max_dbz": 54,
-   "tope_km": 6.4,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -31.7537,
+   "lon": -65.0776,
+   "max_dbz": 53,
+   "tope_km": 12.9,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -30.6903,
-   "lon": -64.6115,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.7629,
-   "lon": -64.6007,
+   "lat": -30.772,
+   "lon": -62.4706,
    "max_dbz": 52,
-   "tope_km": 6.4,
+   "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -31.1794,
-   "lon": -63.3313,
-   "max_dbz": 50,
+   "lat": -30.6721,
+   "lon": -62.277,
+   "max_dbz": 51,
+   "tope_km": 11.1,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.9372,
+   "lon": -64.735,
+   "max_dbz": 49,
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -30.7811,
+   "lon": -62.632,
+   "max_dbz": 49,
    "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
    "lat": -30.7629,
-   "lon": -64.5039,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.7811,
-   "lon": -62.5997,
-   "max_dbz": 50,
-   "tope_km": 5.9,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.8729,
-   "lon": -64.6798,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -30.7266,
-   "lon": -62.7718,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -31.5761,
-   "lon": -62.6105,
-   "max_dbz": 47,
-   "tope_km": 10.0,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -31.657,
-   "lon": -62.589,
-   "max_dbz": 47,
-   "tope_km": 10.0,
+   "lon": -62.2447,
+   "max_dbz": 48,
+   "tope_km": 7.6,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Arroyo de los Patos": {
+   "nivel": "posible granizo",
+   "km": 4.5,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 05:47"
+  },
+  "Devoto": {
+   "nivel": "granizo probable",
+   "km": 2.8,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "visto": "2026-12-18 05:47"
+  },
+  "Mina Clavero": {
+   "nivel": "posible granizo",
+   "km": 8.4,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 05:47"
+  },
+  "Nono": {
+   "nivel": "posible granizo",
+   "km": 9.0,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 05:47"
+  },
+  "San Lorenzo": {
+   "nivel": "posible granizo",
+   "km": 8.3,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 05:47"
+  },
+  "Villa Cura Brochero": {
+   "nivel": "posible granizo",
+   "km": 4.2,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "visto": "2026-12-18 05:47"
+  }
+ }
 }
