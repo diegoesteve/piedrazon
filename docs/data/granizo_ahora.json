@@ -1,81 +1,85 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 10:15",
+ "consultado": "2026-12-18 10:30",
  "radares": {
-  "RMA1": "2026-12-18 10:02"
+  "RMA1": "2026-12-18 10:20",
+  "RMA17": "2026-12-18 10:17"
  },
  "nucleos": [
   {
-   "lat": -30.7811,
-   "lon": -64.1704,
-   "max_dbz": 55,
+   "lat": -31.2065,
+   "lon": -64.6545,
+   "max_dbz": 63,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.7085,
+   "lon": -63.9445,
+   "max_dbz": 58,
    "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.8355,
-   "lon": -64.4716,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.5904,
-   "lon": -64.2887,
-   "max_dbz": 52,
-   "tope_km": 4.7,
+   "lat": -31.4591,
+   "lon": -65.1709,
+   "max_dbz": 55,
+   "tope_km": 5.9,
    "radar": "RMA1",
    "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -30.6812,
-   "lon": -64.5254,
+   "lat": -32.0554,
+   "lon": -64.9897,
    "max_dbz": 52,
-   "tope_km": 7.6,
-   "radar": "RMA1",
+   "tope_km": 6.4,
+   "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -30.8899,
-   "lon": -64.5147,
+   "lat": -30.6449,
+   "lon": -64.3425,
    "max_dbz": 51,
-   "tope_km": 8.2,
+   "tope_km": 9.4,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -31.2336,
-   "lon": -64.8589,
+   "lat": -30.7085,
+   "lon": -64.321,
+   "max_dbz": 50,
+   "tope_km": 9.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -31.432,
+   "lon": -65.2677,
    "max_dbz": 49,
-   "tope_km": 10.0,
+   "tope_km": 5.3,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.2426,
+   "lon": -65.0418,
+   "max_dbz": 48,
+   "tope_km": 10.6,
    "radar": "RMA1",
    "nivel": null
   }
  ],
  "localidades": {
-  "Cañada de Río Pinto": {
+  "Cosquín": {
    "nivel": "granizo probable",
-   "km": 9.1,
-   "max_dbz": 55,
-   "tope_km": 10.0,
-   "visto": "2026-12-18 10:02"
-  },
-  "Sarmiento": {
-   "nivel": "granizo probable",
-   "km": 4.9,
-   "max_dbz": 55,
-   "tope_km": 10.0,
-   "visto": "2026-12-18 10:02"
-  },
-  "Villa Gutiérrez": {
-   "nivel": "granizo probable",
-   "km": 9.7,
-   "max_dbz": 55,
-   "tope_km": 10.0,
-   "visto": "2026-12-18 10:02"
+   "km": 5.3,
+   "max_dbz": 63,
+   "tope_km": 10.6,
+   "visto": "2026-12-18 10:20"
   }
  }
 }
