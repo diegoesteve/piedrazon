@@ -1,35 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 16:30",
+ "consultado": "2026-12-18 16:45",
  "radares": {
-  "RMA16": "2026-12-18 16:17",
-  "RMA1": "2026-12-18 16:15"
+  "RMA16": "2026-12-18 16:33",
+  "RMA1": "2026-12-18 16:24"
  },
  "nucleos": [
   {
-   "lat": -32.9138,
-   "lon": -65.8614,
-   "max_dbz": 59,
-   "tope_km": 6.4,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -29.7505,
-   "lon": -63.4066,
+   "lat": -29.7688,
+   "lon": -63.3313,
    "max_dbz": 55,
-   "tope_km": 11.7,
+   "tope_km": 10.6,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.6358,
-   "lon": -63.7293,
-   "max_dbz": 48,
+   "lat": -29.7046,
+   "lon": -63.299,
+   "max_dbz": 54,
+   "tope_km": 10.6,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.5631,
+   "lon": -64.321,
+   "max_dbz": 51,
    "tope_km": 8.2,
    "radar": "RMA1",
    "nivel": null
+  },
+  {
+   "lat": -30.654,
+   "lon": -63.6002,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.4266,
+   "lon": -64.1381,
+   "max_dbz": 49,
+   "tope_km": 3.5,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (3.5 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Villa Candelaria Norte": {
+   "nivel": "granizo probable",
+   "km": 6.3,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "visto": "2026-12-18 16:24"
+  }
+ }
 }
