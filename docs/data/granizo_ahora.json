@@ -1,75 +1,108 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 05:15",
+ "consultado": "2026-12-19 05:30",
  "radares": {
-  "RMA16": "2026-12-19 04:58",
-  "RMA17": "2026-12-19 05:07"
+  "RMA17": "2026-12-19 05:15",
+  "RMA16": "2026-12-19 05:15"
  },
  "nucleos": [
   {
    "lat": -34.6661,
-   "lon": -64.0173,
-   "max_dbz": 66,
-   "tope_km": 15.2,
+   "lon": -63.8737,
+   "max_dbz": 67,
+   "tope_km": 17.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.6101,
-   "lon": -63.9894,
+   "lat": -34.959,
+   "lon": -63.7964,
    "max_dbz": 58,
-   "tope_km": 13.5,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.9856,
-   "lon": -63.9179,
-   "max_dbz": 56,
-   "tope_km": 14.7,
+   "tope_km": 11.7,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -35.1007,
-   "lon": -64.2602,
-   "max_dbz": 51,
+   "lat": -34.548,
+   "lon": -64.0004,
+   "max_dbz": 57,
    "tope_km": null,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -34.9325,
-   "lon": -63.9841,
-   "max_dbz": 50,
-   "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -34.9462,
-   "lon": -63.8245,
-   "max_dbz": 50,
-   "tope_km": 8.2,
    "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -33.18,
+   "lon": -63.2859,
+   "max_dbz": 52,
+   "tope_km": 1.2,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (1.2 km)"
+  },
+  {
+   "lat": -35.1096,
+   "lon": -63.7964,
+   "max_dbz": 51,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -35.1803,
+   "lon": -63.697,
+   "max_dbz": 51,
+   "tope_km": 10.6,
+   "radar": "RMA16",
    "nivel": null
   },
   {
    "lat": -35.1361,
-   "lon": -63.8185,
-   "max_dbz": 49,
-   "tope_km": 12.3,
+   "lon": -64.0614,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -35.1891,
+   "lon": -64.1829,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -35.0697,
+   "lon": -63.6816,
+   "max_dbz": 48,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -35.0565,
+   "lon": -64.0062,
+   "max_dbz": 48,
+   "tope_km": 7.6,
    "radar": "RMA16",
    "nivel": null
   },
   {
    "lat": -35.0742,
-   "lon": -63.7743,
-   "max_dbz": 49,
-   "tope_km": 12.3,
+   "lon": -64.1719,
+   "max_dbz": 48,
+   "tope_km": 7.6,
    "radar": "RMA16",
    "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Jovita": {
+   "nivel": "posible granizo",
+   "km": 6.3,
+   "max_dbz": 57,
+   "tope_km": null,
+   "visto": "2026-12-19 05:15"
+  }
+ }
 }
