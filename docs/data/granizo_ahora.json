@@ -1,94 +1,119 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 04:00",
+ "consultado": "2026-12-19 04:15",
  "radares": {
-  "RMA17": "2026-12-19 03:45",
-  "RMA16": "2026-12-19 03:45"
+  "RMA16": "2026-12-19 04:01",
+  "RMA17": "2026-12-19 04:02"
  },
  "nucleos": [
   {
-   "lat": -34.826,
-   "lon": -64.7571,
-   "max_dbz": 65,
-   "tope_km": null,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.18,
-   "lon": -63.2859,
-   "max_dbz": 60,
-   "tope_km": 1.2,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (1.2 km)"
-  },
-  {
-   "lat": -34.7461,
-   "lon": -65.0442,
-   "max_dbz": 59,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.7639,
-   "lon": -64.9227,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -35.1753,
-   "lon": -64.4071,
-   "max_dbz": 56,
-   "tope_km": 17.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.9157,
-   "lon": -64.481,
-   "max_dbz": 53,
-   "tope_km": 2.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (2.3 km)"
-  },
-  {
-   "lat": -35.1449,
-   "lon": -64.2712,
-   "max_dbz": 52,
-   "tope_km": 11.1,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.2791,
-   "lon": -62.6154,
-   "max_dbz": 51,
+   "lat": -33.3241,
+   "lon": -62.7363,
+   "max_dbz": 66,
    "tope_km": 2.9,
    "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (2.9 km)"
   },
   {
-   "lat": -35.1361,
-   "lon": -64.4479,
-   "max_dbz": 51,
-   "tope_km": 15.8,
+   "lat": -34.7461,
+   "lon": -64.7902,
+   "max_dbz": 65,
+   "tope_km": null,
    "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.9147,
+   "lon": -64.3706,
+   "max_dbz": 60,
+   "tope_km": null,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.9996,
+   "lon": -63.7586,
+   "max_dbz": 56,
+   "tope_km": 1.2,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (1.2 km)"
+  },
+  {
+   "lat": -35.0961,
+   "lon": -64.2972,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.849,
+   "lon": -64.594,
+   "max_dbz": 56,
+   "tope_km": 11.1,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.9991,
+   "lon": -64.4181,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.7372,
+   "lon": -64.9117,
+   "max_dbz": 53,
+   "tope_km": 5.3,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -33.2071,
+   "lon": -63.2859,
+   "max_dbz": 53,
+   "tope_km": 1.2,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (1.2 km)"
+  },
+  {
+   "lat": -34.902,
+   "lon": -64.506,
+   "max_dbz": 51,
+   "tope_km": 11.1,
+   "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.959,
-   "lon": -64.9227,
-   "max_dbz": 48,
-   "tope_km": 6.4,
-   "radar": "RMA16",
-   "nivel": null
+   "lat": -33.5398,
+   "lon": -62.9781,
+   "max_dbz": 50,
+   "tope_km": 1.2,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (1.2 km)"
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Huinca Renancó": {
+   "nivel": "granizo probable",
+   "km": 8.6,
+   "max_dbz": 60,
+   "tope_km": null,
+   "visto": "2026-12-19 04:01"
+  },
+  "Villa Huidobro": {
+   "nivel": "granizo probable",
+   "km": 1.5,
+   "max_dbz": 56,
+   "tope_km": 11.1,
+   "visto": "2026-12-19 04:02"
+  }
+ }
 }
