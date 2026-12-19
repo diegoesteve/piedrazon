@@ -1,72 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 06:01",
+ "consultado": "2026-12-19 06:15",
  "radares": {
-  "RMA5": "2026-12-19 05:22",
-  "RMA16": "2026-12-19 05:47",
-  "RMA17": "2026-12-19 05:48",
-  "RMA15": "2026-12-19 05:51",
-  "RMA4": "2026-12-19 05:46",
-  "AR7": "2026-12-19 05:40",
-  "RMA11": "2026-12-19 05:53"
+  "RMA4": "2026-12-19 06:04",
+  "RMA16": "2026-12-19 06:04",
+  "AR7": "2026-12-19 06:00",
+  "RMA17": "2026-12-19 06:04",
+  "RMA15": "2026-12-19 06:00",
+  "RMA11": "2026-12-19 05:53",
+  "RMA19": "2026-12-19 06:05"
  },
  "nucleos": [
   {
-   "lat": -34.6928,
-   "lon": -63.7302,
-   "max_dbz": 64,
-   "tope_km": 14.1,
+   "lat": -34.6394,
+   "lon": -63.5866,
+   "max_dbz": 63,
+   "tope_km": 14.7,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.5037,
-   "lon": -63.6596,
-   "max_dbz": 57,
-   "tope_km": 11.1,
-   "radar": "RMA17",
+   "lat": -34.5237,
+   "lon": -63.6308,
+   "max_dbz": 63,
+   "tope_km": 8.2,
+   "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -25.6061,
-   "lon": -60.2573,
-   "max_dbz": 57,
-   "tope_km": 14.7,
-   "radar": "RMA4",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.1205,
+   "lat": -30.1295,
    "lon": -67.257,
-   "max_dbz": 56,
+   "max_dbz": 61,
    "tope_km": 2.3,
    "radar": "RMA15",
    "nivel": null,
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -35.1626,
-   "lon": -63.7743,
-   "max_dbz": 55,
+   "lat": -33.6358,
+   "lon": -67.9294,
+   "max_dbz": 61,
    "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.9856,
-   "lon": -63.5203,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "radar": "RMA16",
+   "radar": "RMA19",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.4149,
-   "lon": -63.8245,
-   "max_dbz": 55,
-   "tope_km": 7.6,
+   "lat": -34.5037,
+   "lon": -63.5387,
+   "max_dbz": 59,
+   "tope_km": 12.3,
    "radar": "RMA17",
-   "nivel": "posible granizo"
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.2553,
+   "lon": -66.5379,
+   "max_dbz": 56,
+   "tope_km": 1.2,
+   "radar": "RMA15",
+   "nivel": null,
+   "descartado": "tope bajo (1.2 km)"
+  },
+  {
+   "lat": -25.5419,
+   "lon": -59.752,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "radar": "RMA4",
+   "nivel": null
   },
   {
    "lat": -26.9328,
@@ -78,71 +79,55 @@
    "descartado": "tope bajo (1.8 km)"
   },
   {
-   "lat": -25.4777,
-   "lon": -59.3705,
-   "max_dbz": 53,
+   "lat": -35.2068,
+   "lon": -63.7854,
+   "max_dbz": 52,
+   "tope_km": 8.8,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -34.9147,
+   "lon": -63.3547,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -32.3457,
+   "lon": -67.2926,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "radar": "RMA19",
+   "nivel": null
+  },
+  {
+   "lat": -25.4227,
+   "lon": -59.6592,
+   "max_dbz": 50,
    "tope_km": 13.5,
    "radar": "RMA4",
    "nivel": null
   },
   {
-   "lat": -34.5658,
-   "lon": -63.6047,
-   "max_dbz": 52,
-   "tope_km": 9.4,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -25.5236,
-   "lon": -59.8551,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -34.7194,
-   "lon": -63.8516,
+   "lat": -34.8171,
+   "lon": -63.3878,
    "max_dbz": 50,
-   "tope_km": 8.2,
+   "tope_km": 11.1,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -34.9768,
-   "lon": -63.7191,
+   "lat": -35.0653,
+   "lon": -63.6639,
    "max_dbz": 50,
-   "tope_km": 8.2,
+   "tope_km": 8.8,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -25.5236,
-   "lon": -59.0302,
-   "max_dbz": 50,
-   "tope_km": 12.9,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -25.5877,
-   "lon": -59.8757,
-   "max_dbz": 50,
-   "tope_km": 11.1,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -25.6702,
-   "lon": -59.6592,
-   "max_dbz": 50,
-   "tope_km": 10.0,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -29.7713,
+   "lat": -29.762,
    "lon": -60.9482,
    "max_dbz": 50,
    "tope_km": 7.8,
@@ -150,99 +135,44 @@
    "nivel": null
   },
   {
-   "lat": -25.5602,
-   "lon": -58.8446,
+   "lat": -34.9945,
+   "lon": -63.4541,
    "max_dbz": 49,
-   "tope_km": 10.0,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -25.4318,
-   "lon": -59.1849,
-   "max_dbz": 49,
-   "tope_km": 17.0,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -25.496,
-   "lon": -59.2158,
-   "max_dbz": 49,
-   "tope_km": 17.0,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -25.496,
-   "lon": -59.7829,
-   "max_dbz": 49,
-   "tope_km": 11.1,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -25.6427,
-   "lon": -60.1438,
-   "max_dbz": 48,
    "tope_km": 8.8,
-   "radar": "RMA4",
+   "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -25.4685,
-   "lon": -59.6901,
+   "lat": -30.0838,
+   "lon": -60.8833,
    "max_dbz": 48,
-   "tope_km": 11.1,
-   "radar": "RMA4",
+   "tope_km": 6.0,
+   "radar": "AR7",
    "nivel": null
   },
   {
-   "lat": -25.7526,
-   "lon": -59.7108,
-   "max_dbz": 48,
-   "tope_km": 10.0,
-   "radar": "RMA4",
-   "nivel": null
-  },
-  {
-   "lat": -34.5658,
-   "lon": -63.7146,
+   "lat": -25.6793,
+   "lon": -60.1645,
    "max_dbz": 47,
-   "tope_km": 9.4,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -25.7343,
-   "lon": -59.4839,
-   "max_dbz": 47,
-   "tope_km": 11.1,
+   "tope_km": 13.5,
    "radar": "RMA4",
    "nivel": null
   }
  ],
  "localidades": {
-  "Villa Río Bermejito": {
-   "nivel": "granizo probable",
-   "km": 3.6,
-   "max_dbz": 57,
-   "tope_km": 14.7,
-   "visto": "2026-12-19 05:46"
-  },
   "San Joaquín": {
    "nivel": "granizo probable",
-   "km": 4.6,
-   "max_dbz": 57,
-   "tope_km": 11.1,
-   "visto": "2026-12-19 05:48"
-  },
-  "Bernardo Larroude": {
-   "nivel": "granizo probable",
    "km": 7.3,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "visto": "2026-12-19 05:47"
+   "max_dbz": 63,
+   "tope_km": 8.2,
+   "visto": "2026-12-19 06:04"
+  },
+  "Serrano": {
+   "nivel": "granizo probable",
+   "km": 3.7,
+   "max_dbz": 59,
+   "tope_km": 12.3,
+   "visto": "2026-12-19 06:04"
   }
  }
 }
