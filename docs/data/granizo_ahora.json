@@ -1,44 +1,92 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 19:15",
+ "consultado": "2026-12-20 19:30",
  "radares": {
-  "RMA1": "2026-12-20 18:45",
-  "RMA16": "2026-12-20 18:54",
-  "RMA17": "2026-12-20 18:59"
+  "RMA17": "2026-12-20 19:16",
+  "RMA16": "2026-12-20 19:18"
  },
  "nucleos": [
   {
-   "lat": -33.2219,
-   "lon": -64.7129,
-   "max_dbz": 59,
-   "tope_km": 8.2,
+   "lat": -33.592,
+   "lon": -65.7289,
+   "max_dbz": 69,
+   "tope_km": 13.5,
    "radar": "RMA16",
-   "nivel": "posible granizo"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -34.1665,
-   "lon": -65.6405,
+   "lat": -34.1934,
+   "lon": -65.3755,
+   "max_dbz": 64,
+   "tope_km": 13.5,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.6295,
+   "lon": -65.7921,
+   "max_dbz": 63,
+   "tope_km": 14.1,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.1218,
+   "lon": -65.5301,
+   "max_dbz": 60,
+   "tope_km": 11.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.4078,
+   "lon": -65.1105,
+   "max_dbz": 56,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.4167,
+   "lon": -64.978,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.2103,
+   "lon": -65.4514,
+   "max_dbz": 54,
+   "tope_km": 13.5,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.586,
+   "lon": -64.9559,
    "max_dbz": 53,
-   "tope_km": 8.2,
+   "tope_km": 7.0,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -33.2166,
-   "lon": -64.7729,
+   "lat": -33.754,
+   "lon": -65.7841,
    "max_dbz": 50,
-   "tope_km": 8.2,
-   "radar": "RMA1",
-   "nivel": null
+   "tope_km": 2.9,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (2.9 km)"
   }
  ],
  "localidades": {
-  "La Carolina El Potosí": {
-   "nivel": "posible granizo",
-   "km": 3.9,
-   "max_dbz": 59,
-   "tope_km": 8.2,
-   "visto": "2026-12-20 18:54"
+  "Villa Valeria": {
+   "nivel": "granizo probable",
+   "km": 10.0,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "visto": "2026-12-20 19:18"
   }
  }
 }
