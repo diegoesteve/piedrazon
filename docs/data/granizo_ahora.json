@@ -1,64 +1,75 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 20:45",
+ "consultado": "2026-12-19 21:00",
  "radares": {
-  "RMA16": "2026-12-19 20:31",
-  "RMA17": "2026-12-19 20:30",
-  "RMA1": "2026-12-19 20:24"
+  "RMA17": "2026-12-19 20:47",
+  "RMA16": "2026-12-19 20:47",
+  "RMA1": "2026-12-19 20:34"
  },
  "nucleos": [
   {
-   "lat": -32.3035,
-   "lon": -65.6516,
-   "max_dbz": 59,
-   "tope_km": 8.8,
-   "radar": "RMA16",
+   "lat": -31.8361,
+   "lon": -64.8908,
+   "max_dbz": 58,
+   "tope_km": 9.4,
+   "radar": "RMA17",
    "nivel": "posible granizo"
   },
   {
-   "lat": -32.6557,
+   "lat": -32.1739,
    "lon": -64.9127,
-   "max_dbz": 56,
-   "tope_km": 5.9,
+   "max_dbz": 58,
+   "tope_km": 7.6,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "nivel": "posible granizo"
   },
   {
-   "lat": -32.556,
-   "lon": -64.8908,
-   "max_dbz": 52,
-   "tope_km": 5.9,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.0736,
-   "lon": -64.9787,
-   "max_dbz": 50,
-   "tope_km": 8.2,
+   "lat": -31.9184,
+   "lon": -64.9347,
+   "max_dbz": 54,
+   "tope_km": 8.8,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -32.7735,
-   "lon": -64.9018,
-   "max_dbz": 50,
-   "tope_km": 5.3,
+   "lat": -32.0919,
+   "lon": -64.9237,
+   "max_dbz": 51,
+   "tope_km": 7.6,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
+   "nivel": null
   },
   {
-   "lat": -32.4924,
-   "lon": -64.8798,
+   "lat": -32.3106,
+   "lon": -64.9018,
    "max_dbz": 49,
-   "tope_km": 5.9,
+   "tope_km": 8.8,
    "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "nivel": null
+  },
+  {
+   "lat": -32.293,
+   "lon": -65.5582,
+   "max_dbz": 49,
+   "tope_km": 7.0,
+   "radar": "RMA1",
+   "nivel": null
   }
  ],
- "localidades": {}
+ "localidades": {
+  "Las Calles": {
+   "nivel": "posible granizo",
+   "km": 3.6,
+   "max_dbz": 58,
+   "tope_km": 9.4,
+   "visto": "2026-12-19 20:47"
+  },
+  "Las Rabonas": {
+   "nivel": "posible granizo",
+   "km": 6.7,
+   "max_dbz": 58,
+   "tope_km": 9.4,
+   "visto": "2026-12-19 20:47"
+  }
+ }
 }
