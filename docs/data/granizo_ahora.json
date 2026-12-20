@@ -1,71 +1,97 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 23:30",
+ "consultado": "2026-12-19 23:45",
  "radares": {
-  "RMA16": "2026-12-19 23:15",
-  "RMA1": "2026-12-19 23:09",
-  "RMA17": "2026-12-19 23:14"
+  "RMA17": "2026-12-19 23:30",
+  "RMA16": "2026-12-19 23:31",
+  "RMA1": "2026-12-19 23:09"
  },
  "nucleos": [
   {
-   "lat": -35.0256,
-   "lon": -62.5604,
+   "lat": -34.1123,
+   "lon": -63.3848,
    "max_dbz": 68,
-   "tope_km": 10.6,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.9002,
-   "lon": -63.198,
-   "max_dbz": 67,
-   "tope_km": 1.8,
+   "tope_km": 2.3,
    "radar": "RMA17",
    "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
+   "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -33.198,
-   "lon": -63.2749,
-   "max_dbz": 63,
-   "tope_km": 1.8,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
-  },
-  {
-   "lat": -34.1576,
+   "lat": -34.1844,
    "lon": -64.6909,
-   "max_dbz": 61,
+   "max_dbz": 64,
    "tope_km": 10.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.0554,
-   "lon": -64.9787,
+   "lat": -34.2738,
+   "lon": -64.7019,
    "max_dbz": 61,
-   "tope_km": 8.8,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.1803,
+   "lon": -65.6736,
+   "max_dbz": 61,
+   "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.3871,
+   "lon": -63.2969,
+   "max_dbz": 60,
+   "tope_km": 0.6,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (0.6 km)"
+  },
+  {
+   "lat": -35.0079,
+   "lon": -62.4615,
+   "max_dbz": 60,
+   "tope_km": 10.6,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.9996,
-   "lon": -65.0447,
-   "max_dbz": 58,
-   "tope_km": 4.1,
+   "lat": -33.144,
+   "lon": -63.198,
+   "max_dbz": 57,
+   "tope_km": 1.2,
    "radar": "RMA17",
    "nivel": null,
-   "descartado": "tope bajo (4.1 km)"
+   "descartado": "tope bajo (1.2 km)"
   },
   {
-   "lat": -32.4924,
-   "lon": -64.8798,
-   "max_dbz": 56,
-   "tope_km": 5.9,
+   "lat": -33.2971,
+   "lon": -63.2529,
+   "max_dbz": 54,
+   "tope_km": 1.2,
    "radar": "RMA17",
    "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "descartado": "tope bajo (1.2 km)"
+  },
+  {
+   "lat": -33.432,
+   "lon": -63.2419,
+   "max_dbz": 53,
+   "tope_km": 0.6,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (0.6 km)"
+  },
+  {
+   "lat": -33.7281,
+   "lon": -63.165,
+   "max_dbz": 52,
+   "tope_km": 1.2,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (1.2 km)"
   },
   {
    "lat": -31.6031,
@@ -76,43 +102,45 @@
    "nivel": null
   },
   {
-   "lat": -32.1375,
-   "lon": -64.9787,
-   "max_dbz": 52,
-   "tope_km": 8.8,
+   "lat": -34.2192,
+   "lon": -64.7589,
+   "max_dbz": 51,
+   "tope_km": 9.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.2103,
-   "lon": -64.8908,
-   "max_dbz": 52,
-   "tope_km": 7.6,
+   "lat": -34.9856,
+   "lon": -64.1498,
+   "max_dbz": 50,
+   "tope_km": 10.0,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -31.5612,
+   "lon": -64.7039,
+   "max_dbz": 48,
+   "tope_km": 10.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.237,
+   "lon": -64.583,
+   "max_dbz": 47,
+   "tope_km": 8.8,
    "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
-  "La Población": {
-   "nivel": "granizo probable",
-   "km": 3.0,
-   "max_dbz": 61,
-   "tope_km": 8.8,
-   "visto": "2026-12-19 23:14"
-  },
-  "San Javier y Yacanto": {
-   "nivel": "granizo probable",
-   "km": 6.7,
-   "max_dbz": 61,
-   "tope_km": 8.8,
-   "visto": "2026-12-19 23:14"
-  },
   "Villa Sarmiento (dpto. General Roca)": {
    "nivel": "granizo probable",
-   "km": 4.2,
-   "max_dbz": 61,
+   "km": 5.6,
+   "max_dbz": 64,
    "tope_km": 10.0,
-   "visto": "2026-12-19 23:15"
+   "visto": "2026-12-19 23:31"
   }
  }
 }
