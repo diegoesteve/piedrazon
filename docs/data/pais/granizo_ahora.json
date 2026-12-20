@@ -1,120 +1,154 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 16:15",
+ "consultado": "2026-12-20 16:30",
  "radares": {
-  "RMA6": "2026-12-20 16:04",
-  "RMA2": "2026-12-20 15:55",
-  "RMA16": "2026-12-20 16:02",
-  "AR7": "2026-12-20 15:50",
+  "RMA17": "2026-12-20 16:16",
+  "RMA16": "2026-12-20 16:18",
+  "RMA6": "2026-12-20 16:13",
+  "RMA2": "2026-12-20 16:13",
   "RMA19": "2026-12-20 15:57",
-  "RMA8": "2026-12-20 15:59",
-  "RMA17": "2026-12-20 15:59"
+  "RMA8": "2026-12-20 16:18",
+  "AR7": "2026-12-20 16:10",
+  "RMA4": "2026-12-20 16:10"
  },
  "nucleos": [
   {
-   "lat": -36.7975,
-   "lon": -58.1482,
-   "max_dbz": 66,
-   "tope_km": 9.4,
-   "radar": "RMA6",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.4117,
-   "lon": -65.5743,
-   "max_dbz": 64,
-   "tope_km": 10.0,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
    "lat": -33.5019,
-   "lon": -65.0884,
-   "max_dbz": 64,
+   "lon": -65.0332,
+   "max_dbz": 62,
    "tope_km": 8.8,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -37.0437,
-   "lon": -58.4759,
-   "max_dbz": 63,
-   "tope_km": 6.4,
+   "lat": -36.7427,
+   "lon": -58.078,
+   "max_dbz": 62,
+   "tope_km": 7.6,
    "radar": "RMA6",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.9522,
-   "lon": -59.0897,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "radar": "RMA8",
-   "nivel": "granizo probable"
+   "lat": -33.3846,
+   "lon": -65.497,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
   },
   {
-   "lat": -31.0428,
-   "lon": -59.1746,
+   "lat": -33.4206,
+   "lon": -65.5688,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "radar": "RMA19",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -36.7012,
+   "lon": -58.0276,
    "max_dbz": 53,
-   "tope_km": 10.2,
-   "radar": "AR7",
-   "nivel": null
-  },
-  {
-   "lat": -33.963,
-   "lon": -57.1528,
-   "max_dbz": 52,
    "tope_km": 8.8,
    "radar": "RMA2",
    "nivel": null
   },
   {
-   "lat": -28.5307,
-   "lon": -57.9556,
-   "max_dbz": 52,
-   "tope_km": 4.7,
-   "radar": "RMA8",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -30.3746,
-   "lon": -56.2649,
-   "max_dbz": 50,
+   "lat": -33.9903,
+   "lon": -57.063,
+   "max_dbz": 53,
    "tope_km": 7.0,
-   "radar": "RMA8",
+   "radar": "RMA2",
    "nivel": null
   },
   {
-   "lat": -33.9357,
-   "lon": -57.0182,
-   "max_dbz": 49,
+   "lat": -30.9792,
+   "lon": -59.0881,
+   "max_dbz": 53,
+   "tope_km": 10.8,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
+   "lat": -28.4745,
+   "lon": -60.1851,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "radar": "RMA4",
+   "nivel": null
+  },
+  {
+   "lat": -33.9266,
+   "lon": -56.9733,
+   "max_dbz": 52,
    "tope_km": 7.6,
    "radar": "RMA2",
    "nivel": null
   },
   {
-   "lat": -30.2764,
-   "lon": -58.8285,
-   "max_dbz": 46,
-   "tope_km": 7.8,
+   "lat": -30.3746,
+   "lon": -56.2439,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "radar": "RMA8",
+   "nivel": null
+  },
+  {
+   "lat": -34.0358,
+   "lon": -56.9172,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "radar": "RMA2",
+   "nivel": null
+  },
+  {
+   "lat": -30.8902,
+   "lon": -59.0372,
+   "max_dbz": 49,
+   "tope_km": 6.4,
+   "radar": "RMA8",
+   "nivel": null
+  },
+  {
+   "lat": -31.1881,
+   "lon": -59.0448,
+   "max_dbz": 49,
+   "tope_km": 8.4,
    "radar": "AR7",
+   "nivel": null
+  },
+  {
+   "lat": -28.5816,
+   "lon": -59.9789,
+   "max_dbz": 49,
+   "tope_km": 5.3,
+   "radar": "RMA4",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -32.7957,
+   "lon": -67.2748,
+   "max_dbz": 48,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -37.0346,
+   "lon": -58.4291,
+   "max_dbz": 48,
+   "tope_km": 6.4,
+   "radar": "RMA6",
    "nivel": null
   }
  ],
  "localidades": {
   "Chaján": {
    "nivel": "granizo probable",
-   "km": 10.0,
-   "max_dbz": 64,
+   "km": 6.6,
+   "max_dbz": 62,
    "tope_km": 8.8,
-   "visto": "2026-12-20 16:02"
-  },
-  "Aldea San Isidro (El Cimarrón)": {
-   "nivel": "granizo probable",
-   "km": 9.2,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "visto": "2026-12-20 15:59"
+   "visto": "2026-12-20 16:18"
   }
  }
 }
