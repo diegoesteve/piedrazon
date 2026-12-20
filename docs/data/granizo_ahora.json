@@ -1,59 +1,45 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 17:00",
+ "consultado": "2026-12-20 17:15",
  "radares": {
-  "RMA17": "2026-12-20 16:48",
-  "RMA16": "2026-12-20 16:43",
-  "RMA1": "2026-12-20 16:48"
+  "RMA17": "2026-12-20 16:57",
+  "RMA16": "2026-12-20 16:59",
+  "RMA1": "2026-12-20 16:57"
  },
  "nucleos": [
   {
-   "lat": -33.4929,
-   "lon": -64.9338,
-   "max_dbz": 70,
-   "tope_km": 10.6,
+   "lat": -33.4748,
+   "lon": -64.8786,
+   "max_dbz": 69,
+   "tope_km": 12.3,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.5469,
-   "lon": -65.3534,
-   "max_dbz": 61,
-   "tope_km": 7.6,
+   "lat": -33.3485,
+   "lon": -65.2209,
+   "max_dbz": 55,
+   "tope_km": 10.0,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.3755,
-   "lon": -65.3534,
-   "max_dbz": 58,
-   "tope_km": 8.2,
+   "lat": -33.574,
+   "lon": -65.3203,
+   "max_dbz": 49,
+   "tope_km": 3.5,
    "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -33.4636,
-   "lon": -64.8697,
-   "max_dbz": 57,
-   "tope_km": 9.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
+   "nivel": null,
+   "descartado": "tope bajo (3.5 km)"
   }
  ],
  "localidades": {
-  "Chaján": {
-   "nivel": "granizo probable",
-   "km": 9.6,
-   "max_dbz": 70,
-   "tope_km": 10.6,
-   "visto": "2026-12-20 16:43"
-  },
   "Suco": {
-   "nivel": "posible granizo",
-   "km": 4.5,
-   "max_dbz": 57,
-   "tope_km": 9.4,
-   "visto": "2026-12-20 16:48"
+   "nivel": "granizo probable",
+   "km": 5.9,
+   "max_dbz": 69,
+   "tope_km": 12.3,
+   "visto": "2026-12-20 16:59"
   }
  }
 }
