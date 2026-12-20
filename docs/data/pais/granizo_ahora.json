@@ -1,8 +1,7 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 23:15",
+ "consultado": "2026-12-19 23:16",
  "radares": {
-  "RMA19": "2026-12-19 23:00",
   "RMA2": "2026-12-19 22:57",
   "RMA7": "2026-12-19 22:58",
   "RMA6": "2026-12-19 22:59",
@@ -10,6 +9,7 @@
   "RMA10": "2026-12-19 23:00",
   "RMA16": "2026-12-19 22:58",
   "RMA14": "2026-12-19 22:59",
+  "RMA19": "2026-12-19 23:00",
   "RMA18": "2026-12-19 22:53",
   "RMA1": "2026-12-19 23:00",
   "RMA15": "2026-12-19 22:59"
@@ -57,22 +57,6 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.7432,
-   "lon": -68.6541,
-   "max_dbz": 64,
-   "tope_km": 7.6,
-   "radar": "RMA19",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -35.18,
-   "lon": -67.4134,
-   "max_dbz": 64,
-   "tope_km": 10.6,
-   "radar": "RMA19",
-   "nivel": "granizo probable"
-  },
-  {
    "lat": -38.1912,
    "lon": -58.6047,
    "max_dbz": 64,
@@ -86,6 +70,22 @@
    "max_dbz": 64,
    "tope_km": 12.3,
    "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.7432,
+   "lon": -68.6541,
+   "max_dbz": 64,
+   "tope_km": 7.6,
+   "radar": "RMA19",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -35.18,
+   "lon": -67.4134,
+   "max_dbz": 64,
+   "tope_km": 10.6,
+   "radar": "RMA19",
    "nivel": "granizo probable"
   },
   {
@@ -298,21 +298,21 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.7522,
-   "lon": -69.1921,
-   "max_dbz": 58,
-   "tope_km": 7.0,
-   "radar": "RMA19",
-   "nivel": "posible granizo"
-  },
-  {
    "lat": -33.2219,
    "lon": -65.0553,
    "max_dbz": 58,
    "tope_km": 1.8,
    "radar": "RMA16",
    "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -33.7522,
+   "lon": -69.1921,
+   "max_dbz": 58,
+   "tope_km": 7.0,
+   "radar": "RMA19",
+   "nivel": "posible granizo"
   },
   {
    "lat": -35.4913,
@@ -371,14 +371,6 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.0468,
-   "lon": -68.6651,
-   "max_dbz": 56,
-   "tope_km": 8.2,
-   "radar": "RMA19",
-   "nivel": "posible granizo"
-  },
-  {
    "lat": -38.8782,
    "lon": -58.0428,
    "max_dbz": 56,
@@ -410,6 +402,14 @@
    "tope_km": 12.3,
    "radar": "RMA16",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.0468,
+   "lon": -68.6651,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "radar": "RMA19",
+   "nivel": "posible granizo"
   },
   {
    "lat": -35.5457,
