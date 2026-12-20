@@ -1,83 +1,82 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 17:30",
+ "consultado": "2026-12-20 17:45",
  "radares": {
+  "RMA1": "2026-12-20 17:33",
+  "RMA16": "2026-12-20 17:32",
+  "RMA6": "2026-12-20 17:35",
   "RMA11": "2026-12-20 17:16",
+  "AR7": "2026-12-20 17:20",
   "RMA19": "2026-12-20 17:12",
-  "RMA17": "2026-12-20 17:13",
-  "RMA5": "2026-12-20 16:57",
-  "RMA1": "2026-12-20 17:15",
-  "RMA6": "2026-12-20 17:17",
-  "RMA16": "2026-12-20 17:15",
-  "AR7": "2026-12-20 17:10",
   "RMA8": "2026-12-20 17:12",
-  "RMA2": "2026-12-20 17:17"
+  "RMA17": "2026-12-20 17:29",
+  "RMA2": "2026-12-20 17:26"
  },
  "nucleos": [
   {
-   "lat": -33.4117,
-   "lon": -64.8013,
-   "max_dbz": 70,
-   "tope_km": 10.6,
+   "lat": -33.3936,
+   "lon": -64.735,
+   "max_dbz": 67,
+   "tope_km": 9.4,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -36.9253,
-   "lon": -58.312,
-   "max_dbz": 63,
+   "lat": -36.8797,
+   "lon": -58.2184,
+   "max_dbz": 67,
    "tope_km": 8.8,
    "radar": "RMA6",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.3214,
-   "lon": -65.1546,
-   "max_dbz": 61,
-   "tope_km": 8.2,
+   "lat": -36.98,
+   "lon": -57.6332,
+   "max_dbz": 64,
+   "tope_km": 8.8,
+   "radar": "RMA6",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.3033,
+   "lon": -65.0884,
+   "max_dbz": 62,
+   "tope_km": 9.4,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.9515,
-   "lon": -66.6012,
-   "max_dbz": 59,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -37.0255,
-   "lon": -57.7151,
-   "max_dbz": 58,
-   "tope_km": 6.4,
+   "lat": -36.4496,
+   "lon": -57.3757,
+   "max_dbz": 60,
+   "tope_km": 8.8,
    "radar": "RMA6",
-   "nivel": "posible granizo"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -38.2897,
-   "lon": -58.7334,
+   "lat": -33.913,
+   "lon": -66.6009,
    "max_dbz": 57,
-   "tope_km": 7.6,
+   "tope_km": 8.2,
+   "radar": "RMA19",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -38.2449,
+   "lon": -58.5813,
+   "max_dbz": 56,
+   "tope_km": 8.2,
    "radar": "RMA6",
    "nivel": "posible granizo"
   },
   {
-   "lat": -30.706,
-   "lon": -59.0557,
-   "max_dbz": 54,
-   "tope_km": 10.8,
-   "radar": "AR7",
-   "nivel": null
-  },
-  {
-   "lat": -37.0255,
-   "lon": -58.2769,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "radar": "RMA6",
+   "lat": -33.2129,
+   "lon": -65.0884,
+   "max_dbz": 55,
+   "tope_km": 5.3,
+   "radar": "RMA16",
    "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -28.4182,
@@ -89,43 +88,44 @@
    "descartado": "tope bajo (5.3 km)"
   },
   {
+   "lat": -29.762,
+   "lon": -60.9157,
+   "max_dbz": 48,
+   "tope_km": 7.8,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
+   "lat": -29.8725,
+   "lon": -60.9049,
+   "max_dbz": 47,
+   "tope_km": 7.2,
+   "radar": "AR7",
+   "nivel": null
+  },
+  {
    "lat": -30.6594,
    "lon": -59.0582,
    "max_dbz": 47,
    "tope_km": 8.8,
    "radar": "RMA8",
    "nivel": null
-  },
-  {
-   "lat": -36.8769,
-   "lon": -58.2632,
-   "max_dbz": 47,
-   "tope_km": 7.6,
-   "radar": "RMA2",
-   "nivel": null
   }
  ],
  "localidades": {
-  "Tamangueyú": {
-   "nivel": "posible granizo",
-   "km": 9.8,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "visto": "2026-12-20 17:17"
+  "General Conesa (Buenos Aires)": {
+   "nivel": "granizo probable",
+   "km": 9.1,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "visto": "2026-12-20 17:35"
   },
   "Sampacho": {
    "nivel": "granizo probable",
-   "km": 7.9,
-   "max_dbz": 70,
-   "tope_km": 10.6,
-   "visto": "2026-12-20 17:15"
-  },
-  "Suco": {
-   "nivel": "granizo probable",
-   "km": 4.2,
-   "max_dbz": 70,
-   "tope_km": 10.6,
-   "visto": "2026-12-20 17:15"
+   "km": 1.6,
+   "max_dbz": 67,
+   "tope_km": 9.4,
+   "visto": "2026-12-20 17:32"
   }
  }
 }
