@@ -1,102 +1,128 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 07:15",
+ "consultado": "2026-12-20 07:30",
  "radares": {
-  "RMA17": "2026-12-20 07:00",
-  "RMA16": "2026-12-20 07:01"
+  "RMA17": "2026-12-20 07:16",
+  "RMA16": "2026-12-20 07:18"
  },
  "nucleos": [
   {
-   "lat": -32.1101,
-   "lon": -64.9457,
-   "max_dbz": 69,
+   "lat": -32.0006,
+   "lon": -65.0007,
+   "max_dbz": 65,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.1307,
+   "lon": -64.7682,
+   "max_dbz": 63,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.1466,
+   "lon": -64.9897,
+   "max_dbz": 60,
    "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.3882,
+   "lon": -63.2309,
+   "max_dbz": 59,
+   "tope_km": 6.4,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
   },
   {
    "lat": -34.1844,
-   "lon": -64.1939,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.1218,
-   "lon": -65.0,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.4415,
-   "lon": -63.4947,
+   "lon": -64.3927,
    "max_dbz": 58,
-   "tope_km": 6.4,
-   "radar": "RMA17",
+   "tope_km": 7.0,
+   "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.5058,
-   "lon": -63.9179,
+   "lat": -33.8349,
+   "lon": -64.2823,
    "max_dbz": 57,
-   "tope_km": 8.8,
+   "tope_km": 7.6,
    "radar": "RMA16",
    "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.1576,
+   "lon": -64.5142,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.3542,
+   "lon": -63.1891,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.1844,
+   "lon": -64.0283,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -32.6376,
+   "lon": -64.9127,
+   "max_dbz": 55,
+   "tope_km": 5.9,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
    "lat": -34.1479,
-   "lon": -65.0447,
-   "max_dbz": 56,
-   "tope_km": 8.2,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.5326,
-   "lon": -63.6639,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.2381,
-   "lon": -64.4037,
-   "max_dbz": 56,
-   "tope_km": 7.0,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -32.0371,
-   "lon": -64.9567,
-   "max_dbz": 55,
-   "tope_km": 8.8,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.548,
-   "lon": -64.0004,
+   "lon": -64.8248,
    "max_dbz": 54,
-   "tope_km": 7.0,
+   "tope_km": 9.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.3274,
-   "lon": -65.7178,
+   "lat": -34.4415,
+   "lon": -63.088,
+   "max_dbz": 54,
+   "tope_km": 5.9,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -34.077,
+   "lon": -65.0111,
    "max_dbz": 54,
    "tope_km": 6.4,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -32.6557,
-   "lon": -64.9127,
+   "lat": -34.4613,
+   "lon": -63.7412,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -34.406,
+   "lon": -63.3848,
    "max_dbz": 53,
    "tope_km": 5.9,
    "radar": "RMA17",
@@ -104,65 +130,114 @@
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -34.3988,
-   "lon": -63.4541,
+   "lat": -34.3453,
+   "lon": -65.7841,
    "max_dbz": 53,
-   "tope_km": 8.8,
+   "tope_km": 6.4,
    "radar": "RMA16",
    "nivel": null
   },
   {
-   "lat": -34.4682,
-   "lon": -63.3628,
-   "max_dbz": 50,
+   "lat": -34.2291,
+   "lon": -64.2602,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -34.5037,
+   "lon": -63.8465,
+   "max_dbz": 52,
+   "tope_km": 7.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.5037,
+   "lon": -63.6376,
+   "max_dbz": 52,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.3971,
+   "lon": -62.9561,
+   "max_dbz": 51,
+   "tope_km": 5.9,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -34.2103,
+   "lon": -64.0883,
+   "max_dbz": 51,
    "tope_km": 6.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.4434,
+   "lat": -34.4791,
+   "lon": -63.5645,
+   "max_dbz": 51,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -34.3721,
    "lon": -63.3105,
-   "max_dbz": 48,
+   "max_dbz": 49,
    "tope_km": 9.4,
    "radar": "RMA16",
    "nivel": null
   }
  ],
  "localidades": {
-  "Jovita": {
-   "nivel": "posible granizo",
-   "km": 2.7,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "visto": "2026-12-20 07:01"
-  },
   "La Población": {
    "nivel": "granizo probable",
-   "km": 6.0,
-   "max_dbz": 69,
+   "km": 7.7,
+   "max_dbz": 60,
    "tope_km": 8.2,
-   "visto": "2026-12-20 07:00"
+   "visto": "2026-12-20 07:16"
+  },
+  "Luyaba": {
+   "nivel": "granizo probable",
+   "km": 8.0,
+   "max_dbz": 60,
+   "tope_km": 8.2,
+   "visto": "2026-12-20 07:16"
   },
   "San Javier y Yacanto": {
-   "nivel": "posible granizo",
-   "km": 7.7,
-   "max_dbz": 55,
-   "tope_km": 8.8,
-   "visto": "2026-12-20 07:00"
-  },
-  "San Joaquín": {
    "nivel": "granizo probable",
-   "km": 5.1,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "visto": "2026-12-20 07:01"
+   "km": 3.9,
+   "max_dbz": 65,
+   "tope_km": 8.8,
+   "visto": "2026-12-20 07:16"
   },
-  "Serrano": {
+  "Villa Rossi": {
    "nivel": "posible granizo",
-   "km": 5.2,
-   "max_dbz": 58,
-   "tope_km": 6.4,
-   "visto": "2026-12-20 07:00"
+   "km": 9.8,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "visto": "2026-12-20 07:18"
+  },
+  "Villa Sarmiento (dpto. General Roca)": {
+   "nivel": "granizo probable",
+   "km": 3.7,
+   "max_dbz": 63,
+   "tope_km": 9.4,
+   "visto": "2026-12-20 07:18"
+  },
+  "Villa de las Rosas": {
+   "nivel": "granizo probable",
+   "km": 7.6,
+   "max_dbz": 65,
+   "tope_km": 8.8,
+   "visto": "2026-12-20 07:16"
   }
  }
 }
