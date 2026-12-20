@@ -1,24 +1,32 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 16:30",
+ "consultado": "2026-12-20 16:45",
  "radares": {
-  "RMA17": "2026-12-20 16:16",
-  "RMA16": "2026-12-20 16:18"
+  "RMA17": "2026-12-20 16:32",
+  "RMA16": "2026-12-20 16:26"
  },
  "nucleos": [
   {
-   "lat": -33.5019,
-   "lon": -65.0332,
-   "max_dbz": 62,
+   "lat": -33.4838,
+   "lon": -64.989,
+   "max_dbz": 68,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.3755,
+   "lon": -65.4638,
+   "max_dbz": 63,
    "tope_km": 8.8,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.3846,
-   "lon": -65.497,
-   "max_dbz": 58,
-   "tope_km": 8.2,
+   "lat": -33.5109,
+   "lon": -65.4859,
+   "max_dbz": 57,
+   "tope_km": 7.0,
    "radar": "RMA16",
    "nivel": "posible granizo"
   }
@@ -26,10 +34,10 @@
  "localidades": {
   "Chaján": {
    "nivel": "granizo probable",
-   "km": 6.6,
-   "max_dbz": 62,
-   "tope_km": 8.8,
-   "visto": "2026-12-20 16:18"
+   "km": 8.2,
+   "max_dbz": 68,
+   "tope_km": 9.4,
+   "visto": "2026-12-20 16:26"
   }
  }
 }
