@@ -1,51 +1,29 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 23:00",
+ "consultado": "2026-12-20 23:15",
  "radares": {
-  "RMA1": "2026-12-20 22:49",
-  "RMA17": "2026-12-20 22:40",
-  "RMA16": "2026-12-20 22:51"
+  "RMA1": "2026-12-20 22:58",
+  "RMA17": "2026-12-20 23:05",
+  "RMA16": "2026-12-20 22:59"
  },
  "nucleos": [
   {
-   "lat": -33.0538,
-   "lon": -64.3412,
-   "max_dbz": 67,
-   "tope_km": 15.2,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.9866,
-   "lon": -64.2995,
-   "max_dbz": 63,
-   "tope_km": 12.3,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.941,
-   "lon": -64.2712,
-   "max_dbz": 63,
+   "lat": -32.8956,
+   "lon": -64.2492,
+   "max_dbz": 68,
    "tope_km": 12.3,
    "radar": "RMA16",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.7554,
+   "lon": -63.7915,
+   "max_dbz": 58,
+   "tope_km": 2.3,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
   }
  ],
- "localidades": {
-  "Las Higueras": {
-   "nivel": "granizo probable",
-   "km": 7.1,
-   "max_dbz": 67,
-   "tope_km": 15.2,
-   "visto": "2026-12-20 22:40"
-  },
-  "Río Cuarto": {
-   "nivel": "granizo probable",
-   "km": 7.0,
-   "max_dbz": 67,
-   "tope_km": 15.2,
-   "visto": "2026-12-20 22:40"
-  }
- }
+ "localidades": {}
 }
