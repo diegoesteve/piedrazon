@@ -1,82 +1,68 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 11:45",
+ "consultado": "2026-12-21 12:00",
  "radares": {
-  "RMA17": "2026-12-21 11:30",
-  "RMA16": "2026-12-21 11:30"
+  "RMA16": "2026-12-21 11:46",
+  "RMA17": "2026-12-21 11:47"
  },
  "nucleos": [
   {
+   "lat": -34.4256,
+   "lon": -65.8614,
+   "max_dbz": 65,
+   "tope_km": 11.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -35.0388,
-   "lon": -64.6909,
-   "max_dbz": 62,
-   "tope_km": 14.1,
+   "lon": -64.5142,
+   "max_dbz": 63,
+   "tope_km": 14.7,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.755,
-   "lon": -63.2995,
-   "max_dbz": 61,
-   "tope_km": 13.5,
-   "radar": "RMA16",
+   "lat": -34.8225,
+   "lon": -63.132,
+   "max_dbz": 60,
+   "tope_km": 16.4,
+   "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.101,
-   "lon": -64.9897,
-   "max_dbz": 59,
-   "tope_km": 6.4,
+   "lat": -34.7606,
+   "lon": -63.154,
+   "max_dbz": 60,
+   "tope_km": 16.4,
    "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.6928,
-   "lon": -63.3105,
-   "max_dbz": 54,
-   "tope_km": 10.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -34.8048,
-   "lon": -63.2969,
-   "max_dbz": 52,
-   "tope_km": 9.4,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -34.8438,
-   "lon": -65.8393,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "radar": "RMA16",
-   "nivel": null
+   "nivel": "granizo probable"
   },
   {
    "lat": -35.1361,
-   "lon": -65.4749,
-   "max_dbz": 49,
-   "tope_km": 7.0,
+   "lon": -64.7461,
+   "max_dbz": 51,
+   "tope_km": 9.4,
    "radar": "RMA16",
    "nivel": null
+  },
+  {
+   "lat": -34.5682,
+   "lon": -65.7841,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -33.2219,
+   "lon": -65.0773,
+   "max_dbz": 50,
+   "tope_km": 1.8,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (1.8 km)"
   }
  ],
- "localidades": {
-  "La Población": {
-   "nivel": "posible granizo",
-   "km": 2.7,
-   "max_dbz": 59,
-   "tope_km": 6.4,
-   "visto": "2026-12-21 11:30"
-  },
-  "Luyaba": {
-   "nivel": "posible granizo",
-   "km": 9.5,
-   "max_dbz": 59,
-   "tope_km": 6.4,
-   "visto": "2026-12-21 11:30"
-  }
- }
+ "localidades": {}
 }
