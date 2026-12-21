@@ -1,87 +1,43 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 22:30",
+ "consultado": "2026-12-20 22:45",
  "radares": {
-  "RMA17": "2026-12-20 22:08",
-  "RMA16": "2026-12-20 22:18",
-  "RMA1": "2026-12-20 22:04"
+  "RMA17": "2026-12-20 22:32",
+  "RMA16": "2026-12-20 22:26",
+  "RMA1": "2026-12-20 22:31"
  },
  "nucleos": [
   {
-   "lat": -33.0861,
-   "lon": -64.4479,
+   "lat": -33.0538,
+   "lon": -64.3631,
    "max_dbz": 68,
-   "tope_km": 16.4,
+   "tope_km": 13.5,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.077,
+   "lon": -64.4148,
+   "max_dbz": 68,
+   "tope_km": 13.5,
    "radar": "RMA16",
    "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.189,
-   "lon": -64.517,
-   "max_dbz": 65,
-   "tope_km": 14.1,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -33.1458,
-   "lon": -64.4931,
-   "max_dbz": 64,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.6195,
-   "lon": -63.5057,
-   "max_dbz": 59,
-   "tope_km": 2.3,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (2.3 km)"
-  },
-  {
-   "lat": -32.3742,
-   "lon": -63.7696,
-   "max_dbz": 59,
-   "tope_km": 4.1,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (4.1 km)"
-  },
-  {
-   "lat": -32.4924,
-   "lon": -64.7918,
-   "max_dbz": 56,
-   "tope_km": 4.7,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -33.24,
-   "lon": -64.3596,
-   "max_dbz": 51,
-   "tope_km": 5.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "localidades": {
+  "Las Higueras": {
+   "nivel": "granizo probable",
+   "km": 8.5,
+   "max_dbz": 68,
+   "tope_km": 13.5,
+   "visto": "2026-12-20 22:32"
+  },
   "Río Cuarto": {
    "nivel": "granizo probable",
-   "km": 9.1,
+   "km": 6.9,
    "max_dbz": 68,
-   "tope_km": 16.4,
-   "visto": "2026-12-20 22:18"
-  },
-  "Santa Catalina Holmberg": {
-   "nivel": "granizo probable",
-   "km": 8.6,
-   "max_dbz": 65,
-   "tope_km": 14.1,
-   "visto": "2026-12-20 22:08"
+   "tope_km": 13.5,
+   "visto": "2026-12-20 22:26"
   }
  }
 }
