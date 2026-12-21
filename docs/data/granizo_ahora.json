@@ -1,122 +1,96 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 21:45",
+ "consultado": "2026-12-20 22:00",
  "radares": {
-  "RMA1": "2026-12-20 21:28",
-  "RMA17": "2026-12-20 21:35",
-  "RMA16": "2026-12-20 21:29"
+  "RMA16": "2026-12-20 21:45",
+  "RMA17": "2026-12-20 21:43",
+  "RMA1": "2026-12-20 21:46"
  },
  "nucleos": [
   {
-   "lat": -33.3394,
-   "lon": -64.6688,
+   "lat": -33.2852,
+   "lon": -64.6246,
    "max_dbz": 68,
-   "tope_km": 13.5,
+   "tope_km": 16.4,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -33.2038,
-   "lon": -65.1215,
-   "max_dbz": 66,
-   "tope_km": 2.3,
+   "lat": -33.3421,
+   "lon": -64.6269,
+   "max_dbz": 65,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.4924,
+   "lon": -64.7918,
+   "max_dbz": 63,
+   "tope_km": 5.9,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -33.2254,
+   "lon": -64.5685,
+   "max_dbz": 63,
+   "tope_km": 12.3,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.2309,
+   "lon": -65.0994,
+   "max_dbz": 62,
+   "tope_km": 1.8,
    "radar": "RMA16",
    "nivel": null,
-   "descartado": "tope bajo (2.3 km)"
+   "descartado": "tope bajo (1.8 km)"
   },
   {
    "lat": -32.6376,
    "lon": -64.2862,
-   "max_dbz": 62,
+   "max_dbz": 51,
    "tope_km": 3.5,
    "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (3.5 km)"
   },
   {
-   "lat": -32.9683,
-   "lon": -64.8344,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.4924,
-   "lon": -64.7918,
-   "max_dbz": 58,
-   "tope_km": 5.9,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -33.9784,
-   "lon": -64.6025,
-   "max_dbz": 53,
-   "tope_km": 5.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -34.4345,
-   "lon": -65.3424,
-   "max_dbz": 52,
+   "lat": -34.3899,
+   "lon": -65.3092,
+   "max_dbz": 50,
    "tope_km": 2.3,
    "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (2.3 km)"
   },
   {
-   "lat": -33.691,
-   "lon": -64.4921,
-   "max_dbz": 52,
-   "tope_km": 5.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -32.7866,
-   "lon": -63.1118,
+   "lat": -32.7011,
+   "lon": -64.7808,
    "max_dbz": 50,
-   "tope_km": 5.9,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.7645,
-   "lon": -63.4838,
-   "max_dbz": 49,
-   "tope_km": 1.8,
+   "tope_km": 5.3,
    "radar": "RMA17",
    "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "localidades": {
-  "Las Albahacas": {
+  "Las Vertientes": {
    "nivel": "granizo probable",
-   "km": 8.1,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "visto": "2026-12-20 21:29"
+   "km": 4.2,
+   "max_dbz": 68,
+   "tope_km": 16.4,
+   "visto": "2026-12-20 21:45"
   },
   "Sampacho": {
    "nivel": "granizo probable",
-   "km": 5.2,
-   "max_dbz": 68,
-   "tope_km": 13.5,
-   "visto": "2026-12-20 21:29"
-  },
-  "Villa El Chacay": {
-   "nivel": "granizo probable",
-   "km": 8.7,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "visto": "2026-12-20 21:29"
+   "km": 8.3,
+   "max_dbz": 65,
+   "tope_km": 17.0,
+   "visto": "2026-12-20 21:43"
   }
  }
 }
