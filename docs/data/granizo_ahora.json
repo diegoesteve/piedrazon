@@ -1,74 +1,67 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 04:22",
+ "consultado": "2026-12-21 04:30",
  "radares": {
-  "RMA16": "2026-12-21 04:08",
-  "RMA17": "2026-12-21 04:09"
+  "RMA16": "2026-12-21 04:17",
+  "RMA17": "2026-12-21 04:17"
  },
  "nucleos": [
   {
-   "lat": -33.7012,
-   "lon": -63.5717,
+   "lat": -34.1128,
+   "lon": -64.47,
    "max_dbz": 57,
-   "tope_km": 11.7,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
+   "tope_km": 7.6,
+   "radar": "RMA16",
+   "nivel": "posible granizo"
   },
   {
-   "lat": -33.8533,
-   "lon": -64.1763,
-   "max_dbz": 55,
-   "tope_km": 5.9,
+   "lat": -33.6833,
+   "lon": -63.4947,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.1301,
+   "lon": -64.539,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.2014,
+   "lon": -62.7912,
+   "max_dbz": 54,
+   "tope_km": 5.3,
    "radar": "RMA17",
    "nivel": null,
-   "descartado": "tope bajo (5.9 km)"
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -33.8708,
-   "lon": -63.94,
-   "max_dbz": 54,
+   "lat": -33.8887,
+   "lon": -64.2271,
+   "max_dbz": 52,
    "tope_km": 7.0,
    "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -33.9606,
-   "lon": -61.78,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -33.9159,
-   "lon": -64.3192,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "radar": "RMA17",
    "nivel": null
   }
  ],
  "localidades": {
   "El Rastreador": {
-   "nivel": "granizo probable",
-   "km": 4.9,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "visto": "2026-12-21 04:09"
-  },
-  "Huanchilla": {
-   "nivel": "granizo probable",
-   "km": 7.0,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "visto": "2026-12-21 04:09"
+   "nivel": "posible granizo",
+   "km": 4.6,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "visto": "2026-12-21 04:17"
   },
   "Pacheco de Melo": {
-   "nivel": "granizo probable",
-   "km": 9.9,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "visto": "2026-12-21 04:09"
+   "nivel": "posible granizo",
+   "km": 8.3,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "visto": "2026-12-21 04:17"
   }
  }
 }
