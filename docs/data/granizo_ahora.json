@@ -1,20 +1,12 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 22:15",
+ "consultado": "2026-12-20 22:19",
  "radares": {
-  "RMA1": "2026-12-20 21:55",
+  "RMA17": "2026-12-20 22:08",
   "RMA16": "2026-12-20 22:02",
-  "RMA17": "2026-12-20 21:59"
+  "RMA1": "2026-12-20 22:04"
  },
  "nucleos": [
-  {
-   "lat": -33.2161,
-   "lon": -64.539,
-   "max_dbz": 69,
-   "tope_km": 14.1,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
   {
    "lat": -33.2129,
    "lon": -65.0773,
@@ -23,15 +15,58 @@
    "radar": "RMA16",
    "nivel": null,
    "descartado": "tope bajo (1.8 km)"
+  },
+  {
+   "lat": -33.1857,
+   "lon": -64.5363,
+   "max_dbz": 66,
+   "tope_km": 14.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.1458,
+   "lon": -64.4931,
+   "max_dbz": 64,
+   "tope_km": 11.1,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.6195,
+   "lon": -63.5057,
+   "max_dbz": 59,
+   "tope_km": 2.3,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -32.3742,
+   "lon": -63.7696,
+   "max_dbz": 59,
+   "tope_km": 4.1,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
+  },
+  {
+   "lat": -32.4924,
+   "lon": -64.7918,
+   "max_dbz": 56,
+   "tope_km": 4.7,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
   }
  ],
  "localidades": {
-  "Las Vertientes": {
+  "Santa Catalina Holmberg": {
    "nivel": "granizo probable",
-   "km": 8.3,
-   "max_dbz": 69,
-   "tope_km": 14.1,
-   "visto": "2026-12-20 21:59"
+   "km": 8.9,
+   "max_dbz": 64,
+   "tope_km": 11.1,
+   "visto": "2026-12-20 22:04"
   }
  }
 }
