@@ -1,14 +1,14 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 02:30",
+ "consultado": "2026-12-21 02:45",
  "radares": {
-  "RMA18": "2026-12-21 02:19",
-  "RMA10": "2026-12-21 02:05",
-  "RMA19": "2026-12-21 02:22",
-  "RMA14": "2026-12-21 02:14",
-  "RMA17": "2026-12-21 02:14",
+  "RMA17": "2026-12-21 02:31",
   "RMA16": "2026-12-21 02:15",
-  "AR7": "2026-12-21 02:10"
+  "AR7": "2026-12-21 02:20",
+  "RMA19": "2026-12-21 02:30",
+  "RMA14": "2026-12-21 02:30",
+  "RMA11": "2026-12-21 02:27",
+  "RMA18": "2026-12-21 02:27"
  },
  "nucleos": [
   {
@@ -20,34 +20,18 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.4682,
-   "lon": -61.9668,
-   "max_dbz": 62,
-   "tope_km": 14.7,
+   "lat": -34.3971,
+   "lon": -61.8129,
+   "max_dbz": 63,
+   "tope_km": 12.9,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.796,
-   "lon": -62.4065,
+   "lat": -34.7429,
+   "lon": -62.3296,
    "max_dbz": 60,
    "tope_km": 14.7,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -32.0736,
-   "lon": -64.9677,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.7252,
-   "lon": -61.78,
-   "max_dbz": 58,
-   "tope_km": 14.1,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
@@ -60,22 +44,6 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.6544,
-   "lon": -62.9671,
-   "max_dbz": 57,
-   "tope_km": 9.4,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.8377,
-   "lon": -62.5189,
-   "max_dbz": 56,
-   "tope_km": 11.1,
-   "radar": "RMA14",
-   "nivel": "granizo probable"
-  },
-  {
    "lat": -34.1934,
    "lon": -66.3472,
    "max_dbz": 56,
@@ -84,29 +52,62 @@
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.1359,
-   "lon": -66.2935,
+   "lat": -32.0006,
+   "lon": -64.9897,
    "max_dbz": 55,
-   "tope_km": 8.8,
-   "radar": "RMA19",
+   "tope_km": 7.0,
+   "radar": "RMA17",
    "nivel": "posible granizo"
   },
   {
-   "lat": -40.0228,
-   "lon": -62.6672,
-   "max_dbz": 54,
-   "tope_km": 2.9,
-   "radar": "RMA10",
+   "lat": -34.548,
+   "lon": -62.7143,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -28.1317,
+   "lon": -66.02,
+   "max_dbz": 55,
+   "tope_km": 4.1,
+   "radar": "RMA11",
    "nivel": null,
-   "descartado": "tope bajo (2.9 km)"
+   "descartado": "tope bajo (4.1 km)"
+  },
+  {
+   "lat": -33.907,
+   "lon": -64.3302,
+   "max_dbz": 54,
+   "tope_km": 8.8,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.2192,
+   "lon": -65.4294,
+   "max_dbz": 54,
+   "tope_km": 10.6,
+   "radar": "RMA17",
+   "nivel": null
   },
   {
    "lat": -36.2049,
-   "lon": -64.403,
+   "lon": -64.3232,
    "max_dbz": 53,
-   "tope_km": 7.0,
+   "tope_km": 9.4,
    "radar": "RMA18",
    "nivel": null
+  },
+  {
+   "lat": -34.1448,
+   "lon": -66.2056,
+   "max_dbz": 52,
+   "tope_km": 5.9,
+   "radar": "RMA19",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
    "lat": -33.8977,
@@ -117,32 +118,23 @@
    "nivel": null
   },
   {
-   "lat": -34.796,
-   "lon": -62.7253,
+   "lat": -34.6367,
+   "lon": -62.5714,
    "max_dbz": 50,
-   "tope_km": 7.0,
+   "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.1479,
-   "lon": -65.8801,
+   "lat": -34.5746,
+   "lon": -61.67,
    "max_dbz": 49,
-   "tope_km": 10.0,
+   "tope_km": 9.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -35.7016,
-   "lon": -61.2072,
-   "max_dbz": 48,
-   "tope_km": 5.3,
-   "radar": "RMA14",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -29.7344,
+   "lat": -29.762,
    "lon": -60.9482,
    "max_dbz": 47,
    "tope_km": 7.8,
@@ -151,40 +143,68 @@
   }
  ],
  "localidades": {
-  "Colonia San Ricardo": {
+  "Alberdi Viejo": {
    "nivel": "granizo probable",
-   "km": 6.7,
-   "max_dbz": 62,
-   "tope_km": 14.7,
-   "visto": "2026-12-21 02:14"
+   "km": 5.7,
+   "max_dbz": 63,
+   "tope_km": 12.9,
+   "visto": "2026-12-21 02:31"
   },
-  "Florentino Ameghino (Buenos Aires)": {
+  "Juan Bautista Alberdi (Buenos Aires)": {
    "nivel": "granizo probable",
-   "km": 4.8,
-   "max_dbz": 56,
-   "tope_km": 11.1,
-   "visto": "2026-12-21 02:14"
+   "km": 4.6,
+   "max_dbz": 63,
+   "tope_km": 12.9,
+   "visto": "2026-12-21 02:31"
+  },
+  "Alto Resbaloso - El Barrial": {
+   "nivel": "posible granizo",
+   "km": 8.5,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-21 02:31"
+  },
+  "El Pueblito (dpto. San Javier, Córdoba)": {
+   "nivel": "posible granizo",
+   "km": 9.3,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-21 02:31"
+  },
+  "El Valle": {
+   "nivel": "posible granizo",
+   "km": 9.4,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-21 02:31"
   },
   "La Población": {
    "nivel": "posible granizo",
-   "km": 5.9,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "visto": "2026-12-21 02:14"
+   "km": 8.2,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-21 02:31"
   },
-  "La Travesía": {
+  "Las Chacras (Córdoba)": {
    "nivel": "posible granizo",
-   "km": 8.5,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "visto": "2026-12-21 02:14"
+   "km": 7.3,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-21 02:31"
   },
   "San Javier y Yacanto": {
    "nivel": "posible granizo",
-   "km": 7.9,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "visto": "2026-12-21 02:14"
+   "km": 4.8,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-21 02:31"
+  },
+  "Villa de las Rosas": {
+   "nivel": "posible granizo",
+   "km": 8.3,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "visto": "2026-12-21 02:31"
   }
  }
 }
