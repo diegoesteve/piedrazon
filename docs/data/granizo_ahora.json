@@ -1,27 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 22:19",
+ "consultado": "2026-12-20 22:30",
  "radares": {
   "RMA17": "2026-12-20 22:08",
-  "RMA16": "2026-12-20 22:02",
+  "RMA16": "2026-12-20 22:18",
   "RMA1": "2026-12-20 22:04"
  },
  "nucleos": [
   {
-   "lat": -33.2129,
-   "lon": -65.0773,
+   "lat": -33.0861,
+   "lon": -64.4479,
    "max_dbz": 68,
-   "tope_km": 1.8,
+   "tope_km": 16.4,
    "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (1.8 km)"
+   "nivel": "granizo probable"
   },
   {
-   "lat": -33.1857,
-   "lon": -64.5363,
-   "max_dbz": 66,
+   "lat": -33.189,
+   "lon": -64.517,
+   "max_dbz": 65,
    "tope_km": 14.1,
-   "radar": "RMA16",
+   "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
@@ -58,15 +57,31 @@
    "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -33.24,
+   "lon": -64.3596,
+   "max_dbz": 51,
+   "tope_km": 5.3,
+   "radar": "RMA16",
+   "nivel": null,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "localidades": {
+  "Río Cuarto": {
+   "nivel": "granizo probable",
+   "km": 9.1,
+   "max_dbz": 68,
+   "tope_km": 16.4,
+   "visto": "2026-12-20 22:18"
+  },
   "Santa Catalina Holmberg": {
    "nivel": "granizo probable",
-   "km": 8.9,
-   "max_dbz": 64,
-   "tope_km": 11.1,
-   "visto": "2026-12-20 22:04"
+   "km": 8.6,
+   "max_dbz": 65,
+   "tope_km": 14.1,
+   "visto": "2026-12-20 22:08"
   }
  }
 }
