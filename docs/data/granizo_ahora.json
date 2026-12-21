@@ -1,43 +1,59 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 13:30",
+ "consultado": "2026-12-21 13:45",
  "radares": {
-  "RMA16": "2026-12-21 13:16",
-  "RMA17": "2026-12-21 13:17"
+  "RMA17": "2026-12-21 13:33",
+  "RMA16": "2026-12-21 13:32"
  },
  "nucleos": [
   {
-   "lat": -34.959,
-   "lon": -63.5756,
-   "max_dbz": 69,
+   "lat": -34.2738,
+   "lon": -64.724,
+   "max_dbz": 68,
+   "tope_km": 15.8,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.9147,
+   "lon": -63.3658,
+   "max_dbz": 68,
+   "tope_km": 17.0,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.955,
+   "lon": -63.3409,
+   "max_dbz": 64,
    "tope_km": 13.5,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.8793,
+   "lon": -65.7399,
+   "max_dbz": 58,
+   "tope_km": 11.7,
    "radar": "RMA16",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.3453,
-   "lon": -64.9448,
-   "max_dbz": 66,
-   "tope_km": 17.0,
+   "lat": -35.1096,
+   "lon": -65.1767,
+   "max_dbz": 54,
+   "tope_km": 8.8,
    "radar": "RMA16",
-   "nivel": "granizo probable"
+   "nivel": null
   },
   {
-   "lat": -34.3988,
-   "lon": -64.7792,
-   "max_dbz": 53,
-   "tope_km": 17.0,
-   "radar": "RMA16",
+   "lat": -35.0432,
+   "lon": -63.4618,
+   "max_dbz": 48,
+   "tope_km": 8.8,
+   "radar": "RMA17",
    "nivel": null
   }
  ],
- "localidades": {
-  "Villa Valeria": {
-   "nivel": "granizo probable",
-   "km": 2.4,
-   "max_dbz": 66,
-   "tope_km": 17.0,
-   "visto": "2026-12-21 13:16"
-  }
- }
+ "localidades": {}
 }
