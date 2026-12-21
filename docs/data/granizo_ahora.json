@@ -1,67 +1,52 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 04:30",
+ "consultado": "2026-12-21 04:45",
  "radares": {
-  "RMA16": "2026-12-21 04:17",
-  "RMA17": "2026-12-21 04:17"
+  "RMA16": "2026-12-21 04:33",
+  "RMA17": "2026-12-21 04:34"
  },
  "nucleos": [
   {
-   "lat": -34.1128,
-   "lon": -64.47,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
+   "lat": -33.7101,
+   "lon": -63.4068,
+   "max_dbz": 63,
+   "tope_km": 10.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -33.6833,
-   "lon": -63.4947,
-   "max_dbz": 56,
-   "tope_km": 9.4,
+   "lat": -34.2014,
+   "lon": -62.6593,
+   "max_dbz": 59,
+   "tope_km": 7.0,
    "radar": "RMA17",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.1301,
-   "lon": -64.539,
+   "lat": -34.1034,
+   "lon": -62.7253,
    "max_dbz": 54,
-   "tope_km": 9.4,
+   "tope_km": 6.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.2014,
-   "lon": -62.7912,
-   "max_dbz": 54,
+   "lat": -34.0855,
+   "lon": -62.6044,
+   "max_dbz": 53,
    "tope_km": 5.3,
    "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -33.8887,
-   "lon": -64.2271,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "radar": "RMA16",
-   "nivel": null
   }
  ],
  "localidades": {
-  "El Rastreador": {
-   "nivel": "posible granizo",
-   "km": 4.6,
-   "max_dbz": 56,
-   "tope_km": 9.4,
-   "visto": "2026-12-21 04:17"
-  },
   "Pacheco de Melo": {
-   "nivel": "posible granizo",
-   "km": 8.3,
-   "max_dbz": 56,
-   "tope_km": 9.4,
-   "visto": "2026-12-21 04:17"
+   "nivel": "granizo probable",
+   "km": 9.3,
+   "max_dbz": 63,
+   "tope_km": 10.0,
+   "visto": "2026-12-21 04:34"
   }
  }
 }
