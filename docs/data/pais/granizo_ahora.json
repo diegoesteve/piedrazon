@@ -1,79 +1,95 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 02:15",
+ "consultado": "2026-12-21 02:30",
  "radares": {
-  "RMA18": "2026-12-21 02:03",
+  "RMA18": "2026-12-21 02:19",
   "RMA10": "2026-12-21 02:05",
-  "AR7": "2026-12-21 01:40",
-  "RMA19": "2026-12-21 02:05",
-  "RMA14": "2026-12-21 01:57",
-  "RMA17": "2026-12-21 01:58",
-  "RMA16": "2026-12-21 01:59"
+  "RMA19": "2026-12-21 02:22",
+  "RMA14": "2026-12-21 02:14",
+  "RMA17": "2026-12-21 02:14",
+  "RMA16": "2026-12-21 02:15",
+  "AR7": "2026-12-21 02:10"
  },
  "nucleos": [
   {
-   "lat": -34.5658,
-   "lon": -62.1097,
-   "max_dbz": 64,
+   "lat": -34.2113,
+   "lon": -65.6516,
+   "max_dbz": 65,
    "tope_km": 11.7,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.4682,
+   "lon": -61.9668,
+   "max_dbz": 62,
+   "tope_km": 14.7,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.2202,
-   "lon": -65.7841,
-   "max_dbz": 64,
-   "tope_km": 10.6,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.7372,
-   "lon": -63.2664,
-   "max_dbz": 63,
-   "tope_km": null,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.2023,
-   "lon": -65.243,
-   "max_dbz": 63,
-   "tope_km": 6.4,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.8755,
-   "lon": -62.6813,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -34.8137,
-   "lon": -61.9229,
+   "lat": -34.796,
+   "lon": -62.4065,
    "max_dbz": 60,
+   "tope_km": 14.7,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.0736,
+   "lon": -64.9677,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.7252,
+   "lon": -61.78,
+   "max_dbz": 58,
    "tope_km": 14.1,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -34.1934,
-   "lon": -65.9718,
-   "max_dbz": 59,
+   "lat": -34.6305,
+   "lon": -63.0676,
+   "max_dbz": 58,
+   "tope_km": 11.1,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.6544,
+   "lon": -62.9671,
+   "max_dbz": 57,
    "tope_km": 9.4,
+   "radar": "RMA17",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -34.8377,
+   "lon": -62.5189,
+   "max_dbz": 56,
+   "tope_km": 11.1,
+   "radar": "RMA14",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -34.1934,
+   "lon": -66.3472,
+   "max_dbz": 56,
+   "tope_km": 8.2,
    "radar": "RMA16",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.7606,
-   "lon": -63.176,
-   "max_dbz": 57,
-   "tope_km": 10.0,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
+   "lat": -34.1359,
+   "lon": -66.2935,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "radar": "RMA19",
+   "nivel": "posible granizo"
   },
   {
    "lat": -40.0228,
@@ -85,158 +101,90 @@
    "descartado": "tope bajo (2.9 km)"
   },
   {
-   "lat": -35.9995,
-   "lon": -61.2756,
-   "max_dbz": 54,
+   "lat": -36.2049,
+   "lon": -64.403,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "radar": "RMA18",
+   "nivel": null
+  },
+  {
+   "lat": -33.8977,
+   "lon": -64.3927,
+   "max_dbz": 51,
+   "tope_km": 9.4,
+   "radar": "RMA16",
+   "nivel": null
+  },
+  {
+   "lat": -34.796,
+   "lon": -62.7253,
+   "max_dbz": 50,
+   "tope_km": 7.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -34.1479,
+   "lon": -65.8801,
+   "max_dbz": 49,
+   "tope_km": 10.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -35.7016,
+   "lon": -61.2072,
+   "max_dbz": 48,
    "tope_km": 5.3,
    "radar": "RMA14",
    "nivel": null,
    "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -34.0412,
-   "lon": -64.3375,
-   "max_dbz": 54,
-   "tope_km": 2.9,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (2.9 km)"
-  },
-  {
-   "lat": -33.9157,
-   "lon": -64.5915,
-   "max_dbz": 54,
-   "tope_km": 2.3,
-   "radar": "RMA16",
-   "nivel": null,
-   "descartado": "tope bajo (2.3 km)"
-  },
-  {
-   "lat": -34.8285,
-   "lon": -61.9942,
-   "max_dbz": 53,
-   "tope_km": 12.3,
-   "radar": "RMA14",
-   "nivel": null
-  },
-  {
-   "lat": -34.902,
-   "lon": -62.9231,
-   "max_dbz": 53,
-   "tope_km": null,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -34.1181,
-   "lon": -65.9421,
-   "max_dbz": 52,
-   "tope_km": 10.6,
-   "radar": "RMA19",
-   "nivel": null
-  },
-  {
-   "lat": -34.1626,
-   "lon": -66.3813,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "radar": "RMA19",
-   "nivel": null
-  },
-  {
-   "lat": -34.2281,
-   "lon": -65.8691,
-   "max_dbz": 50,
-   "tope_km": 12.9,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -34.2291,
-   "lon": -66.4687,
-   "max_dbz": 50,
-   "tope_km": 9.4,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -34.2291,
-   "lon": -66.8552,
-   "max_dbz": 50,
-   "tope_km": 7.6,
-   "radar": "RMA16",
-   "nivel": null
-  },
-  {
-   "lat": -36.2318,
-   "lon": -64.5742,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "radar": "RMA18",
-   "nivel": null
-  },
-  {
-   "lat": -34.1281,
-   "lon": -66.4343,
-   "max_dbz": 48,
-   "tope_km": 9.4,
-   "radar": "RMA18",
-   "nivel": null
-  },
-  {
-   "lat": -29.716,
-   "lon": -60.959,
-   "max_dbz": 48,
-   "tope_km": 7.8,
-   "radar": "AR7",
-   "nivel": null
-  },
-  {
-   "lat": -35.9815,
-   "lon": -61.595,
+   "lat": -29.7344,
+   "lon": -60.9482,
    "max_dbz": 47,
-   "tope_km": 3.5,
-   "radar": "RMA14",
-   "nivel": null,
-   "descartado": "tope bajo (3.5 km)"
-  },
-  {
-   "lat": -29.8633,
-   "lon": -60.9157,
-   "max_dbz": 46,
-   "tope_km": 7.2,
+   "tope_km": 7.8,
    "radar": "AR7",
    "nivel": null
   }
  ],
  "localidades": {
-  "Emilio V. Bunge": {
+  "Colonia San Ricardo": {
    "nivel": "granizo probable",
-   "km": 3.1,
-   "max_dbz": 57,
-   "tope_km": 10.0,
-   "visto": "2026-12-21 01:58"
+   "km": 6.7,
+   "max_dbz": 62,
+   "tope_km": 14.7,
+   "visto": "2026-12-21 02:14"
   },
-  "General Pinto": {
+  "Florentino Ameghino (Buenos Aires)": {
    "nivel": "granizo probable",
-   "km": 6.2,
-   "max_dbz": 60,
-   "tope_km": 14.1,
-   "visto": "2026-12-21 01:58"
+   "km": 4.8,
+   "max_dbz": 56,
+   "tope_km": 11.1,
+   "visto": "2026-12-21 02:14"
   },
-  "Germania": {
-   "nivel": "granizo probable",
-   "km": 5.8,
-   "max_dbz": 64,
-   "tope_km": 11.7,
-   "visto": "2026-12-21 01:58"
-  },
-  "Villa Roth": {
-   "nivel": "granizo probable",
+  "La Población": {
+   "nivel": "posible granizo",
    "km": 5.9,
-   "max_dbz": 64,
-   "tope_km": 11.7,
-   "visto": "2026-12-21 01:58"
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-21 02:14"
+  },
+  "La Travesía": {
+   "nivel": "posible granizo",
+   "km": 8.5,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-21 02:14"
+  },
+  "San Javier y Yacanto": {
+   "nivel": "posible granizo",
+   "km": 7.9,
+   "max_dbz": 58,
+   "tope_km": 8.2,
+   "visto": "2026-12-21 02:14"
   }
  }
 }
