@@ -1,122 +1,100 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 03:45",
+ "consultado": "2026-12-21 04:00",
  "radares": {
-  "RMA16": "2026-12-21 03:36",
-  "RMA17": "2026-12-21 03:20"
+  "RMA16": "2026-12-21 03:44",
+  "RMA17": "2026-12-21 03:44"
  },
  "nucleos": [
   {
-   "lat": -33.8887,
-   "lon": -64.4258,
+   "lat": -33.8798,
+   "lon": -64.3485,
+   "max_dbz": 62,
+   "tope_km": 10.6,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.7728,
+   "lon": -63.7805,
    "max_dbz": 58,
-   "tope_km": 9.4,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
+   "tope_km": 11.1,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
   },
   {
-   "lat": -33.9426,
-   "lon": -64.5031,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "radar": "RMA16",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.2815,
-   "lon": -61.758,
-   "max_dbz": 56,
-   "tope_km": 7.6,
+   "lat": -34.0052,
+   "lon": -62.2636,
+   "max_dbz": 55,
+   "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": "posible granizo"
   },
   {
-   "lat": -34.1925,
-   "lon": -62.2526,
-   "max_dbz": 56,
-   "tope_km": 8.8,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -34.3349,
-   "lon": -61.703,
+   "lat": -33.9605,
+   "lon": -64.4479,
    "max_dbz": 54,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -34.0588,
-   "lon": -64.7589,
-   "max_dbz": 54,
-   "tope_km": 12.9,
-   "radar": "RMA17",
-   "nivel": null
-  },
-  {
-   "lat": -33.7899,
-   "lon": -63.8406,
-   "max_dbz": 53,
-   "tope_km": 12.9,
+   "tope_km": 5.9,
    "radar": "RMA16",
-   "nivel": null
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -34.326,
-   "lon": -61.9338,
-   "max_dbz": 53,
-   "tope_km": 8.8,
+   "lat": -34.139,
+   "lon": -61.736,
+   "max_dbz": 54,
+   "tope_km": 11.7,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -34.2815,
+   "lat": -34.0677,
    "lon": -62.0767,
    "max_dbz": 53,
-   "tope_km": 8.8,
+   "tope_km": 9.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -33.8623,
-   "lon": -63.8575,
+   "lat": -34.0945,
+   "lon": -63.099,
    "max_dbz": 52,
-   "tope_km": 8.8,
+   "tope_km": 6.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -33.8355,
-   "lon": -64.0004,
-   "max_dbz": 52,
-   "tope_km": 8.8,
+   "lat": -34.1658,
+   "lon": -62.4725,
+   "max_dbz": 50,
+   "tope_km": 6.4,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -33.8712,
-   "lon": -63.6486,
-   "max_dbz": 51,
-   "tope_km": 7.0,
+   "lat": -34.0945,
+   "lon": -61.8679,
+   "max_dbz": 50,
+   "tope_km": 10.6,
    "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -33.7989,
+   "lon": -63.6087,
+   "max_dbz": 48,
+   "tope_km": 8.8,
+   "radar": "RMA16",
    "nivel": null
   }
  ],
  "localidades": {
-  "Tosquita": {
-   "nivel": "posible granizo",
-   "km": 8.2,
-   "max_dbz": 58,
-   "tope_km": 9.4,
-   "visto": "2026-12-21 03:36"
-  },
   "Vicuña Mackenna": {
-   "nivel": "posible granizo",
-   "km": 4.8,
-   "max_dbz": 58,
-   "tope_km": 9.4,
-   "visto": "2026-12-21 03:36"
+   "nivel": "granizo probable",
+   "km": 7.7,
+   "max_dbz": 62,
+   "tope_km": 10.6,
+   "visto": "2026-12-21 03:44"
   }
  }
 }
