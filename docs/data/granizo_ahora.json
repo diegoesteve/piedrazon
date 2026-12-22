@@ -1,102 +1,140 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 08:45",
+ "consultado": "2026-12-22 09:00",
  "radares": {
-  "RMA1": "2026-12-22 08:30",
-  "RMA17": "2026-12-22 08:30",
-  "RMA16": "2026-12-22 08:13"
+  "RMA1": "2026-12-22 08:48",
+  "RMA17": "2026-12-22 08:46",
+  "RMA16": "2026-12-22 08:46"
  },
  "nucleos": [
   {
-   "lat": -31.387,
-   "lon": -64.3318,
-   "max_dbz": 63,
-   "tope_km": 7.6,
+   "lat": -31.4235,
+   "lon": -64.2752,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.7085,
+   "lon": -63.2452,
+   "max_dbz": 59,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
+  },
+  {
+   "lat": -31.4143,
+   "lon": -64.0444,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -33.2341,
+   "lon": -65.1106,
+   "max_dbz": 58,
+   "tope_km": 4.1,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.1 km)"
+  },
+  {
+   "lat": -30.7175,
+   "lon": -62.2447,
+   "max_dbz": 56,
+   "tope_km": 14.1,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.6903,
-   "lon": -62.589,
-   "max_dbz": 54,
-   "tope_km": 12.3,
+   "lat": -30.6812,
+   "lon": -62.4706,
+   "max_dbz": 55,
+   "tope_km": 12.9,
    "radar": "RMA1",
-   "nivel": null
+   "nivel": "granizo probable"
   },
   {
-   "lat": -32.0006,
-   "lon": -65.0007,
+   "lat": -31.9367,
+   "lon": -64.9677,
    "max_dbz": 54,
-   "tope_km": 8.8,
+   "tope_km": 7.0,
    "radar": "RMA17",
    "nivel": null
   },
   {
-   "lat": -30.7175,
-   "lon": -63.8154,
-   "max_dbz": 53,
-   "tope_km": 5.3,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
+   "lat": -32.1375,
+   "lon": -64.9897,
+   "max_dbz": 54,
+   "tope_km": 8.2,
+   "radar": "RMA17",
+   "nivel": null
   },
   {
-   "lat": -30.7085,
-   "lon": -62.4168,
-   "max_dbz": 52,
+   "lat": -32.0189,
+   "lon": -64.9787,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "radar": "RMA17",
+   "nivel": null
+  },
+  {
+   "lat": -30.908,
+   "lon": -63.3851,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.7448,
+   "lon": -63.8046,
+   "max_dbz": 49,
+   "tope_km": 8.8,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.772,
+   "lon": -63.5357,
+   "max_dbz": 49,
+   "tope_km": 4.7,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -30.654,
+   "lon": -61.9973,
+   "max_dbz": 47,
    "tope_km": 12.9,
    "radar": "RMA1",
    "nivel": null
-  },
-  {
-   "lat": -30.6085,
-   "lon": -62.2985,
-   "max_dbz": 50,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.6449,
-   "lon": -62.2339,
-   "max_dbz": 50,
-   "tope_km": 11.1,
-   "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -30.9261,
-   "lon": -63.8261,
-   "max_dbz": 50,
-   "tope_km": 5.3,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.3499,
-   "lon": -64.4181,
-   "max_dbz": 49,
-   "tope_km": 13.5,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "eco fijo del terreno"
   }
  ],
  "localidades": {
-  "La Calera": {
+  "Córdoba": {
    "nivel": "granizo probable",
-   "km": 7.8,
-   "max_dbz": 63,
-   "tope_km": 7.6,
-   "visto": "2026-12-22 08:30"
+   "km": 8.8,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "visto": "2026-12-22 08:46"
   },
-  "Saldán": {
+  "Las Saladas": {
+   "nivel": "posible granizo",
+   "km": 7.0,
+   "max_dbz": 59,
+   "tope_km": 6.4,
+   "visto": "2026-12-22 08:48"
+  },
+  "Malvinas Argentinas": {
    "nivel": "granizo probable",
-   "km": 8.3,
-   "max_dbz": 63,
-   "tope_km": 7.6,
-   "visto": "2026-12-22 08:30"
+   "km": 4.1,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "visto": "2026-12-22 08:46"
   }
  }
 }
