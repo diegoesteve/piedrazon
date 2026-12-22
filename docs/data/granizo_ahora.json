@@ -1,9 +1,10 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 08:24",
+ "consultado": "2026-12-22 08:30",
  "radares": {
-  "RMA1": "2026-12-22 08:03",
-  "RMA17": "2026-12-22 08:13"
+  "RMA1": "2026-12-22 08:12",
+  "RMA17": "2026-12-22 08:13",
+  "RMA16": "2026-12-22 08:13"
  },
  "nucleos": [
   {
@@ -16,56 +17,41 @@
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -30.6812,
-   "lon": -62.5782,
+   "lat": -30.6176,
+   "lon": -62.0618,
    "max_dbz": 57,
-   "tope_km": 12.3,
+   "tope_km": 12.9,
    "radar": "RMA1",
    "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.6812,
+   "lon": -62.6105,
+   "max_dbz": 56,
+   "tope_km": 12.9,
+   "radar": "RMA1",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -30.6267,
+   "lon": -62.2662,
+   "max_dbz": 56,
+   "tope_km": null,
+   "radar": "RMA1",
+   "nivel": "posible granizo"
   },
   {
    "lat": -30.6994,
-   "lon": -63.4173,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.5449,
-   "lon": -61.8897,
-   "max_dbz": 56,
-   "tope_km": 17.0,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.6176,
-   "lon": -62.1801,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "radar": "RMA1",
-   "nivel": "granizo probable"
-  },
-  {
-   "lat": -30.6085,
-   "lon": -62.8687,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "radar": "RMA1",
-   "nivel": "posible granizo"
-  },
-  {
-   "lat": -30.5813,
-   "lon": -62.0618,
+   "lon": -63.3743,
    "max_dbz": 53,
-   "tope_km": 12.9,
+   "tope_km": 5.9,
    "radar": "RMA1",
-   "nivel": null
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -30.8627,
-   "lon": -63.7078,
+   "lat": -30.5994,
+   "lon": -62.8364,
    "max_dbz": 52,
    "tope_km": 5.3,
    "radar": "RMA1",
@@ -73,29 +59,29 @@
    "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -30.3811,
-   "lon": -61.9865,
-   "max_dbz": 50,
-   "tope_km": 14.1,
+   "lat": -30.6721,
+   "lon": -62.363,
+   "max_dbz": 51,
+   "tope_km": 11.1,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.6903,
-   "lon": -62.4061,
-   "max_dbz": 48,
-   "tope_km": 10.6,
+   "lat": -30.6358,
+   "lon": -62.4599,
+   "max_dbz": 49,
+   "tope_km": 8.2,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.5904,
+   "lon": -62.1694,
+   "max_dbz": 49,
+   "tope_km": 10.0,
    "radar": "RMA1",
    "nivel": null
   }
  ],
- "localidades": {
-  "Obispo Trejo": {
-   "nivel": "posible granizo",
-   "km": 8.6,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "visto": "2026-12-22 08:03"
-  }
- }
+ "localidades": {}
 }
