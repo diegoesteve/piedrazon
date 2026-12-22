@@ -1,84 +1,92 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 07:30",
+ "consultado": "2026-12-22 07:45",
  "radares": {
-  "RMA16": "2026-12-22 07:16",
-  "RMA17": "2026-12-22 07:16",
-  "RMA1": "2026-12-22 07:17"
+  "RMA17": "2026-12-22 07:32",
+  "RMA16": "2026-12-22 07:24",
+  "RMA1": "2026-12-22 07:27"
  },
  "nucleos": [
   {
-   "lat": -32.1284,
-   "lon": -64.9567,
-   "max_dbz": 70,
-   "tope_km": 7.6,
+   "lat": -32.0919,
+   "lon": -64.9237,
+   "max_dbz": 61,
+   "tope_km": 8.2,
    "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
-   "lat": -30.5176,
-   "lon": -62.3415,
-   "max_dbz": 61,
+   "lat": -32.6648,
+   "lon": -64.9018,
+   "max_dbz": 58,
+   "tope_km": 4.7,
+   "radar": "RMA17",
+   "nivel": null,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -30.5267,
+   "lon": -62.2555,
+   "max_dbz": 57,
    "tope_km": 17.0,
    "radar": "RMA1",
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.0371,
-   "lon": -64.9567,
-   "max_dbz": 58,
-   "tope_km": 7.6,
-   "radar": "RMA17",
-   "nivel": "posible granizo"
+   "lat": -30.6449,
+   "lon": -63.0516,
+   "max_dbz": 56,
+   "tope_km": 5.9,
+   "radar": "RMA1",
+   "nivel": null,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -32.6104,
-   "lon": -64.9127,
-   "max_dbz": 55,
+   "lat": -32.565,
+   "lon": -64.9237,
+   "max_dbz": 54,
    "tope_km": 5.9,
    "radar": "RMA17",
    "nivel": null,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -31.7738,
-   "lon": -64.1704,
-   "max_dbz": 55,
-   "tope_km": 4.7,
-   "radar": "RMA1",
-   "nivel": null,
-   "descartado": "tope bajo (4.7 km)"
+   "lat": -35.1007,
+   "lon": -65.8172,
+   "max_dbz": 54,
+   "tope_km": 8.8,
+   "radar": "RMA16",
+   "nivel": null
   },
   {
-   "lat": -32.3379,
-   "lon": -64.9127,
-   "max_dbz": 52,
-   "tope_km": 5.3,
-   "radar": "RMA17",
-   "nivel": null,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -30.5813,
-   "lon": -61.9004,
-   "max_dbz": 52,
-   "tope_km": 14.1,
+   "lat": -30.6267,
+   "lon": -62.9117,
+   "max_dbz": 54,
+   "tope_km": 6.4,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.5176,
-   "lon": -62.5459,
-   "max_dbz": 50,
+   "lat": -30.6176,
+   "lon": -62.7073,
+   "max_dbz": 52,
    "tope_km": 7.0,
    "radar": "RMA1",
    "nivel": null
   },
   {
-   "lat": -30.7266,
-   "lon": -62.2124,
-   "max_dbz": 50,
-   "tope_km": 7.6,
+   "lat": -30.6085,
+   "lon": -62.4168,
+   "max_dbz": 51,
+   "tope_km": 11.1,
+   "radar": "RMA1",
+   "nivel": null
+  },
+  {
+   "lat": -30.4994,
+   "lon": -62.4814,
+   "max_dbz": 49,
+   "tope_km": 8.8,
    "radar": "RMA1",
    "nivel": null
   }
@@ -86,17 +94,10 @@
  "localidades": {
   "La Población": {
    "nivel": "granizo probable",
-   "km": 6.8,
-   "max_dbz": 70,
-   "tope_km": 7.6,
-   "visto": "2026-12-22 07:16"
-  },
-  "San Javier y Yacanto": {
-   "nivel": "posible granizo",
-   "km": 7.7,
-   "max_dbz": 58,
-   "tope_km": 7.6,
-   "visto": "2026-12-22 07:16"
+   "km": 7.1,
+   "max_dbz": 61,
+   "tope_km": 8.2,
+   "visto": "2026-12-22 07:32"
   }
  }
 }
