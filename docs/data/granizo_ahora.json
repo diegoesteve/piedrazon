@@ -1,10 +1,10 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 10:15",
+ "consultado": "2026-12-22 10:30",
  "radares": {
+  "RMA17": "2026-12-22 09:51",
   "RMA16": "2026-12-22 09:52",
-  "RMA1": "2026-12-22 09:52",
-  "RMA17": "2026-12-22 09:51"
+  "RMA1": "2026-12-22 09:52"
  },
  "nucleos": [
   {
@@ -32,14 +32,6 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -31.8546,
-   "lon": -64.8565,
-   "max_dbz": 61,
-   "tope_km": 17.0,
-   "radar": "RMA16",
-   "nivel": "granizo probable"
-  },
-  {
    "lat": -31.8635,
    "lon": -64.9457,
    "max_dbz": 61,
@@ -48,11 +40,19 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.0158,
-   "lon": -64.278,
+   "lat": -31.8546,
+   "lon": -64.8565,
+   "max_dbz": 61,
+   "tope_km": 17.0,
+   "radar": "RMA16",
+   "nivel": "granizo probable"
+  },
+  {
+   "lat": -32.028,
+   "lon": -64.3192,
    "max_dbz": 60,
-   "tope_km": 10.0,
-   "radar": "RMA1",
+   "tope_km": 12.9,
+   "radar": "RMA17",
    "nivel": "granizo probable"
   },
   {
@@ -64,6 +64,14 @@
    "nivel": "granizo probable"
   },
   {
+   "lat": -32.3833,
+   "lon": -65.0776,
+   "max_dbz": 59,
+   "tope_km": 11.1,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -30.9804,
    "lon": -63.2452,
    "max_dbz": 59,
@@ -71,14 +79,6 @@
    "radar": "RMA1",
    "nivel": null,
    "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -32.3833,
-   "lon": -65.0776,
-   "max_dbz": 59,
-   "tope_km": 11.1,
-   "radar": "RMA17",
-   "nivel": "granizo probable"
   },
   {
    "lat": -31.2336,
@@ -114,6 +114,14 @@
    "nivel": "granizo probable"
   },
   {
+   "lat": -32.1739,
+   "lon": -65.2425,
+   "max_dbz": 55,
+   "tope_km": 17.0,
+   "radar": "RMA17",
+   "nivel": "granizo probable"
+  },
+  {
    "lat": -30.7901,
    "lon": -62.3953,
    "max_dbz": 55,
@@ -122,12 +130,20 @@
    "nivel": "granizo probable"
   },
   {
-   "lat": -32.1739,
-   "lon": -65.2425,
-   "max_dbz": 55,
+   "lat": -31.6713,
+   "lon": -65.1985,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "radar": "RMA17",
-   "nivel": "granizo probable"
+   "nivel": null
+  },
+  {
+   "lat": -31.9831,
+   "lon": -64.2823,
+   "max_dbz": 54,
+   "tope_km": 12.9,
+   "radar": "RMA16",
+   "nivel": null
   },
   {
    "lat": -31.5761,
@@ -143,14 +159,6 @@
    "max_dbz": 54,
    "tope_km": 11.1,
    "radar": "RMA1",
-   "nivel": null
-  },
-  {
-   "lat": -31.6713,
-   "lon": -65.1985,
-   "max_dbz": 54,
-   "tope_km": 17.0,
-   "radar": "RMA17",
    "nivel": null
   },
   {
@@ -233,13 +241,6 @@
    "tope_km": 7.6,
    "visto": "2026-12-22 09:52"
   },
-  "Corralito": {
-   "nivel": "granizo probable",
-   "km": 8.6,
-   "max_dbz": 60,
-   "tope_km": 10.0,
-   "visto": "2026-12-22 09:52"
-  },
   "La Cumbrecita": {
    "nivel": "granizo probable",
    "km": 8.2,
@@ -253,6 +254,13 @@
    "max_dbz": 62,
    "tope_km": 13.5,
    "visto": "2026-12-22 09:52"
+  },
+  "Las Bajadas": {
+   "nivel": "granizo probable",
+   "km": 7.4,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "visto": "2026-12-22 09:51"
   },
   "Las Calles": {
    "nivel": "granizo probable",
@@ -309,6 +317,13 @@
    "max_dbz": 57,
    "tope_km": 7.6,
    "visto": "2026-12-22 09:52"
+  },
+  "San Agustín": {
+   "nivel": "granizo probable",
+   "km": 8.2,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "visto": "2026-12-22 09:51"
   },
   "Santa María de Punilla": {
    "nivel": "posible granizo",
