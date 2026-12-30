@@ -176,6 +176,11 @@ function horaDe(f, i) {
   return { hora: null, pasada: true, antes: d.hora };
 }
 
+// El OHMC no respondió en la última corrida (la corrida es reciente pero no trajo ningún radar): no se puede decir
+// «el radar no ve granizo»
+const radarCaido = () => !!AHORA && !Object.keys(AHORA.radares || {}).length;
+const SIN_RADAR = 'el radar del OHMC no está respondiendo, así que no podemos ver si se acerca granizo';
+
 function nivelLocalidad(f) {
   const h = horaRadar(f.radar);
   if (f.radar && f.radar.nivel === 'granizo probable') return ['furioso', `¡Granizo probable a ${km1(f.radar.km)} km de ${esc(f.localidad)}${h ? ` (radar ${h})` : ''}! No salgas y alejate de las ventanas.`];
@@ -185,6 +190,10 @@ function nivelLocalidad(f) {
   const pr = fuertes(alertasDe(f, true).filter(proxima)).sort((x, y) => (ORDEN_SMN[y.nivel] || 0) - (ORDEN_SMN[x.nivel] || 0))[0];
   if (pr) return ['atento', `El SMN anunció alerta ${pr.nivel === 'rojo' ? 'roja' : 'naranja'} por tormentas en ${esc(f.localidad)} desde ${cuandoSMN(pr)}. Todavía no empezó: tené a mano dónde guardar el auto.`];
   const hoy = f.dias[0] && f.dias[0].riesgo;
+  if (radarCaido())
+    return (hoy === 'alto' || hoy === 'moderado') && !horaDe(f, 0).pasada
+      ? ['atento', `Hoy hay condiciones para tormenta en ${esc(f.localidad)}. Ojo: ${SIN_RADAR}. Mirá el cielo y las alertas del SMN.`]
+      : ['mascota', `Ojo: ${SIN_RADAR} a ${esc(f.localidad)}. Mirá el cielo y las alertas del SMN.`];
   const hh = horaDe(f, 0);
   if ((hoy === 'alto' || hoy === 'moderado') && hh.pasada)
     return ['tranqui', `Hoy hubo condiciones para tormenta en ${esc(f.localidad)} cerca de las ${esc(hh.antes)} h; para lo que queda del día el pronóstico ya no ve riesgo y el radar no ve granizo.`];
@@ -196,6 +205,11 @@ function nivelGeneral() {
   const e = AHORA ? edad(AHORA.consultado) : null;
   const locs = n => plural(n, 'localidad', 'localidades');
   if (e == null || e > 60) return ['mascota', 'Todavía no tengo datos frescos del radar. Volvé en un rato.'];
+  if (radarCaido()) {
+    const s = Math.max(0, ...fuertes(vigentesSMN()).map(a => ORDEN_SMN[a.nivel] || 0));
+    if (s >= 2) return ['enojado', `El SMN tiene alerta ${s === 3 ? 'roja' : 'naranja'} por tormentas en ${locs(LOCS.filter(f => smnDe(f) >= 2).length)}. Ojo: ${SIN_RADAR}. Guardá el auto y elegí tu localidad.`];
+    return ['mascota', `Ojo: ${SIN_RADAR}. Mirá el cielo, las alertas del SMN y el pronóstico.`];
+  }
   const afect = LOCS.filter(f => f.radar), prob = afect.filter(f => f.radar.nivel === 'granizo probable');
   const ultima = afect.map(f => f.radar).filter(v => v.visto).sort((x, y) => (y.visto > x.visto ? 1 : -1))[0], h = horaRadar(ultima);
   if (prob.length) return ['furioso', `¡Granizo probable cerca de ${locs(prob.length)}${h ? ` (radar ${h})` : ''}! Si estás ahí, no salgas y alejate de las ventanas.`];
@@ -216,7 +230,7 @@ function nivelGeneral() {
 }
 function estado(f = miLocalidad()) {
   let [nivel, texto0] = f ? nivelLocalidad(f) : nivelGeneral();
-  let titulo = TITULO[nivel];
+  let titulo = nivel === 'mascota' && radarCaido() ? 'Sin datos del radar' : TITULO[nivel];
   // reportes de vecinos: con alerta del radar, confirman el granizo (sube al máximo); sin alerta, solo se cuentan
   if (f) {
     const cs = confirmaciones(f);
