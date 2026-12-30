@@ -39,6 +39,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_HISTORIA: ${{ secrets.TELEGRAM_CHAT_HISTORIA }}
         run: python codigo/scripts/radar_granizo.py
       - name: Alertas oficiales del SMN
         continue-on-error: true
