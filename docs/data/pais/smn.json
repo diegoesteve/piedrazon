@@ -1,7 +1,47 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2027-01-01 16:15",
+ "consultado": "2027-01-01 16:30",
  "alertas": [
+  {
+   "id": "2027_01_01_1922_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
+   "desde": "2027-01-01T19:22:00-03:00",
+   "hasta": "2027-01-01T20:22:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "MENDOZA: MALARGUE. NEUQUEN: PEHUENCHE.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_1922_cap_es.xml",
+   "desde_local": "01/01 19:22",
+   "hasta_local": "01/01 20:22",
+   "localidades": 1,
+   "poligonos": [
+    [
+     [
+      -69.45,
+      -37.5
+     ],
+     [
+      -69.14,
+      -37.16
+     ],
+     [
+      -68.57,
+      -37.4
+     ],
+     [
+      -68.84,
+      -37.72
+     ],
+     [
+      -69.45,
+      -37.5
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20270101085647_Tormenta_Patagonia_alertas_alertas_20",
    "tipo": "alerta",
@@ -17249,6 +17289,9 @@
   "Victorica": [
    "CAP_20270101085646_Tormenta_Llanura_alertas_alertas_4",
    "CAP_20270101085647_Tormenta_Patagonia_alertas_alertas_4"
+  ],
+  "Rincón de los Sauces": [
+   "2027_01_01_1922_cap_es"
   ]
  }
 }
