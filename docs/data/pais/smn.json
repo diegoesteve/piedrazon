@@ -1,6 +1,6 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2027-01-01 19:45",
+ "consultado": "2027-01-01 20:00",
  "alertas": [
   {
    "id": "2027_01_01_2228_cap_es",
@@ -86,6 +86,50 @@
      [
       -70.63,
       -37.92
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "2027_01_01_2243_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2027-01-01T22:43:00-03:00",
+   "hasta": "2027-01-02T00:43:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "MENDOZA: MALARGUE. LA PAMPA: PUELEN. NEUQUEN: PEHUENCHE.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_2243_cap_es.xml",
+   "desde_local": "01/01 22:43",
+   "hasta_local": "02/01 00:43",
+   "localidades": 2,
+   "poligonos": [
+    [
+     [
+      -68.77,
+      -37.68
+     ],
+     [
+      -67.68,
+      -37.6
+     ],
+     [
+      -67.3,
+      -37.5
+     ],
+     [
+      -67.4,
+      -36.92
+     ],
+     [
+      -68.99,
+      -36.92
+     ],
+     [
+      -68.77,
+      -37.68
      ]
     ]
    ]
@@ -31033,6 +31077,7 @@
    "CAP_20270101205102_Tormenta_Llanura_alertas_alertas_33"
   ],
   "Puelén": [
+   "2027_01_01_2243_cap_es",
    "CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_18",
    "CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_34",
    "CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_33",
@@ -33874,6 +33919,9 @@
   ],
   "Villa San Isidro (Río Negro)": [
    "2027_01_01_2228_cap_es"
+  ],
+  "Octavio Pico": [
+   "2027_01_01_2243_cap_es"
   ]
  }
 }
